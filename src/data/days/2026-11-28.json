@@ -3,7 +3,46 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 22,
+      "signal": 65,
+      "sources": 3,
+      "ts": "2026-11-28T03:35:05.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "s": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "b": [
+        "techcrunch.com: Anthropic denies that Claude is ‘trained to sabotage work’",
+        "techmeme.com: Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
+        "gizmodo.com: Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution'"
+      ],
+      "body": [
+        "techcrunch.com: Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "techmeme.com: Edwin / @edwinarbus : Anthropic says Claude doesn't silently sabotage work and that some user reports reflect overcaution , where Claude clings to self-imposed rules on long tasks Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we d...",
+        "gizmodo.com: Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' Gizmodo"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261127/p17#a261127p17"
+        },
+        {
+          "d": "gizmodo.com",
+          "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus)",
+        "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution'"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 18,
       "sources": 2,
       "ts": "2026-11-28T07:01:00.000Z",
       "writtenSources": 2,
@@ -35,7 +74,7 @@
     },
     {
       "cat": "models",
-      "signal": 21,
+      "signal": 17,
       "sources": 2,
       "ts": "2026-11-28T06:51:00.000Z",
       "writtenSources": 2,
