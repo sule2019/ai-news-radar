@@ -2,8 +2,64 @@
   "date": "2026-11-30",
   "stories": [
     {
+      "cat": "models",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-11-30T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Edge AI in wonderland",
+      "s": "Covered by 2 outlets.",
+      "b": [
+        "huggingface.co: Edge AI in wonderland",
+        "arxiv.org: Analog RF Computing: A New Paradigm for Energy-Efficient Edge AI Over MU-MIMO Systems"
+      ],
+      "body": [
+        "arxiv.org: arXiv:2605.14331v3 Announce Type: replace-cross Abstract: Modern edge devices increasingly rely on neural networks for intelligent applications. However, conventional digital computing-based edge inference requires substantial memory and energy consumption. In analog radio frequency (RF) computing, a base station (BS) encodes the weights of the neural networks and broadcasts the RF waveforms to the clients. Each client reuses its passive mixer to multiply the received weight-encoded waveform with a locally generated input-encoded waveform. This enables wireless receivers to perform the matrix-vector multiplications (MVMs) that account for most of the computation burden in edge inference with ultra-low energy consumption. Unlike conventional downlink transmissions which are optimized for communications, analog RF computing requires a computing-centric physical layer that controls both the analog MVM accuracy and the energy consumption for inference. Motivated by this, in this paper, we propose a physical layer design framework for analog RF computing in MU-MIMO wireless systems. We derive tractable models for computing accuracy and energy consumption for inference, formulate a joint BS beamforming and client-side scaling problem subject to computing accuracy, transmit power, and hardware constraints, and develop a low-complexity algorithm to solve the non-convex problem. The proposed design provides client- and layer-specific accuracy control for both uniform- and mixed-precision inference. Simulations under 3GPP specifications show that analog RF computing can significantly reduce client-side energy consumption by nearly two orders of magnitude compared to digital computing, while mixed-precision inference requires even lower energy consumption than uniform-precision inference. Overall, these results establish analog RF computing over wireless networks as a promising paradigm for energy-efficient edge inference."
+      ],
+      "l": [
+        {
+          "d": "huggingface.co",
+          "u": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2605.14331"
+        }
+      ],
+      "srcTitles": [
+        "Edge AI in wonderland",
+        "Analog RF Computing: A New Paradigm for Energy-Efficient Edge AI Over MU-MIMO Systems"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 30,
+      "sources": 1,
+      "ts": "2026-11-30T10:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "AI learns from us. How can we learn from AI?",
+      "s": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting b",
+      "b": [
+        "technologyreview.com: AI learns from us. How can we learn from AI?"
+      ],
+      "body": [
+        "technologyreview.com: “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us. — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.” Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks – tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and student in this"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+        }
+      ],
+      "srcTitles": [
+        "AI learns from us. How can we learn from AI?"
+      ]
+    },
+    {
       "cat": "funding",
-      "signal": 32,
+      "signal": 28,
       "sources": 2,
       "ts": "2026-11-30T02:42:24.000Z",
       "writtenSources": 2,
