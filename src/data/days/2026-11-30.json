@@ -2,6 +2,211 @@
   "date": "2026-11-30",
   "stories": [
     {
+      "cat": "products",
+      "signal": 64,
+      "sources": 2,
+      "ts": "2026-11-30T15:05:53.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "s": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "b": [
+        "techcrunch.com: Apple strikes deals with news publishers to make Siri AI more useful",
+        "theverge.com: Apple’s improving Siri AI responses through licensing deals with several news publishers"
+      ],
+      "body": [
+        "techcrunch.com: As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+        "theverge.com: Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [ ]"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        }
+      ],
+      "srcTitles": [
+        "Apple strikes deals with news publishers to make Siri AI more useful",
+        "Apple’s improving Siri AI responses through licensing deals with several news publishers"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 62,
+      "sources": 2,
+      "ts": "2026-11-30T15:09:19.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "s": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "b": [
+        "techcrunch.com: Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "bloomberg.com: Anthropic Delays New Model, Urges Rules to Slow AI Development"
+      ],
+      "body": [
+        "techcrunch.com: Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+        "bloomberg.com: Anthropic Delays New Model, Urges Rules to Slow AI Development Bloomberg.com"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "d": "bloomberg.com",
+          "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "Anthropic Delays New Model, Urges Rules to Slow AI Development"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-11-30T13:14:30.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "s": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered ",
+      "b": [
+        "techcrunch.com: Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "theverge.com: Amazon launches AI office apps to challenge Microsoft and Google"
+      ],
+      "body": [
+        "techcrunch.com: Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [ ]",
+        "theverge.com: Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, [ ]"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        }
+      ],
+      "srcTitles": [
+        "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "Amazon launches AI office apps to challenge Microsoft and Google"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 45,
+      "sources": 4,
+      "ts": "2026-11-30T15:18:46.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
+      "s": "Financial Times : UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was AI-enabled and he is drawing a line in the sand on AI control Prime minister warns develo",
+      "b": [
+        "techmeme.com: UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
+        "bloomberg.com: Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack",
+        "theguardian.com: DWP hack was enabled by AI, Andy Burnham tells MPs"
+      ],
+      "body": [
+        "techmeme.com: Financial Times : UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was AI-enabled and he is drawing a line in the sand on AI control Prime minister warns development of the technology without human controls poses potentially significant consequences for harm",
+        "bloomberg.com: Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack Bloomberg.com",
+        "theguardian.com: DWP hack was enabled by AI, Andy Burnham tells MPs The Guardian",
+        "bbc.com: DWP cyber attack likely carried out using AI, says Burnham BBC"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261130/p27#a261130p27"
+        },
+        {
+          "d": "bloomberg.com",
+          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29TNzNGMEp3WEJoQ2FfQW5XcGVnTnl0eGVjX3JwaWJTTXJRTmNDc0R0dm5NdDJnay11WGhnMmFVb0RVZ3A0UENrYTNGMWZyNFBRcUtnUnVtdFpaWG81eC15aEViZmpWRW9Vdnd3bW5leGdwMnQwTWI4ZHl6WXdOVGVQRmFWX0VnUHk0b0pkWFI5dTdERTQtN3Y3NlRXYnBHZnBzZEY2b3RCUGlocnpCa2xrdmE?oc=5"
+        },
+        {
+          "d": "theguardian.com",
+          "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVI3NUQxck0wdlJoZ3ZRR29rR01yQlJJVWZGTmZxUi1ubFN3N0RiRjlTYlBfR0JWR1FvNlF0WkZDQlJtT3l5b0hNejZIbzY4T0lZaUowelpyb19pLWtrekcwdGdPMGY1c3lRSW00UkFUNkxtb0ZmVTVnM3M1Tk5CZg?oc=5"
+        },
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44eTlSRk9oMVdlc2hSdDloVmZLajhYS3NIZURlNVdWb3Y5QWQtM0ZJNjBieWlzMUhZYjRQY0NnZUZuLUx6a1hZWXhUVWE1VlNlY0lEYy1obnBnSjg?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
+        "Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack",
+        "DWP hack was enabled by AI, Andy Burnham tells MPs",
+        "DWP cyber attack likely carried out using AI, says Burnham"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 40,
+      "sources": 2,
+      "ts": "2026-11-30T15:05:50.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)",
+      "s": "Reuters : UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months British Prime Minister Andy Bur",
+      "b": [
+        "techmeme.com: UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)",
+        "kfgo.com: UK PM cites warning AI capabilities could outpace human control"
+      ],
+      "body": [
+        "techmeme.com: Reuters : UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans' ability to control them",
+        "kfgo.com: UK PM cites warning AI capabilities could outpace human control The Mighty 790 KFGO"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261130/p26#a261130p26"
+        },
+        {
+          "d": "kfgo.com",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVo1VmFYdXhhR0Y4U1NVeDRZV0JiMUlna0JfbGllT2dvVzlrdEtaWkJnMTgwUXNaYk8yWlBldXA4Ui1yTFlJQzZ5N3p6bUZMMUpzcnlkbzB1R2tFdEM0R3AtQVkzNkN2UDlRUG9PXzNTYW5DMEJIeWtzWlk2cHFKQml4a05SZ25NcmUxMGtEWDNPbk1PX2pr?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)",
+        "UK PM cites warning AI capabilities could outpace human control"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 39,
+      "sources": 2,
+      "ts": "2026-11-30T13:20:42.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "s": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "b": [
+        "techcrunch.com: Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "techmeme.com: Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation (Ina Fried/Axios)"
+      ],
+      "body": [
+        "techcrunch.com: The eight-months-old startup raised a $200 million Series A led by Coatue.",
+        "techmeme.com: Ina Fried / Axios : Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261130/p18#a261130p18"
+        }
+      ],
+      "srcTitles": [
+        "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation (Ina Fried/Axios)"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 34,
       "sources": 2,
@@ -36,6 +241,192 @@
       "cat": "models",
       "signal": 30,
       "sources": 1,
+      "ts": "2026-11-30T15:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "We're rolling out a new model training control for Search Services History.",
+      "s": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "b": [
+        "blog.google: We're rolling out a new model training control for Search Services History."
+      ],
+      "body": [
+        "blog.google: Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      ],
+      "srcTitles": [
+        "We're rolling out a new model training control for Search Services History."
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-11-30T13:30:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "WVU researcher putting AI tools to work to keep packages moving",
+      "s": "WVU researcher putting AI tools to work to keep packages moving WVU Today",
+      "b": [
+        "wvutoday.wvu.edu: WVU researcher putting AI tools to work to keep packages moving",
+        "newswise.com: Researcher putting AI tools to work to keep packages moving | Newswise"
+      ],
+      "body": [
+        "wvutoday.wvu.edu: WVU researcher putting AI tools to work to keep packages moving WVU Today",
+        "newswise.com: Researcher putting AI tools to work to keep packages moving | Newswise Newswise"
+      ],
+      "l": [
+        {
+          "d": "wvutoday.wvu.edu",
+          "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUFoTXFTcVY4b1ZmMXRFcS0xNnNMTl9RWjQ2TUxDZDRGRnhMUjdLMkxkNVhBRkdUVkg5TDk2RVhSa3hseEd6aGFmOV9SU09lcVlOY0xrUmR1VS1iX0Y2M0VGWXVEZndGWWZhRnl2Y2xyZGxGeFY2R2FYeHExNG5SaFZIcXkxV2pvaGRhRHpDaVFYZkpnckZCUGhWM0N1dzdZeHV4MlhyU3Jhak0?oc=5"
+        },
+        {
+          "d": "newswise.com",
+          "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0E5QV9ZMy1SY2gyMlVsRElZU2R0SF9VYmxncTh1Mk5USW94VTF5UFcySDMzT2dFNWJKUGNyVEpuT19OWDlCdHZpMEFjQkxwcnpBUE5za0FZb2FwVERSWGY4Uzg5OERkendOMEZGaGJVanpEX3EzdHA2SjYwd2NmNXVtX1BVRTJKUm1aZ2RVNkpoS2JvZHMxdGdOV0tMdlFXbmlmQ3lfQ0t4NG9vVmlrVVFn0gGyAUFVX3lxTE1PQTlBX1kzLVJjaDIyVWxESVlTZHRIX1VibGdxOHUyTlRJb3hVMXlQVzJIMzNPZ0U1YkpQY3JUSm5PX05YOUJ0dmkwQWNCTHByekFQTnNrQVlvYXBURFJYZjhTODk4RGR6d04wRkZoYlVqekRfcTN0cDZKNjB3Y2Y1dW1fUFVFMkpSbVpnZFU2SmhLYm9kczF0Z05XS0x2UVduaWZDeV9DS3g0b29WaWtVUWc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "WVU researcher putting AI tools to work to keep packages moving",
+        "Researcher putting AI tools to work to keep packages moving | Newswise"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-11-30T13:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Greater Zurich: A frontier lab for physical AI",
+      "s": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is g",
+      "b": [
+        "technologyreview.com: Greater Zurich: A frontier lab for physical AI",
+        "technologyreview.com: Greater Zurich: A frontier lab for physical AI"
+      ],
+      "body": [
+        "technologyreview.com: Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research . Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots . Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI ad",
+        "technologyreview.com: Greater Zurich: A frontier lab for physical AI MIT Technology Review"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+        }
+      ],
+      "srcTitles": [
+        "Greater Zurich: A frontier lab for physical AI",
+        "Greater Zurich: A frontier lab for physical AI"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-11-30T08:52:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "The AI Effect: Will Artificial Intelligence take your job?",
+      "s": "The AI Effect: Will Artificial Intelligence take your job? WFAA",
+      "b": [
+        "wfaa.com: The AI Effect: Will Artificial Intelligence take your job?",
+        "aldeasinfantiles.es: Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on artificial intelligence Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on"
+      ],
+      "body": [
+        "wfaa.com: The AI Effect: Will Artificial Intelligence take your job? WFAA",
+        "aldeasinfantiles.es: Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on artificial intelligence Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on Aldeas infantiles SOS"
+      ],
+      "l": [
+        {
+          "d": "wfaa.com",
+          "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXVKRTR1OUZITkVXclBLRnpsN3RWNWFIc19BV3lDZWQ4YTdxQjcxdUtyejVtVXNqRnpkaXJUcWowaWtNdDNSdEhMRVBMNVFQM2ptanhKQ1ZLcWF4RkFLa3hpRnBrVEYwQTREX3dxVV9HcTZOM0luaDc1X1BlcEh5eU9fclFhekxzejVkY1dJYjNmc0NLV0pCb1FQaEZ5RmMwalFPNEZrTU1wQmhwcnctTWdQTFdUazJuNjdsQjNoc0dqNHp0cjVn?oc=5"
+        },
+        {
+          "d": "aldeasinfantiles.es",
+          "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdXpLeDI3VnZkSlU0clFkS1Z2WTFvYmVkbVdOYlcxMTJRMVJVYWxaUlZSbkUxdjNRZy1mS3Q1MkxvQ01BZnFkN09JNlBPQjh2azRrbnJ0TGVVX2Y1UEdGM2U5eWUxX2RTeVY1RTZzMXVaRUZVWUtfVF9tQzVCeDQzb0hSZlhWNlhjTWxGWUN2UVZoeEN2d3ZPQ3JydzRTZDEtN2lybHpDS1p6MElRSkVPSzlNQ3BXOGVhdWw0NzRYUG5YelZoUE9BZGQ3VU5RNHR1TTQ1R2l0Mm5PeTVLZWI3VGR5Vl9Xb1VSNHo0WXBRUVlDWlhlN1Vwbmo4Q1Y0OU1ZRHdObFVJYnBOcExNMmFKMzlrTQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "The AI Effect: Will Artificial Intelligence take your job?",
+        "Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on artificial intelligence Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-11-30T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis",
+      "s": "Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis Spectroscopy Online",
+      "b": [
+        "spectroscopyonline.com: Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis",
+        "arxiv.org: One2multi Learning",
+        "arxiv.org: Understanding Oral Presentations Through Audience Gaze: An Explainable Learning Analytics Approach"
+      ],
+      "body": [
+        "spectroscopyonline.com: Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis Spectroscopy Online",
+        "arxiv.org: arXiv:2611.35696v1 Announce Type: cross Abstract: Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce \\textbf{one2multi learning}: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes. To evaluate this capability, we establish a related benchmark comprising an unlabeled single-object base dataset, a few-shot training set of synthetic single-object images with category labels, and multi-object validation and test sets with task-specific annotations. The benchmark covers multi-label image classification, object detection, semantic segmentation, and instance segmentation. To provide a reference for this benchmark, we propose a unified baseline that decouples class-agnostic localization from category recognition. The localization component identifies class-agnostic object regions, while the classification component assigns categories using knowledge acquired from labeled single-object examples. This modular design accommodates new categories by updating category knowledge without retraining the model or modifying the localization component. Together, the benchmark and baseline provide a foundation for future research on one2multi learning. Code and data are available at https://github.com/t1anhen9/one2multi-learning.",
+        "arxiv.org: arXiv:2611.35758v1 Announce Type: cross Abstract: Oral presentation assessment is typically based on human rubrics, which provide structured evaluation but limited evidence about how a presentation is received by the audience. This study investigates whether eye-tracking data from an observer can provide interpretable information related to teacher-based assessment of face-to-face oral presentations. The dataset comprises 71 presentations from two undergraduate engineering cohorts. Observer gaze was mapped to Areas of Interest, and visual-attention descriptors were transformed into stable and temporal session-level representations. Regression and high-vs-low classification models were evaluated for an attention-related composite score (Attention Core) and the overall Teacher Rubric Mean. Under leave-one-out validation, regression achieved $R^2=0.330$ for Attention Core and $R^2=0.383$ for Teacher Rubric Mean, while high-vs-low Attention Core classification reached a balanced accuracy of 0.802 and ROC AUC of 0.909. Explainability analysis highlighted presenter-directed attention, speaker-screen balance, gaze revisits, transition dynamics, and presentation-specific temporal segments. These findings suggest that observer eye tracking can complement human assessment with interpretable evidence about how oral presentations are visually received, supporting future feedback-oriented applications.",
+        "arxiv.org: arXiv:2611.35765v1 Announce Type: cross Abstract: The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly evaluate different attempts at the same task. A common approach is to adapt memories or skills in the agent harness while keeping model parameters fixed. Parameter-based learning provides another promising direction, yet how to effectively train models from such single-feedback deployment experience remains under-explored. In this paper, we study this problem and introduce DEAL, an executable testbed with related task streams in general workspace assistance and AI research. Using DEAL, we find that single-rollout reinforcement learning suffers from an exploration bottleneck, where one evaluated trajectory may leave better behaviors unexplored. Based on this observation, we propose Self-Rewarded Exploration (SRE), which expands additional trajectories from isolated task snapshots and uses the live feedback as an anchor to assign self-rewards. We further provide a theoretical analysis of when the benefit of rollout expansion can outweigh self-reward errors. Experiments on Gemma4-E4B-IT and Qwen3.5-9B demonstrate the effectiveness of SRE in improving deployment-time performance, generalizing to unseen tasks, and preserving general capabilities."
+      ],
+      "l": [
+        {
+          "d": "spectroscopyonline.com",
+          "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQU0yWVVDRmRlUU5hU1hZc0NzUVg5OGIyeUhHdHExQmFabUlBX0hiTWpObXlVMEVtUDMwdkZWWUxsZWFHd1ZNOHdzLVV6NENuTHRmNTVfT3JhSlUzOEFPdV81Q0ViZEVlb3dBU1AwMHJTd040OUluVjJ4M1RPWW5rc3BrQnBWX2ZrUTFfaldGRjFoeFdNdWNVQXI4ZEJpNlVZMWt2d2t2VktaODNwY3JKdkdtVjlFU0NrTEZheVVmemR0cnNCb0kwOXQ1T0NoWDJ2ZFZyNg?oc=5"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2611.35696"
+        }
+      ],
+      "srcTitles": [
+        "Reading the Blink: Machine Learning Turns Fluorescence Blinking into a Dye Barcode for Art Analysis",
+        "One2multi Learning",
+        "Understanding Oral Presentations Through Audience Gaze: An Explainable Learning Analytics Approach",
+        "Agent Learning from Single-Feedback Deployment Experience"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-11-30T02:42:24.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "College Board investigating possible AI cyberattack that exposed user data",
+      "s": "College Board investigating possible AI cyberattack that exposed user data ABC7 Los Angeles",
+      "b": [
+        "abc7.com: College Board investigating possible AI cyberattack that exposed user data",
+        "abcnews.com: College Board investigating possible AI cyberattack that exposed user data - ABC News"
+      ],
+      "body": [
+        "abc7.com: College Board investigating possible AI cyberattack that exposed user data ABC7 Los Angeles",
+        "abcnews.com: College Board investigating possible AI cyberattack that exposed user data ABC News - Breaking News, Latest News and Videos"
+      ],
+      "l": [
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlhiN1ZmWUd4cVdWdkJTVXdtSk5XMFZ6UnJtbnlEUFQ4b1p5MlVsN1BzWFBhU1RJanFRajNvNWRWXzNpaEY4Q3FXb3ZSLUNEUkdmbkFSazBTdFFtWDBURmFneWtXYnV4VHdWVFBXQkw2TWVIeEJNelIwcTk1UkptZXczb2tmYVhDcnljV3ZCRWJKV3ZfaktHSnNUaElBdjMzLU5uRNIBqgFBVV95cUxPdUhkRlMzeHRiRVl2MWI3STVMQmt4LV84S3F5bUhRMnlCblF3QURxMXh0WlNQWVN4ems0ZmZqTkdmM2lnWEhGcUVXQnpfR0lCM2hqY2dMTnlUTWFpbkpPMHJZeGdEUHdGWlFVTElBQTdoZ2tzUlpnN3BTTVlyVXJVYldfazlCYUlWX2xnS3dnX21QM1lRQm9vcDdhSXZNdnRyZDMzZEtEd2dVUQ?oc=5"
+        },
+        {
+          "d": "wpde.com",
+          "u": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNSVBSdTVyX0FDMmE2b0o5QjlIOTVLd21OOUhOSW1LaFZkal9zOEdENjhfZU5ZSjFBYUlzRkdnT01aaGoybG9udGRXYzJmSHQxYWg0TU9DdnBNU0tUSjVwMVFra0x2YkhQX0FBckFQM2lxb251TC1CQU8xbXpNbGRmX3VsTVlaNWxrSk9rVXg3eFB1VzUyM3FhSTB6OFpoX283QXZxTVIxM0lPLUVSdFUybjhCNkNqZ3ZYdENwOG1nT2UybzFyQmhrdEI1VC0wS1JyM2xpWlZULTdVX2ozeUlEalNSY2otU2czNkx1bVRCQWs5eVpDN1Z1bjJWdXhSdEFCNXVyRmpyZlBBc3pza04zVVd4TlN4SDV0R2taUjdDdU5kTGhUdEhiNWJ2SFBxc2NLd1gzdHM0N0lDN1hQbWt0U0hxZzF1Z1AxTjcycjdSeXlkMndta0JPdA?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "College Board investigating possible AI cyberattack that exposed user data - ABC News",
+        "College Board probes suspected AI cyberattack that exposed some user data"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
       "ts": "2026-11-30T10:00:00.000Z",
       "writtenSources": 1,
       "draft": true,
@@ -55,38 +446,6 @@
       ],
       "srcTitles": [
         "AI learns from us. How can we learn from AI?"
-      ]
-    },
-    {
-      "cat": "funding",
-      "signal": 28,
-      "sources": 2,
-      "ts": "2026-11-30T02:42:24.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "College Board investigating possible AI cyberattack that exposed user data",
-      "s": "College Board investigating possible AI cyberattack that exposed user data ABC7 Los Angeles",
-      "b": [
-        "abc7.com: College Board investigating possible AI cyberattack that exposed user data",
-        "abcnews.com: College Board investigating possible AI cyberattack that exposed user data - ABC News"
-      ],
-      "body": [
-        "abc7.com: College Board investigating possible AI cyberattack that exposed user data ABC7 Los Angeles",
-        "abcnews.com: College Board investigating possible AI cyberattack that exposed user data ABC News - Breaking News, Latest News and Videos"
-      ],
-      "l": [
-        {
-          "d": "abc7.com",
-          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbHZ3dXF0UE5PMVFvaHEtTHhaWnhMSE9RU3ZCWHVoWUFlWHQxLTNuZDdBZjRiMnU2dDlMRkJvRm9SdkZib2xNd2VFMzBfTk1Mc2NncWtUemIwRjFDdzVYNG9FV0hsczVTaVE4NE84aTVsRlFFeUZudS10VFdzakwtOFV2VGFkQUdEUWpKODdhcnZ1NS1ra05qRWxJY0tuNDVJYjZvWk9SSzZ2ZDB2Z1dQNjlBY0p6RzdRNEhtdkM1LVAwRC16NGd2RWxmX1ZJaDk1M09MTDI0WEl6UnVvVWVfeVln?oc=5"
-        },
-        {
-          "d": "abcnews.com",
-          "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlhiN1ZmWUd4cVdWdkJTVXdtSk5XMFZ6UnJtbnlEUFQ4b1p5MlVsN1BzWFBhU1RJanFRajNvNWRWXzNpaEY4Q3FXb3ZSLUNEUkdmbkFSazBTdFFtWDBURmFneWtXYnV4VHdWVFBXQkw2TWVIeEJNelIwcTk1UkptZXczb2tmYVhDcnljV3ZCRWJKV3ZfaktHSnNUaElBdjMzLU5uRNIBqgFBVV95cUxPdUhkRlMzeHRiRVl2MWI3STVMQmt4LV84S3F5bUhRMnlCblF3QURxMXh0WlNQWVN4ems0ZmZqTkdmM2lnWEhGcUVXQnpfR0lCM2hqY2dMTnlUTWFpbkpPMHJZeGdEUHdGWlFVTElBQTdoZ2tzUlpnN3BTTVlyVXJVYldfazlCYUlWX2xnS3dnX21QM1lRQm9vcDdhSXZNdnRyZDMzZEtEd2dVUQ?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "College Board investigating possible AI cyberattack that exposed user data",
-        "College Board investigating possible AI cyberattack that exposed user data - ABC News"
       ]
     }
   ]
