@@ -2,8 +2,56 @@
   "date": "2026-12-01",
   "stories": [
     {
+      "cat": "products",
+      "signal": 77,
+      "sources": 5,
+      "ts": "2026-12-01T17:35:16.000Z",
+      "writtenSources": 5,
+      "draft": true,
+      "h": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+      "s": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "b": [
+        "techcrunch.com: Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+        "wired.com: Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+        "techmeme.com: Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)"
+      ],
+      "body": [
+        "techcrunch.com: AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+        "wired.com: Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+        "techmeme.com: Will Knight / Wired : Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+        "aboutamazon.com: Introducing Amazon Ergo: A fast, cost-effective open-weights model About Amazon"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "d": "wired.com",
+          "u": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261201/p39#a261201p39"
+        },
+        {
+          "d": "aboutamazon.com",
+          "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+        "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+        "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)",
+        "Introducing Amazon Ergo: A fast, cost-effective open-weights model"
+      ]
+    },
+    {
       "cat": "funding",
-      "signal": 68,
+      "signal": 64,
       "sources": 20,
       "ts": "2026-12-01T00:09:15.000Z",
       "writtenSources": 18,
@@ -50,8 +98,97 @@
       ]
     },
     {
+      "cat": "products",
+      "signal": 59,
+      "sources": 2,
+      "ts": "2026-12-01T17:47:16.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service (Jay Peters/The Verge)",
+      "s": "Jay Peters / The Verge : Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service Meta's AI gadget wil",
+      "b": [
+        "techmeme.com: Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service (Jay Peters/The Verge)",
+        "pymnts.com: Meta Offers $299 Muse Charm Device via Muse App"
+      ],
+      "body": [
+        "techmeme.com: Jay Peters / The Verge : Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service Meta's AI gadget will cost $299, and you can order one by asking Muse. Meta has revealed that its Muse Charm AI gadget costs $299",
+        "pymnts.com: Meta Offers $299 Muse Charm Device via Muse App PYMNTS.com"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261201/p35#a261201p35"
+        },
+        {
+          "d": "pymnts.com",
+          "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDBja3FFVThWaTVpWTd5RkdoQkx1NF9ueFFCZXplSjRidVZISzJyTVNEWEZBU3g2TlJ2WDhOVmJTcXlZc0puRUw4OTFibkc3ZGJfZXZoVU5RRkktSUF4V0xTenpKQ21NQjNCTEMtaC12MDI5SmZ0aUdhOWRYR2NqQWJEVVFuVjVmdndTbXZ4T29WZFJwWXdnRU43TlpweVhyN3NEcXZjZw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Meta says its Muse Charm AI gadget costs $299 and users can order it now by asking their Muse AI agent; it comes with 12 months of free Verizon 5G service (Jay Peters/The Verge)",
+        "Meta Offers $299 Muse Charm Device via Muse App"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 58,
+      "sources": 2,
+      "ts": "2026-12-01T16:30:02.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "s": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving . Amazon Web Services (AWS) is now unveiling ",
+      "b": [
+        "spectrum.ieee.org: AWS Bets Formal Logic Can Keep AI Agents in Line",
+        "techmeme.com: AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)"
+      ],
+      "body": [
+        "spectrum.ieee.org: Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break. Unlike traditional software whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from fool-proof. To mitigate this, companies typically severely constrain agents’ actions or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says Cami Novelli-Killeen , director of product management for neurosymbolic AI at AWS. “Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is that writing these rules has traditionally required expert mathematicians , says Novelli-Killeen. AWS’s new tool, called Greenlight, sidesteps this by using LLMs to automatically convert rules stated in natural language into formally verified policies that constrain an agent’s behavior at runtime. It can even suggest policies based on an agent’s role, and recommend updates as deployed agents encounter new situations. “This experience is all about helping a person who is the subject matter expert in this particular job, and translating their tribal knowledge, translating their common sense, translating what they know to be right and wrong about that job into very precise policies that an agent can follow deterministically,” says Novelli-Killeen. How AWS Greenlight prevents rogue agents Agents’ c",
+        "techmeme.com: Mark Sullivan / Fast Company : AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview With AWS Greenlight, Amazon is betting that mathematical proofs can give businesses the confidence to entrust AI agents with critical tasks."
+      ],
+      "l": [
+        {
+          "d": "spectrum.ieee.org",
+          "u": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261201/p47#a261201p47"
+        }
+      ],
+      "srcTitles": [
+        "AWS Bets Formal Logic Can Keep AI Agents in Line",
+        "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 52,
+      "signal": 49,
+      "sources": 1,
+      "ts": "2026-12-01T16:58:29.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "s": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "b": [
+        "deepmind.google: Accurate scientific data curation and citation verification with Google Antigravity"
+      ],
+      "body": [
+        "deepmind.google: New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+      ],
+      "l": [
+        {
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "srcTitles": [
+        "Accurate scientific data curation and citation verification with Google Antigravity"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 48,
       "sources": 3,
       "ts": "2026-11-30T22:05:02.000Z",
       "writtenSources": 2,
@@ -87,8 +224,58 @@
       ]
     },
     {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-01T16:30:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "OpenAI and AWS expand partnership at re:Invent",
+      "s": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "b": [
+        "openai.com: OpenAI and AWS expand partnership at re:Invent"
+      ],
+      "body": [
+        "openai.com: OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI and AWS expand partnership at re:Invent"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-01T10:25:16.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "s": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which com",
+      "b": [
+        "technologyreview.com: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
+      ],
+      "body": [
+        "technologyreview.com: Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry. The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key but very hard if you don’t. It has attracted renewed interest in recent years as part of a move toward cryptography that will be able to withstand attacks from future quantum computers. This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,. That would render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer. Ironically, though, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA. In a statement , Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes. (The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said. “We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said. “These results do, however, lower our long-term confidence in structured lattices, on w"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually"
+      ]
+    },
+    {
       "cat": "policy",
-      "signal": 44,
+      "signal": 40,
       "sources": 5,
       "ts": "2026-12-01T04:05:02.000Z",
       "writtenSources": 5,
@@ -132,6 +319,223 @@
         "Canadian government detects suspected AI-assisted cyberattack",
         "Canada detects suspected AI-assisted cyberattack",
         "Canada detects suspected AI-assisted cyberattack and warns some services could go offline"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 37,
+      "sources": 5,
+      "ts": "2026-12-01T16:57:00.000Z",
+      "writtenSources": 5,
+      "draft": true,
+      "h": "AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+      "s": "AI-generated ‘rage bait’ posts designed to profit from anger, expert says FOX10 News",
+      "b": [
+        "fox10tv.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+        "azfamily.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+        "wtok.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says"
+      ],
+      "body": [
+        "fox10tv.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says FOX10 News",
+        "azfamily.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says AZ Family",
+        "wtok.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says WTOK",
+        "fox5vegas.com: AI-generated ‘rage bait’ posts designed to profit from anger, expert says FOX5 Vegas"
+      ],
+      "l": [
+        {
+          "d": "fox10tv.com",
+          "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEhwVG0zWFdyYnpyamhUSWk3SjZOVVBqZTZlYk5uQV9iRzFvOERhOEdUd2h3eDdORFdxVTNFeDJRWVk3anBjejlacmtYNmtTYWxnMy1lSmZUSjBLVzBma01RV1FYR1pCZGNoMEdKQmg1bU1CTEh6M3hXYVZUVEs5ZUtyMnFLTHZwYVRZWlZhTFdJcUU2SmxQYS1LMVp3SFRJcEtickRscw?oc=5"
+        },
+        {
+          "d": "azfamily.com",
+          "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1hlWUZqelF2SGtIOHZYeFlxWVpmRTNVZVgtZG5tc0J1eTdjMXVVWEVuT1pVYzRILTU5b3V5VDJBVWFZQ3BPYmEySEw0bHAwLWxzOHpkLUM4YVMxV2QzNUlENFRZeThqaEJ5LS1vd3NkcDJERWpSc29jM2dLUlFFR1lOdEFjeWpWc1ZlWUdOV0d4YTV6MkdsTnZhVk5QT3d6OFdfVXBPcTI?oc=5"
+        },
+        {
+          "d": "wtok.com",
+          "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2FNVGNDRzFObnhnd3pXX3RMNU82eS1xRXhkZDdsaWxGbkZyYjhHSUdadEk0d0tzOEN1MjlyZHAwdGZpckJLYzFnNzZDck1VbjVfSUNyczNTZDJiN00weWVPMDlNNTdxNDFicU5tQTlvT0xidWFyVWZ0U3lBRTRSdTluXzZRZEsxaUNUc2p6aS02OUplem9ueG0zSTZGWjBwWklJ?oc=5"
+        },
+        {
+          "d": "fox5vegas.com",
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTVQTkVSU0U3eXFQcGF5X2lHNzB1TFd0QlhCRlF1VDFRZjlEUmtYMTEweFczTEU2Rk9DdEJSb2pRZVBVR08tSGhPcEtQU1dwdXV6LTc4eEFxb2lTNEZwdkxidlE0RUpKZHR2WERYbS1fNExTM0cyQ01Yb05BMjUwdmNtWjAyZUQyd0RsdHBOSmdBTzdJdktsYmJHQm9sWUpkN1poTU15MzVRZw?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+        "AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+        "AI-generated ‘rage bait’ posts designed to profit from anger, expert says",
+        "AI-generated ‘rage bait’ posts designed to profit from anger, expert says"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 37,
+      "sources": 3,
+      "ts": "2026-11-30T23:59:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "US judge admonishes lawyer who almost entirely depended on real-time AI use in court",
+      "s": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "b": [
+        "techcrunch.com: US judge admonishes lawyer who almost entirely depended on real-time AI use in court",
+        "reuters.com: US judge balks at lawyer using AI to answer questions in court",
+        "lawcommentary.com: Federal Judge Bans Lawyers From Using AI to Answer Questions in Court"
+      ],
+      "body": [
+        "techcrunch.com: Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+        "reuters.com: US judge balks at lawyer using AI to answer questions in court Reuters",
+        "lawcommentary.com: Federal Judge Bans Lawyers From Using AI to Answer Questions in Court Law Commentary"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5"
+        },
+        {
+          "d": "lawcommentary.com",
+          "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KTGwwZUkxc0dVNVBMVlFVSGhMWXpoRFpLdTd6WTRsMERsS3BhQTE5cmxSbG5WbS1zSEk2bGVoSVZXc2RUTWdKc1gtS1lxaGZWYjV3MzBDUXZXWjcwMEk4TFpzVFpLd3R4Y1hQWC04cUFzbzYz?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "US judge admonishes lawyer who almost entirely depended on real-time AI use in court",
+        "US judge balks at lawyer using AI to answer questions in court",
+        "Federal Judge Bans Lawyers From Using AI to Answer Questions in Court"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 36,
+      "sources": 2,
+      "ts": "2026-12-01T13:20:54.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content - ABC News",
+      "s": "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content ABC News - Breaking News, Latest News and Videos",
+      "b": [
+        "abcnews.com: 'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content - ABC News",
+        "gizmodo.com: ‘Slopaganda’ is Oxford Dictionaries’ 2026 Word of the Year"
+      ],
+      "body": [
+        "abcnews.com: 'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content ABC News - Breaking News, Latest News and Videos",
+        "gizmodo.com: ‘Slopaganda’ is Oxford Dictionaries’ 2026 Word of the Year Gizmodo"
+      ],
+      "l": [
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkVSQ3JaS2hZN3YtclZFMmtQN0U2bmkzU2ZzalVyb0NWeGViX2Z3RVJzZmZBTmxZcngtQUJLVXNMQWYyQjl0NnFEckduRU8wYW5lZUplUlkyeHZBOXk2cXpkYVE1Z0ZEcEdxTXNQb2VidS1kSnVPVnZYdmVDa28wQXhLRXBCT09UaHZPSXNtVWw2QW5ZZVkzT0V4b0x4ZmVmbGEtMnMwZnJoU3dWN2l30gG0AUFVX3lxTE0tMTU5R1hfQkNGMi1GT2ZFWEV0TmROUFNaRHdxVDJvbnhRS0VubGxlemtZQng2MlNtWV9scHBKQU5lQkc2OFhFb0VLdTJhaVpIWlpNYktMTlJhT3dWbXRLVXBSV3BFY2JpeS1ablJkS3FFMXlhQ2pkbjBITmFQd2tIalA1MG0zRDJwcWx6bjFLcEl0OGNmRkRHbWtJbjR6bHJHM1NxVDJQYzE0Nm9zNnVqcExIMg?oc=5"
+        },
+        {
+          "d": "gizmodo.com",
+          "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWGhvUnk4QUdCWEpETS05eV9neEQyWGVXMFVhTjFyMktSMHRDNkhNZXFURXB2cE9pRW5zT1Y4eHY4QzFCOXhKSkRTQkd3ZE00S3BXeHZVclNQUG5WcVFfZHNrUHpldkRIWVF5bXlTcDd0WElhRkI3YWM3OFE1RThFT1pSeXhOMmFzS1R4S3hnaw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "'Slopaganda' is Oxford's word of the year, reflecting concern about flood of AI-generated content - ABC News",
+        "‘Slopaganda’ is Oxford Dictionaries’ 2026 Word of the Year"
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-01T17:01:46.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "s": "Covered by 1 outlet.",
+      "b": [
+        "blog.google: CellGemma: Predicting cell responses to help accelerate cancer research"
+      ],
+      "body": [],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        }
+      ],
+      "srcTitles": [
+        "CellGemma: Predicting cell responses to help accelerate cancer research"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-01T15:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Building the next cognitive network",
+      "s": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ",
+      "b": [
+        "technologyreview.com: Building the next cognitive network"
+      ],
+      "body": [
+        "technologyreview.com: For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There s never a binary answer with 100% certainty. Whether it s drug discovery, logistics planning, financial modelling… there s a massive state space and you re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not. For decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve. In part, this means adding layers to current architectures to transform passive networks into active cognitive ecosystems, ones that can enable distributed systems of agentic AI to not only connect with each other but also think together, says Pandey. It also means fundamentally reimagining networks to do things like support quantum entanglement or create links that fluctuate in sync to connect oscillator and thermodynamic systems at the hardware layer. The silent failures in multi-agent systems Multi-ag"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+        }
+      ],
+      "srcTitles": [
+        "Building the next cognitive network"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-01T13:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Securing the enterprise with AI detection and response",
+      "s": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s",
+      "b": [
+        "technologyreview.com: Securing the enterprise with AI detection and response"
+      ],
+      "body": [
+        "technologyreview.com: A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain. The shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.” Key findings from the report include: AI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk. Governance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms. AI detection and response"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+        }
+      ],
+      "srcTitles": [
+        "Securing the enterprise with AI detection and response"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-01T12:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Raising the stakes for enterprise networks with AI modernization",
+      "s": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is ad",
+      "b": [
+        "technologyreview.com: Raising the stakes for enterprise networks with AI modernization"
+      ],
+      "body": [
+        "technologyreview.com: Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening. As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a recent study . DOWNLOAD THE REPORT This report explores how treating network modernization as an on-going strategy rather than a one-off project can help organizations adapt in the face of disruption and uncertainty. Key findings from the report include: AI may force companies to shift from a cloud-first approach to routing workloads. Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users. Enterprises may need to fundamentally reconsider their network architecture to meet these requirements. AI inference is pushing infrastructure back on premises. Inference typically requires real-time processing and is sensitive to latency, making hosting such capabilities on distant hyperscale clouds neither economical nor practical. Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows. Large enterprises may need on-premises or near-premises inference, which reverses years of cloud-first consolidation and forces new approaches to data center architecture, connectivity, and physical infrastructure. AI workloads"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+        }
+      ],
+      "srcTitles": [
+        "Raising the stakes for enterprise networks with AI modernization"
       ]
     }
   ]
