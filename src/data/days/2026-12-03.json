@@ -2,8 +2,115 @@
   "date": "2026-12-03",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-03T16:40:08.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "s": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
+      "b": [
+        "techcrunch.com: Huang explains why Nvidia banned Megaspeed in June 2025",
+        "techmeme.com: Jensen Huang says Nvidia's Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit (Brody Ford/Bloomberg)"
+      ],
+      "body": [
+        "techcrunch.com: Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+        "techmeme.com: Brody Ford / Bloomberg : Jensen Huang says Nvidia's Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit Nvidia Corp. Chief Executive Officer Jensen Huang offered new details about how the company became suspicious that Megaspeed International was involved in chip smuggling."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261203/p45#a261203p45"
+        }
+      ],
+      "srcTitles": [
+        "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "Jensen Huang says Nvidia's Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit (Brody Ford/Bloomberg)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 52,
+      "sources": 1,
+      "ts": "2026-12-03T18:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Introducing mid-conversation instructions in the Gemini API",
+      "s": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "b": [
+        "blog.google: Introducing mid-conversation instructions in the Gemini API"
+      ],
+      "body": [
+        "blog.google: Update system instructions and tools mid-conversation while preserving your prompt cache."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "srcTitles": [
+        "Introducing mid-conversation instructions in the Gemini API"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-03T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "s": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "b": [
+        "openai.com: Intuit and OpenAI build NightFalcon to secure complex workflows"
+      ],
+      "body": [
+        "openai.com: NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/intuit/"
+        }
+      ],
+      "srcTitles": [
+        "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-03T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "3 Gemini holiday trends — and prompts to try",
+      "s": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "b": [
+        "blog.google: 3 Gemini holiday trends — and prompts to try"
+      ],
+      "body": [
+        "blog.google: See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "srcTitles": [
+        "3 Gemini holiday trends — and prompts to try"
+      ]
+    },
+    {
       "cat": "products",
-      "signal": 48,
+      "signal": 44,
       "sources": 2,
       "ts": "2026-12-02T22:25:03.000Z",
       "writtenSources": 2,
@@ -31,6 +138,145 @@
       "srcTitles": [
         "Artificial intelligence on the main stage",
         "The New York Times. . Jensen Huang, Nvidia’s chief executive, made a surprise appearance at the company’s conference in Washington on Wednesday. Midway through a panel about artificial intelligence agents, the audience gasped as he stepped on stage. In this episode of “The Call,” Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference. “The Call” is a new video series that reaches on-the-ground New York Times reporters and newsmakers in the middle of the biggest stories of the day."
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 33,
+      "sources": 3,
+      "ts": "2026-12-03T16:15:01.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness",
+      "s": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness Yahoo Finance",
+      "b": [
+        "finance.yahoo.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness",
+        "fool.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness",
+        "theglobeandmail.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness"
+      ],
+      "body": [
+        "finance.yahoo.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness Yahoo Finance",
+        "fool.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness The Motley Fool",
+        "theglobeandmail.com: Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness The Globe and Mail"
+      ],
+      "l": [
+        {
+          "d": "finance.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlOMjFXRlpDaVdGZ1ozTzg5TlgtcEdJVy0xaTZNX2JIVUNGYzd5LWVNX1o3aWszbi1HVkRmcmliTTZFQWFmbVVTdHhhcmtYOHlkX3lwTERDUGJvRXYtNXMxYm1JQklTOFVmQkFRbHFWQko4SkJnbkNDX0NGZ3pHNDBhaUNqdWZETGlHeXZuM0Y2SFpnQUF2MGVZMDhvOFBTR0pUdWJn?oc=5"
+        },
+        {
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeV9qeVNsdU5aRHgwVmFpZThuTG4wT2pDd0Z1UVRiUXdtWDlYUkpjWElUb3V5ZkkzZGxvdFNXRVR3R1lucjZvcVZWVE80ejR2MmZnbU42aFd4eXFIWlB3TUlSRWlxY29YTE94OUhkMlJFYUlGYmNGYzJpTEZkd1JzZjR0Q2MtdXVkVjhQOWdfQnlTdzRScmc1SEU4VGYtWklNTE5xcUNibklEZHhHNnlmNE00QVVCNXZkcnpPdWxYNXZTeVNqVjNNTDJqelFvaE1XQWpSZ3hvaEE5Nk5v?oc=5"
+        },
+        {
+          "d": "theglobeandmail.com",
+          "u": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSThGdXJkQ2tYRXBUb1NDOUhWV2l3WDZqRVJhdWg1OTNRLTFwR08tazJYdFdhRVlmR2QxNG9Wc2stSmp0OTFWNXM5OWN3WXZnT3dLYWlVQ0pRVnNRazhzVmFidy1XeEJRUU9xTHU1aW1Rby1CVm1OUi1ralRJUW1YWjJiVm91OHZ0WGNDUGp2elJKc2FyQm5PdnMwU2pJVzVGZ1czSndnTVFXdDdUQW40ZjlxeG9sMzM3OXgydklGNWZUWHpERW1iR1RiRTVNbDRQNDg2UFhQMzlDS3lKUUZJd2Q1TUNCR0t3RHFOeE85R21iV2IxRUh0SEprUE9xMEM0alA1M2s2eVFlUjVKN0lvM0lTWk1kSU1WZGY2WWt5Q3N4OS1tWjVvbUhMVUNrQQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness",
+        "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness",
+        "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-03T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Rethinking governance for AI at scale",
+      "s": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa",
+      "b": [
+        "technologyreview.com: Rethinking governance for AI at scale"
+      ],
+      "body": [
+        "technologyreview.com: The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage. DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored. Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says. To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live. The findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others. Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight."
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+        }
+      ],
+      "srcTitles": [
+        "Rethinking governance for AI at scale"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-03T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Building for two complementary modes of AI work",
+      "s": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
+      "b": [
+        "technologyreview.com: Building for two complementary modes of AI work"
+      ],
+      "body": [
+        "technologyreview.com: To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself? Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place. The limits of human-in-the-loop thinking According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels ): L1: Information retrieval. Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies). L2: Bounded execution. Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks). L3: Policy interpretation. Weighs evidence, approvals, and except"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+        }
+      ],
+      "srcTitles": [
+        "Building for two complementary modes of AI work"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-03T12:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "How we measure alignment",
+      "s": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "b": [
+        "openai.com: How we measure alignment"
+      ],
+      "body": [
+        "openai.com: We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/how-we-measure-alignment/"
+        }
+      ],
+      "srcTitles": [
+        "How we measure alignment"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-03T08:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Pillsbury is rethinking access to its collective legal knowledge",
+      "s": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "b": [
+        "openai.com: Pillsbury is rethinking access to its collective legal knowledge"
+      ],
+      "body": [
+        "openai.com: Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/pillsbury/"
+        }
+      ],
+      "srcTitles": [
+        "Pillsbury is rethinking access to its collective legal knowledge"
       ]
     }
   ]
