@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 48,
+      "signal": 44,
       "sources": 2,
       "ts": "2026-12-04T01:20:05.000Z",
       "writtenSources": 2,
@@ -34,8 +34,72 @@
       ]
     },
     {
+      "cat": "policy",
+      "signal": 43,
+      "sources": 3,
+      "ts": "2026-12-04T13:57:34.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "DoorDash systems were hacked using ‘automated AI tools’",
+      "s": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac",
+      "b": [
+        "theverge.com: DoorDash systems were hacked using ‘automated AI tools’",
+        "techmeme.com: Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+        "cleveland.com: China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know"
+      ],
+      "body": [
+        "theverge.com: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [ ]",
+        "techmeme.com: New York Times : Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+        "cleveland.com: China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know Cleveland.com"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261204/p31#a261204p31"
+        },
+        {
+          "d": "cleveland.com",
+          "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjZmS1FrVGtvWHpvM3IySldSaUJmdTRoX0EyUU5GcXVHUE12SUE0SlBmZnhrYnZOT0xpV2JSaE9DSjBkTWc3c2RlLUFtdV8weThYTExjT2NqcTJUb0hOajBSSmFrMUc0QWxtOXFVVXA5aDlVVjJ2d2pGYk8yRzNDMDZQcE1fdmxRZVc3UTRPckFwSlN2b2V0OS1yQ1FxSVNYN09HWFpTR3ZYbGZVMzNJQ01scnJOVUZraXN2NdIB0AFBVV95cUxQbTlocTNTMmtYWm1JVllOdHFLcl9kb2F0SXNSanhfWEhBbzdzekxvM0otbUxZSkh3d2N4allIaU9LR0ItREpNWUQxanNESFQ3OThfOW96MnNqSWpYZE5yc2RXVXJkZGNWeWtfX0dVaWRGQVM2NFE3c3JKNnVjcmZWazNsX3FDcGdUUlJPenJob21aTklhRWxRekktVnZXVkx1UTBZWG5obTlUOGRNcjNkLWw0WnhDRU5vV1owcUsxRDRYNkRiNHNRRUFGWkdjc3gx?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "DoorDash systems were hacked using ‘automated AI tools’",
+        "Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+        "China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 37,
+      "signal": 34,
+      "sources": 1,
+      "ts": "2026-12-04T16:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Expanding AI access for California’s public servants",
+      "s": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "b": [
+        "openai.com: Expanding AI access for California’s public servants"
+      ],
+      "body": [
+        "openai.com: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "srcTitles": [
+        "Expanding AI access for California’s public servants"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 33,
       "sources": 2,
       "ts": "2026-12-04T13:14:20.000Z",
       "writtenSources": 2,
@@ -67,32 +131,7 @@
     },
     {
       "cat": "models",
-      "signal": 37,
-      "sources": 1,
-      "ts": "2026-12-04T16:00:00.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "Expanding AI access for California’s public servants",
-      "s": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "b": [
-        "openai.com: Expanding AI access for California’s public servants"
-      ],
-      "body": [
-        "openai.com: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-      ],
-      "l": [
-        {
-          "d": "openai.com",
-          "u": "https://openai.com/index/expanding-ai-access-california-government/"
-        }
-      ],
-      "srcTitles": [
-        "Expanding AI access for California’s public servants"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 34,
+      "signal": 30,
       "sources": 2,
       "ts": "2026-12-04T10:09:32.000Z",
       "writtenSources": 2,
@@ -124,7 +163,7 @@
     },
     {
       "cat": "models",
-      "signal": 32,
+      "signal": 29,
       "sources": 2,
       "ts": "2026-12-04T18:00:01.000Z",
       "writtenSources": 2,
@@ -156,7 +195,7 @@
     },
     {
       "cat": "funding",
-      "signal": 30,
+      "signal": 26,
       "sources": 2,
       "ts": "2026-12-04T05:00:00.000Z",
       "writtenSources": 2,
@@ -191,7 +230,7 @@
     },
     {
       "cat": "models",
-      "signal": 17,
+      "signal": 15,
       "sources": 2,
       "ts": "2026-12-04T03:55:43.000Z",
       "writtenSources": 2,
