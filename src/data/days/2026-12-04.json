@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 52,
+      "signal": 48,
       "sources": 2,
       "ts": "2026-12-04T01:20:05.000Z",
       "writtenSources": 2,
@@ -56,18 +56,107 @@
           "u": "https://www.techmeme.com/261204/p16#a261204p16"
         },
         {
-          "d": "nbcnews.com",
-          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5"
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5"
         }
       ],
       "srcTitles": [
         "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
-        "King Charles III and AI tech leaders unveil principles to head off ‘existential risks’"
+        "King Charles and tech giants set out principles for human-centred AI"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 37,
+      "sources": 1,
+      "ts": "2026-12-04T16:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Expanding AI access for California’s public servants",
+      "s": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "b": [
+        "openai.com: Expanding AI access for California’s public servants"
+      ],
+      "body": [
+        "openai.com: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/expanding-ai-access-california-government/"
+        }
+      ],
+      "srcTitles": [
+        "Expanding AI access for California’s public servants"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-04T10:09:32.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
+      "s": "Arjun Kharpal / CNBC : Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its largest capitulation day ever , with $4B in losses Bitcoin fell belo",
+      "b": [
+        "techmeme.com: Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
+        "bbc.com: Bitcoin hits two-year low over AI encryption fears"
+      ],
+      "body": [
+        "techmeme.com: Arjun Kharpal / CNBC : Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its largest capitulation day ever , with $4B in losses Bitcoin fell below the $50,000 mark for the first time in two years on Friday on fears artificial intelligence would one day crack its encryption.",
+        "bbc.com: Bitcoin hits two-year low over AI encryption fears BBC"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261204/p27#a261204p27"
+        },
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
+        "Bitcoin hits two-year low over AI encryption fears"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 32,
+      "sources": 2,
+      "ts": "2026-12-04T18:00:01.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Chandra team uses machine learning to describe cosmic images faster",
+      "s": "Chandra team uses machine learning to describe cosmic images faster Phys.org",
+      "b": [
+        "phys.org: Chandra team uses machine learning to describe cosmic images faster",
+        "hpcwire.com: Chandra Team Uses Machine Learning to Describe Cosmic Images Faster"
+      ],
+      "body": [
+        "phys.org: Chandra team uses machine learning to describe cosmic images faster Phys.org",
+        "hpcwire.com: Chandra Team Uses Machine Learning to Describe Cosmic Images Faster HPCwire"
+      ],
+      "l": [
+        {
+          "d": "phys.org",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvUlR5N1NQSjItVUZ3X2Jta3BwN2hhNmxIRTlvdE5NNklmVU5BQnV3ZjFJV1ByeE9xQm42ZEJ5X1RqbXJUeWk3cVpxLTdRWUVEZWVWel9JMXU0T21FZFRXVDNvWlJ2VWZ2U1JMeVRpd3BrMTJ3d1h5bw?oc=5"
+        },
+        {
+          "d": "hpcwire.com",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Chandra team uses machine learning to describe cosmic images faster",
+        "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster"
       ]
     },
     {
       "cat": "funding",
-      "signal": 34,
+      "signal": 30,
       "sources": 2,
       "ts": "2026-12-04T05:00:00.000Z",
       "writtenSources": 2,
@@ -102,7 +191,7 @@
     },
     {
       "cat": "models",
-      "signal": 21,
+      "signal": 17,
       "sources": 2,
       "ts": "2026-12-04T03:55:43.000Z",
       "writtenSources": 2,
