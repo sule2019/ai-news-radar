@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 56,
+      "signal": 52,
       "sources": 2,
       "ts": "2026-12-04T01:20:05.000Z",
       "writtenSources": 2,
@@ -35,7 +35,74 @@
     },
     {
       "cat": "models",
-      "signal": 25,
+      "signal": 37,
+      "sources": 2,
+      "ts": "2026-12-04T13:14:20.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+      "s": "Politico : King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development LONDON - King Charles III reconvened membe",
+      "b": [
+        "techmeme.com: King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+        "nbcnews.com: King Charles III and AI tech leaders unveil principles to head off ‘existential risks’"
+      ],
+      "body": [
+        "techmeme.com: Politico : King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development LONDON - King Charles III reconvened members of the AI elite on Friday to launch a batch of guiding principles for AI development.",
+        "nbcnews.com: King Charles III and AI tech leaders unveil principles to head off ‘existential risks’ NBC News"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261204/p16#a261204p16"
+        },
+        {
+          "d": "nbcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "King Charles and AI leaders unveil the Dumfries House Principles for AI, a set of 10 non-binding guiding principles for responsible AI development (Politico)",
+        "King Charles III and AI tech leaders unveil principles to head off ‘existential risks’"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-04T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Reframing reality",
+      "s": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot",
+      "b": [
+        "theverge.com: Reframing reality",
+        "arxiv.org: Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality",
+        "arxiv.org: CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations"
+      ],
+      "body": [
+        "theverge.com: AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [ ]",
+        "arxiv.org: arXiv:2612.05985v1 Announce Type: cross Abstract: Real-time avatars are central to games, social computing, and Mixed Reality (MR), but existing pipelines often resolve modular asset descriptions into monolithic runtime objects, making live customization and generative updates difficult.",
+        "arxiv.org: arXiv:2606.00123v2 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) have shown strong performance on medical public benchmarks, but existing evaluations remain limited as clinically grounded assessments because they often rely on isolated inputs lacking study-level structure and simplified, recognition-style tasks that are far from real diagnostic workflows. We introduce CardioLens, a leakage-resistant evaluation testbed using multi-sequence Cardiovascular Magnetic Resonance (CMR), constructed from non-public hospital archives via a rigorous report-to-QA construction and verification pipeline. CardioLens is built from 473,896 slices and 13,494 verified QA pairs across 4D Cine, LGE, perfusion, and T2-weighted imaging, and evaluates three stages of CMR interpretation: image understanding, report generation, and disease diagnosis. Across 24 state-of-the-art MLLMs, CardioLens reveals a substantial clinical reality gap. Models perform poorly overall, with performance degrading along the CMR workflow. Confusion analysis further reveals a category-collapse failure mode: models often default to frequent abnormal categories rather than reliably distinguishing clinical categories. To assess the influence of MLLM-compatible input construction, we compare random, clinically-motivated, and data-driven selection protocols under different slice budgets; performance changes only marginally, typically by about 1\\%. Explicit reasoning prompts also fail to rescue performance, with reduced recall suggesting a shift toward more conservative predictions. These results show that current MLLMs remain far from reliable CMR interpretation, where clinical decisions require integrating distributed evidence across sequences, views, and temporal phases. By exposing where and how current MLLMs fall short, CardioLens provides a clinically grounded testbed for developing the next generation of MLLMs toward real-world clinical deployment."
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.05985"
+        }
+      ],
+      "srcTitles": [
+        "Reframing reality",
+        "Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality",
+        "CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 21,
       "sources": 2,
       "ts": "2026-12-04T03:55:43.000Z",
       "writtenSources": 2,
