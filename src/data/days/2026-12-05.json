@@ -3,7 +3,39 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 50,
+      "signal": 58,
+      "sources": 2,
+      "ts": "2026-12-05T09:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "s": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "b": [
+        "openai.com: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "simonwillison.net: Quoting Joint statement from OpenAI and Anthropic"
+      ],
+      "body": [
+        "openai.com: OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "simonwillison.net: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai"
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "d": "simonwillison.net",
+          "u": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        }
+      ],
+      "srcTitles": [
+        "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "Quoting Joint statement from OpenAI and Anthropic"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
       "sources": 2,
       "ts": "2026-12-04T22:06:59.000Z",
       "writtenSources": 2,
@@ -31,6 +63,115 @@
       "srcTitles": [
         "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
         "Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 37,
+      "sources": 2,
+      "ts": "2026-12-05T16:22:57.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "s": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "b": [
+        "techcrunch.com: YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "ukrmedia.news: YouTube ends subscription payouts for AI-generated music"
+      ],
+      "body": [
+        "techcrunch.com: YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "ukrmedia.news: YouTube ends subscription payouts for AI-generated music UkrMedia News"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "d": "ukrmedia.news",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NjMV9ZdVloTkE2RlZoLS15Z2licEFxM0NjZWFSbFJhNHZla3dnUUc5RWpZZ3JWa0p2MzVXcG1YMTRQOWxZbm9ZcmRDeFl0alJSMl8zejVQVXJjZHZqaUYyWWEta2d0NEVmcGZ3MkMxaEFYeXFJaFpob1JmZjlVUV9jcVJRMl91NTNHVUowUW1KdE1vRlozZ0MtT2Y?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "YouTube ends subscription payouts for AI-generated music"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 32,
+      "sources": 4,
+      "ts": "2026-12-05T13:48:12.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "s": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead CNBC",
+      "b": [
+        "cnbc.com: British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+        "cbsnews.com: British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
+        "reuters.com: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+      ],
+      "body": [
+        "cnbc.com: British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead CNBC",
+        "cbsnews.com: British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\" CBS News",
+        "reuters.com: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+        "dw.com: UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks' DW.com"
+      ],
+      "l": [
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN002SkozMml3TkRLYV9reWt0YkdpdHkzSmtsdWVMNTA5RmtmMl8tWkpwVGZ0OGdBeEdaV196UVQ2c0c5cktNeWdjTzdXb2ticEkzSUJlUnF1ME5Hc3BlNDhyYWwtMnFFR0RxZXA3dERlT3RuRVR3SC1tRXRnWXVqVjdrdDJVV3oxN1FrSzlRVXFiTk5tdG1qVXZRMFdjZWZ0SUN4UNIBqgFBVV95cUxQSk1MWC1ndHlLWi01dExJcDk3UlY1VUQwcUsyYWxsTU5UWFFqUy1RaWdGTGRYdlA1QncyS2pBelg0aC1PRHpnem51MWdSTDBwYlIwNlhWSThZVjJCaWZtWW43aURtRDdJaWF3aVNkMVl6VUFPbDkzNEZpWk5qQll5ZDBValp4NTRMS2dfeHNfUmM2RElycUVlVmdJd1huS1JHUldQSlZXZHF3QQ?oc=5"
+        },
+        {
+          "d": "cbsnews.com",
+          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5"
+        },
+        {
+          "d": "dw.com",
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+        "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
+        "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+        "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-05T12:15:02.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+      "s": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. The Motley Fool",
+      "b": [
+        "fool.com: Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+        "aol.com: Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle."
+      ],
+      "body": [
+        "fool.com: Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. The Motley Fool",
+        "aol.com: Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. AOL.com"
+      ],
+      "l": [
+        {
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5"
+        },
+        {
+          "d": "aol.com",
+          "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ISnJjTDlPMUIwZkRQbUFVMjVSQ3BEeU55bm1BYXhiUDNmYUJyc2pIcV9Ib2F6aVo4cTFQTWlWMGU3R2k0TnIwZ09sZ19LaHVOYTU4QU1VM2xWSVF4Nnlqc0JxbE1mRDN3dXNfWG82ak55X1VZQjdJ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+        "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle."
       ]
     }
   ]
