@@ -2,6 +2,51 @@
   "date": "2026-12-05",
   "stories": [
     {
+      "cat": "research",
+      "signal": 70,
+      "sources": 4,
+      "ts": "2026-12-05T17:35:01.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "s": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
+      "b": [
+        "theverge.com: OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "techmeme.com: Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+        "wral.com: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+      ],
+      "body": [
+        "theverge.com: OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [ ]",
+        "techmeme.com: Anthropic : Anthropic and OpenAI confirm their researchers found weaknesses in some of the cryptography that protects the internet , but the findings don't affect NIST PQC In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses",
+        "wral.com: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online WRAL",
+        "audacy.com: AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Audacy"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261205/p12#a261205p12"
+        },
+        {
+          "d": "wral.com",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLVl4bzZsTVdUX0E5S25JaHl6VXcxVmRvUkl0NzFNMmw5X1dwQ2VIQ0JmZkQ3dUlhXzRnZkNQY2wtTG5BU2JYWGFsTENuS0I0aWJGeXNLbjJSUFR1Vkh4clpjLUZUakFaSjRBWHFqc29QTG05TWdEME41LXZVajBYWkhWdGlnWTFldV9PSHhCNFNJLVdGQ25xaThYTkxKcGxES0dsaHRhMWVSSDNUdXo4X3lWTW9nMWF0dTRldmJoUHprQ21hM29CZlRSRVJfQQ?oc=5"
+        },
+        {
+          "d": "audacy.com",
+          "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdfWjhJbk1wLWRRd0hRQ1A5aWlVX3AyUVVMVVRUTkg3MU9qUWgwTWRKaXE4TFZ4THhCczNzVzd0cXVwdzdrWWpLek8xbFVxMGtjR0hGMUc4eWZjUXY5S3c4MkVieW5BREVQSFRmcG53SUJLRnlLbnJUaEZqVkhMTDNzX2Q2QXVTdzljeGF6ZjJRX2c0LWJTQ1Izb0VtRWQ0MFlqYTVMREdxY09OX2N0ek1Pb0hocnAxODJLVDY1UnBaZVluckZiNGZ6aWtvMnNvbHd5NWZLWWQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+        "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 58,
       "sources": 2,
@@ -21,7 +66,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          "u": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
           "d": "simonwillison.net",
@@ -35,7 +80,7 @@
     },
     {
       "cat": "models",
-      "signal": 46,
+      "signal": 42,
       "sources": 2,
       "ts": "2026-12-04T22:06:59.000Z",
       "writtenSources": 2,
@@ -67,7 +112,7 @@
     },
     {
       "cat": "models",
-      "signal": 37,
+      "signal": 34,
       "sources": 2,
       "ts": "2026-12-05T16:22:57.000Z",
       "writtenSources": 2,
@@ -99,7 +144,7 @@
     },
     {
       "cat": "models",
-      "signal": 32,
+      "signal": 28,
       "sources": 4,
       "ts": "2026-12-05T13:48:12.000Z",
       "writtenSources": 4,
@@ -144,7 +189,7 @@
     },
     {
       "cat": "models",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-05T12:15:02.000Z",
       "writtenSources": 2,
