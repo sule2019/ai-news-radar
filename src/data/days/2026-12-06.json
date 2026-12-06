@@ -2,8 +2,85 @@
   "date": "2026-12-06",
   "stories": [
     {
+      "cat": "products",
+      "signal": 61,
+      "sources": 4,
+      "ts": "2026-12-05T23:12:52.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "s": "Mark Gurman / Bloomberg : Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots The company dis",
+      "b": [
+        "techmeme.com: Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+        "simonwillison.net: Datasette Agent",
+        "simonwillison.net: datasette-llm 0.2a0"
+      ],
+      "body": [
+        "techmeme.com: Mark Gurman / Bloomberg : Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots The company discusses building an App Store for AI agents. Apple needs to rethink the iPhone's software for the AI era, not replace the iPhone itself.",
+        "simonwillison.net: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+        "simonwillison.net: Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+        "bbc.com: I let an AI agent organise my life and it became weirdly protective of me BBC"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261206/p7#a261206p7"
+        },
+        {
+          "d": "simonwillison.net",
+          "u": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+        },
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdWh2RTkzYXhyblp1N21fVnZfQlRaaEswNjFIVUpWRjZLeGFkdGlrZnB4UXpVUDBHbmFodkNOeGR6Mklucy1JdXVYRkZBRGFtUndaVl81aEVRMmM?oc=5"
+        },
+        {
+          "d": "lemonde.fr",
+          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUEFyT1czMzB5d3A3Y084dGlQU1NsTzBwZnNnN2p0RTFZck1BX1RkX2h5ci1tcjA4bW5hZXozZWJHbFllN0ttaGZBWUs3Mm83d25GclBaSjlOcUxPdE5VNVdjdDR1MmxpRjA5cWVDNFZVM3dyaGRyMkh3RmFuaWE3bGNTbm41aFdVaUhoWk80RTYzS3JFNlBTWS1lY29SNmFyUms4N1Y5NkVCSjdaZE5sTERfR2JqQlZfaG0waWtJLWtILVR5ZUhxNG9kTHFQRDlwMTRkd1JaaWpjMDh6UXg4MFllc29NaEh1akYzYy1jeERxZmtBanFXbGZ2UHBoZ2FSaXoxaE90Ykoxcm9abVdTemJn?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+        "Datasette Agent",
+        "datasette-llm 0.2a0",
+        "I let an AI agent organise my life and it became weirdly protective of me"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 37,
+      "sources": 2,
+      "ts": "2026-12-06T14:43:37.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+      "s": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models Jonathan ",
+      "b": [
+        "techmeme.com: UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+        "bbc.com: Business secretary warns against laws to slow AI development"
+      ],
+      "body": [
+        "techmeme.com: Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk",
+        "bbc.com: Business secretary warns against laws to slow AI development BBC"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261206/p8#a261206p8"
+        },
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+        "Business secretary warns against laws to slow AI development"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-06T00:00:00.000Z",
       "writtenSources": 2,
