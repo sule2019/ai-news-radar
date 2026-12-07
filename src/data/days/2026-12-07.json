@@ -2,8 +2,40 @@
   "date": "2026-12-07",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 48,
+      "sources": 2,
+      "ts": "2026-12-07T01:40:14.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI's Altman says US government to oversee cryptography",
+      "s": "OpenAI's Altman says US government to oversee cryptography Tech Xplore",
+      "b": [
+        "techxplore.com: OpenAI's Altman says US government to oversee cryptography",
+        "france24.com: US government seeks oversight of AI cryptography work, Altman says"
+      ],
+      "body": [
+        "techxplore.com: OpenAI's Altman says US government to oversee cryptography Tech Xplore",
+        "france24.com: US government seeks oversight of AI cryptography work, Altman says France 24"
+      ],
+      "l": [
+        {
+          "d": "techxplore.com",
+          "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUExYV0lxWEhVR0k3clU1dHhxQVBtdVZ6QUMxOGxqRmxUVDBDSTVRTjhYLWJNbDhBOVBId3BveEhjM0FCVU4wU25qNEhXNkpYWnVLZlV0bEJQSWZicF9JUHZOLVRZejBBUHdrck1OVFVjdEVieUFRb00xRHdHU2xsTw?oc=5"
+        },
+        {
+          "d": "france24.com",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTE14LURsaEVHX1RDWUc5bUJlckp3YkhER0FVZy1WVEVkX0hkWkdha1lXSHhIVFgzRkNEeVFuUzdRN0JyeVVQU213Vk1TcXFoWEpqZnlrZ0RBYVJSSFJEM0JKTTRiUllJSmt4TmkxMFVKSHNLalgtQ2hQMTRfUTFFaGNuRndDbHJRMk1xVkhGSGdONElJNWg3SlVR?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI's Altman says US government to oversee cryptography",
+        "US government seeks oversight of AI cryptography work, Altman says"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 29,
+      "signal": 26,
       "sources": 2,
       "ts": "2026-12-07T05:02:00.000Z",
       "writtenSources": 2,
