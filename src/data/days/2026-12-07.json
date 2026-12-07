@@ -2,8 +2,58 @@
   "date": "2026-12-07",
   "stories": [
     {
+      "cat": "funding",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-07T18:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "s": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "b": [
+        "blog.google: Join Google and Kaggle’s new AI Evaluation Intensive"
+      ],
+      "body": [
+        "blog.google: Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+        }
+      ],
+      "srcTitles": [
+        "Join Google and Kaggle’s new AI Evaluation Intensive"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-07T11:21:08.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "OpenAI s chief scientist: “We must establish a stopping point”",
+      "s": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an ar",
+      "b": [
+        "technologyreview.com: OpenAI s chief scientist: “We must establish a stopping point”"
+      ],
+      "body": [
+        "technologyreview.com: Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns. Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months. “Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself)"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI s chief scientist: “We must establish a stopping point”"
+      ]
+    },
+    {
       "cat": "policy",
-      "signal": 48,
+      "signal": 44,
       "sources": 2,
       "ts": "2026-12-07T01:40:14.000Z",
       "writtenSources": 2,
@@ -35,7 +85,32 @@
     },
     {
       "cat": "models",
-      "signal": 26,
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-07T18:28:21.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "s": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information",
+      "b": [
+        "technologyreview.com: AI’s cryptography scare exposed a communication problem that isn’t going away"
+      ],
+      "body": [
+        "technologyreview.com: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build. Before the results were public, Steve Weis, a researcher at Anthropic, posted on X , without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough. The next day, Anthropic released the paper and its ( underwhelming ) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to stronge"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        }
+      ],
+      "srcTitles": [
+        "AI’s cryptography scare exposed a communication problem that isn’t going away"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-07T05:02:00.000Z",
       "writtenSources": 2,
