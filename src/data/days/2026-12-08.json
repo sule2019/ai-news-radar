@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 79,
-      "sources": 11,
+      "signal": 82,
+      "sources": 10,
       "ts": "2026-12-08T07:00:00.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -24,26 +24,26 @@
           "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         },
         {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5"
+        },
+        {
           "d": "simonwillison.net",
           "u": "https://simonwillison.net/2026/Dec/8/anthropic/"
         },
         {
-          "d": "wired.com",
-          "u": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
-        },
-        {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261208/p36#a261208p36"
-        },
-        {
-          "d": "+7"
+          "d": "+6"
         }
       ],
       "srcTitles": [
         "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "Quoting Anthropic",
-        "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-        "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security (Claude)"
+        "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "Anthropic bans Claude from work that could break encryption",
+        "Quoting Anthropic"
       ]
     },
     {
@@ -85,7 +85,38 @@
     },
     {
       "cat": "policy",
-      "signal": 61,
+      "signal": 60,
+      "sources": 2,
+      "ts": "2026-12-08T14:20:38.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Nano Banana 3 brings precise creative control to your images",
+      "s": "Covered by 2 outlets.",
+      "b": [
+        "blog.google: Nano Banana 3 brings precise creative control to your images",
+        "theverge.com: Google’s Nano Banana 3 AI image generator can match your custom style"
+      ],
+      "body": [
+        "theverge.com: Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [ ]"
+      ],
+      "l": [
+        {
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        }
+      ],
+      "srcTitles": [
+        "Nano Banana 3 brings precise creative control to your images",
+        "Google’s Nano Banana 3 AI image generator can match your custom style"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 58,
       "sources": 2,
       "ts": "2026-12-08T17:00:00.000Z",
       "writtenSources": 2,
@@ -117,39 +148,8 @@
     },
     {
       "cat": "policy",
-      "signal": 60,
-      "sources": 2,
-      "ts": "2026-12-08T14:20:38.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Nano Banana 3 brings precise creative control to your images",
-      "s": "Covered by 2 outlets.",
-      "b": [
-        "blog.google: Nano Banana 3 brings precise creative control to your images",
-        "theverge.com: Google’s Nano Banana 3 AI image generator can match your custom style"
-      ],
-      "body": [
-        "theverge.com: Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [ ]"
-      ],
-      "l": [
-        {
-          "d": "blog.google",
-          "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
-        },
-        {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-        }
-      ],
-      "srcTitles": [
-        "Nano Banana 3 brings precise creative control to your images",
-        "Google’s Nano Banana 3 AI image generator can match your custom style"
-      ]
-    },
-    {
-      "cat": "policy",
-      "signal": 59,
-      "sources": 7,
+      "signal": 54,
+      "sources": 4,
       "ts": "2026-12-08T12:00:01.000Z",
       "writtenSources": 7,
       "draft": true,
@@ -172,77 +172,61 @@
           "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5"
         },
         {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWtIBngFBVV95cUxQeEtGbTFzY0dZbEZDSmNua0JVUjQ0NlowdWNzbjhUcnJoSHVPSlJWcXdkZVotZWJPVmRFWFBOSlJpRlVScGoxbGRVMlZhVjlOQVR6RjhOVHBRTU40bzliQVZaazlWTW5YM3R5YWw4NldYN19fWF9KUnQ1dnBaenJHMFdGU1FhMmR0UC15U0hfUGNOX3duS1hYX3pvYVBpdw?oc=5"
+        },
+        {
           "d": "theguardian.com",
           "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5"
         },
         {
-          "d": "abcnews.com",
-          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWg?oc=5"
-        },
-        {
           "d": "thehill.com",
           "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUE2bkNTRUtfRkMtR0ZlOFlUS0Y4MVdIVU1aXzk2REhaaTBFX19VdS1uY3lxOW5YbEF6LU52ZmRMZ2o4TVVzalNVRmZ6dWpoTjNISlBZVzFnaFVSQjF5WWZfLTVlUXpud1lpdmtpQ1JLRWFaallZdFJvd1VjWlZEa3BXUWlZNlN10gGOAUFVX3lxTFBnbHRDVGdoZGNuMFJDMTZNVVN6OFZxYnVUR3kxajI3Tml0Q0cwRXFkemZpeEhPZkZncFpNbkNTVDktMkVqSzVMOU5SSWlTSGVNbVRESjA1ZzNWT2d4a2RYWlNBSk9JcE5mQktWRmRyZzFSY2VIYXh2MTVFU25HN05QYVptX3AyTTczSXVCalE?oc=5"
-        },
-        {
-          "d": "+3"
         }
       ],
       "srcTitles": [
         "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
         "Microsoft president warns AI is 'slipping beyond our control' - ABC News",
+        "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
         "Microsoft president: AI is ‘slipping beyond our control’"
       ]
     },
     {
-      "cat": "products",
-      "signal": 53,
-      "sources": 4,
-      "ts": "2026-12-08T18:00:00.000Z",
-      "writtenSources": 4,
+      "cat": "funding",
+      "signal": 48,
+      "sources": 2,
+      "ts": "2026-12-08T15:35:02.000Z",
+      "writtenSources": 2,
       "draft": true,
-      "h": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "s": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "h": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+      "s": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
       "b": [
-        "techcrunch.com: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-        "techmeme.com: Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
-        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’"
+        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
       ],
       "body": [
-        "techcrunch.com: Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-        "techmeme.com: Ivan Mehta / TechCrunch : Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up Canva today released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
-        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’ Computerworld",
-        "theverge.com: Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [ ]"
+        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
+        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks The Motley Fool"
       ],
       "l": [
         {
-          "d": "techcrunch.com",
-          "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+          "d": "finance.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5"
         },
         {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261208/p37#a261208p37"
-        },
-        {
-          "d": "computerworld.com",
-          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTYzNWRBWTBwdHZkUFZwbGpIbzF5Y0ZoTG9PazltamdWbTZEMDlvUDJyUUtuazh3ZHF5Vl8zR0J3c2t6QnJWdTRuTkpOVGZZWXlMS1p3bXB2UHBqLVV0YmZ2U0J5NXVLdnZkczF3RXVuclRoM0dobmpReDFiYzJSNEo2MFMtQ1U0LVlOX1lkUmNsQ1V0TmcybkExdlJlVDcxOTBROGZtQUdOMGZYcC1qeTdqZk5Xa29WOTI3UVBsN3ZoejNkeVI0d3BR?oc=5"
-        },
-        {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5"
         }
       ],
       "srcTitles": [
-        "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-        "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
-        "Canva launches Cora, its AI assistant ‘do-over’",
-        "Canva’s new AI agent can design across its entire platform"
+        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
       ]
     },
     {
       "cat": "models",
-      "signal": 52,
-      "sources": 3,
+      "signal": 48,
+      "sources": 2,
       "ts": "2026-12-08T13:42:01.000Z",
       "writtenSources": 3,
       "draft": true,
@@ -260,10 +244,6 @@
       ],
       "l": [
         {
-          "d": "fool.com",
-          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5"
-        },
-        {
           "d": "nasdaq.com",
           "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5"
         },
@@ -274,13 +254,12 @@
       ],
       "srcTitles": [
         "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
-        "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
         "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next."
       ]
     },
     {
       "cat": "models",
-      "signal": 50,
+      "signal": 46,
       "sources": 4,
       "ts": "2026-12-07T22:00:02.000Z",
       "writtenSources": 4,
@@ -325,7 +304,7 @@
     },
     {
       "cat": "models",
-      "signal": 49,
+      "signal": 46,
       "sources": 1,
       "ts": "2026-12-08T17:00:00.000Z",
       "writtenSources": 1,
@@ -349,38 +328,6 @@
       ]
     },
     {
-      "cat": "funding",
-      "signal": 48,
-      "sources": 2,
-      "ts": "2026-12-08T15:35:02.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
-      "s": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
-      "b": [
-        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
-        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
-      ],
-      "body": [
-        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
-        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks The Motley Fool"
-      ],
-      "l": [
-        {
-          "d": "finance.yahoo.com",
-          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5"
-        },
-        {
-          "d": "fool.com",
-          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
-        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
-      ]
-    },
-    {
       "cat": "models",
       "signal": 46,
       "sources": 1,
@@ -398,7 +345,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/millennium-expands-openai-access/"
+          "u": "https://openai.com/index/millennium-expands-openai-access"
         }
       ],
       "srcTitles": [
@@ -406,74 +353,70 @@
       ]
     },
     {
-      "cat": "models",
-      "signal": 37,
+      "cat": "funding",
+      "signal": 39,
       "sources": 2,
-      "ts": "2026-12-08T17:00:16.000Z",
+      "ts": "2026-12-08T20:32:13.000Z",
       "writtenSources": 2,
       "draft": true,
-      "h": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
-      "s": "OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens ",
+      "h": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "s": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th",
       "b": [
-        "techmeme.com: State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
-        "openrouter.ai: State of AI 2026 by OpenRouter"
+        "techcrunch.com: Concept raises $18M to teach AI agents how to be good coworkers",
+        "techmeme.com: Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)"
       ],
       "body": [
-        "techmeme.com: OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens say about how the world used AI this year. View as deckCopy for agent PART I",
-        "openrouter.ai: Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 152 # Comments: 54"
+        "techcrunch.com: “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+        "techmeme.com: Russell Brandom / TechCrunch : Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker?"
       ],
       "l": [
         {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261208/p41#a261208p41"
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
         },
         {
-          "d": "openrouter.ai",
-          "u": "https://openrouter.ai/state-of-ai/2026"
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p47#a261208p47"
         }
       ],
       "srcTitles": [
-        "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
-        "State of AI 2026 by OpenRouter"
+        "Concept raises $18M to teach AI agents how to be good coworkers",
+        "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)"
       ]
     },
     {
-      "cat": "models",
-      "signal": 36,
-      "sources": 3,
-      "ts": "2026-12-08T20:01:39.000Z",
-      "writtenSources": 3,
+      "cat": "products",
+      "signal": 37,
+      "sources": 2,
+      "ts": "2026-12-08T18:00:00.000Z",
+      "writtenSources": 4,
       "draft": true,
-      "h": "What job seekers should do as employers prioritize critical thinking over AI skills",
-      "s": "What job seekers should do as employers prioritize critical thinking over AI skills KATU",
+      "h": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "s": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
       "b": [
-        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills",
-        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills",
-        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills"
+        "techcrunch.com: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "techmeme.com: Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
+        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’"
       ],
       "body": [
-        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills KATU",
-        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills WZTV",
-        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills KTXS"
+        "techcrunch.com: Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+        "techmeme.com: Ivan Mehta / TechCrunch : Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up Canva today released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
+        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’ Computerworld",
+        "theverge.com: Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [ ]"
       ],
       "l": [
         {
-          "d": "katu.com",
-          "u": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPSERQeDY3ZkpER2ZYRjZSSTJXQ0k0RTQ3UGsxemhvYUc3WktDeUZJMEg0U1BJTFJlOTlEaFlPUlItbTlwR1M4dFdIZEl3M2I1NGN1d1MycE5IVklwNkFEdW4xaW1jWDVqdkRSMHFXTDllc3lNUFlfLWFZb3ZWc2NzQ2FLMWxyUzlQa3RPWVc3dVZxNTJIcmNHRldhSDJfbXdJYUxJNVE3MU14Q1NqQUxoYnJ5VDgyQkxqYWdSUUEyWXZaSURuSVI1VUkta2xtbU1ya1FKUUp0dGNfcy05a0stcmg4bXFWSE9CeWZRT28tOUg5TFpiUnF5MGxhY1NrMmUzM1l3Y3RwOVo1cGRNVHpsSGRfVmtFb1NhREx6Q3hyR3FIc1dDcUV4OEFJY3pLVEo5aWwtRmZGaV91MC1tUUFRNVhUUDIzVmZQQVlGN0U3ZFBwLWN0MlItV290Tm9EeW5YSzBKOEhfRERTaGNXX1dWRkpoZ1RSX2lhbTRTSGlrM01NNUtQOS1qSGxhMnVSdw?oc=5"
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
         },
         {
-          "d": "fox17.com",
-          "u": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNGJfaDRBemRNQnNZdU8tRDNHQVBOQVJBMnJEZC1MYTI4cmtERFE0dXkxUTgwd0NvWnloQ1R3ajMxamE3Y1dPWk9FbE02cXN1TEl0dk16cVpCVWw0SlRzb2RGVEl2SlFOOWhDakZxWElUTm1rbC1SLV9jb1hrcWlIMkR5cS1VNnVuczNrVjAxWHlYQkJoVjlUbU12LUpNdWdqaWtCb3JpTjdSek1qbTRPZUpYenk2MEU1RS1oSzMwbWpQZ0VfZksydk9VOGFsTDhNOHVnMm96enkzdENGd2NsQjRRVlJYdExxc250c3c4SHBHWjk5OWw0d3NoQkx0V20tVHFUOEpQQUFIZElNcHEwbks2aG93c1l4ZFRYLUJ3dEx3dmVka19VN1JwdS1mZGQ2OWFCY1QyMmNyQ2ZaOGwxMF9tUkRWLTFud0F5WnZhczVXS3M1NFRqd3BkbVdjaHVhSEFQdU9CbDhpS01VdDlJ?oc=5"
-        },
-        {
-          "d": "ktxs.com",
-          "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUFdwNUlsXzBybkNRWER4MkhfMFFRdGdHRGo2SVE4ZUtRUE9CNHFmQURTU0lBYUZ2TGlPUUFzdXhNS29Kb3ZFdjFkV0hESU1fZFJxeTRUSE1qd2tsV2wxOTNnbkVKMGtNcWFseFJRQjROVzI1bFotSzNVQmc5NUlPejlpNFVVZExNY29YcENnRmFYVlZMSTVLcXNpakp6azdpMUdSVUl4MWVvYjZpSFgwMDRvem1Wak5ydnlsbzBWRFhGcDNWV2Q1Z2J2MkVzRGw1LWNMWDMwMnFiNVNsZ2x3YVhRNUpPbVJFTVEtdndMRFpSWldKbjhuSnVCTm1aeUFBaGFPRjZ4VEZzdlBleHZILUNjYWVIeFd3TVNTT05ZX19iemgxOXpXcmdTLXp4Z3hMbmtQNl9tWThBYjJ4ZGpRaFlHa3diZ240Qk55N1hTMEk1MndpNHU1Z2Roek0xTFVCeVlaZmNxYUZKeGlna0E?oc=5"
+          "d": "computerworld.com",
+          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTYzNWRBWTBwdHZkUFZwbGpIbzF5Y0ZoTG9PazltamdWbTZEMDlvUDJyUUtuazh3ZHF5Vl8zR0J3c2t6QnJWdTRuTkpOVGZZWXlMS1p3bXB2UHBqLVV0YmZ2U0J5NXVLdnZkczF3RXVuclRoM0dobmpReDFiYzJSNEo2MFMtQ1U0LVlOX1lkUmNsQ1V0TmcybkExdlJlVDcxOTBROGZtQUdOMGZYcC1qeTdqZk5Xa29WOTI3UVBsN3ZoejNkeVI0d3BR?oc=5"
         }
       ],
       "srcTitles": [
-        "What job seekers should do as employers prioritize critical thinking over AI skills",
-        "What job seekers should do as employers prioritize critical thinking over AI skills",
-        "What job seekers should do as employers prioritize critical thinking over AI skills"
+        "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "Canva launches Cora, its AI assistant ‘do-over’"
       ]
     },
     {
@@ -526,7 +469,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
+          "u": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
         }
       ],
       "srcTitles": [
@@ -534,53 +477,139 @@
       ]
     },
     {
-      "cat": "policy",
-      "signal": 27,
-      "sources": 1,
-      "ts": "2026-12-08T17:00:00.000Z",
-      "writtenSources": 1,
+      "cat": "models",
+      "signal": 33,
+      "sources": 2,
+      "ts": "2026-12-08T17:00:16.000Z",
+      "writtenSources": 2,
       "draft": true,
-      "h": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "s": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "h": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+      "s": "OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens ",
       "b": [
-        "blog.google: Create and edit images in Search with Nano Banana 3, our best image model yet."
+        "techmeme.com: State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+        "openrouter.ai: State of AI 2026 by OpenRouter"
       ],
       "body": [
-        "blog.google: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+        "techmeme.com: OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens say about how the world used AI this year. View as deckCopy for agent PART I",
+        "openrouter.ai: Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 152 # Comments: 54"
       ],
       "l": [
         {
-          "d": "blog.google",
-          "u": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p41#a261208p41"
+        },
+        {
+          "d": "openrouter.ai",
+          "u": "https://openrouter.ai/state-of-ai/2026"
         }
       ],
       "srcTitles": [
-        "Create and edit images in Search with Nano Banana 3, our best image model yet."
+        "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+        "State of AI 2026 by OpenRouter"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 32,
+      "sources": 4,
+      "ts": "2026-12-08T17:32:29.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "NSA working with AI labs to protect US tech from foreign spies",
+      "s": "NSA working with AI labs to protect US tech from foreign spies Politico",
+      "b": [
+        "politico.com: NSA working with AI labs to protect US tech from foreign spies",
+        "axios.com: NSA says it's collaborating with AI labs against foreign threats",
+        "nextgov.com: NSA is teaming up with AI companies to tackle foreign spying threats"
+      ],
+      "body": [
+        "politico.com: NSA working with AI labs to protect US tech from foreign spies Politico",
+        "axios.com: NSA says it's collaborating with AI labs against foreign threats Axios",
+        "nextgov.com: NSA is teaming up with AI companies to tackle foreign spying threats Nextgov/FCW",
+        "upi.com: NSA working with AI companies to counter foreign intelligence threats upi"
+      ],
+      "l": [
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzFlSkRqWEZlbXQybzZPVEF3WmQtREJLb3l0TnFvcENNYWppcHBJMVRsNEpZOE9CRVY1YkdVN2NVdlVFY0dhdnRLdW5VS0o1VnpiaXhnaXI1V1kwOFUyUWJmTWpZWi02S3puZW40RDV2RkdYVFl2UXVxN0ZaWXRmTVBCYWZQY2hRb0dzSmRmNFI1bC1Z?oc=5"
+        },
+        {
+          "d": "axios.com",
+          "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zZC1TZWFqZU03eWVCaUwyVWFRQnRPYjVSZm44Zng4YTcxVFJ6cnRySG1mUGRjc2ExejVraVRxRkZkQVhCLTdSSVoyTzl2N3VGc1MxTHh0MGgwY0p2VG5lT0JqdE1QN3lFQUpyNjlWNTc4Snc?oc=5"
+        },
+        {
+          "d": "nextgov.com",
+          "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaXNzNmJaQ0dVbW5FTlZRdEtYZEp5bDRmY2pJbW1OV2dLQlRxekJjMXlFN3pKUk1uSXl4UHZlWkpUV0hXVGFFeW11UEt4QTc4ZGUwaTdXY2dtZGpEbF9rcmNCa09NSXVVY3BDTFp5VndFdEtSemVvRzZvMzd1OVFnZTJ0R0RQd0lKMHpKQjBCZkhUeW5kRFdvdm92QXBMNEZCYzgxdDlkaTZiUHFCQklZa0NZYWNWUHRiM2c?oc=5"
+        },
+        {
+          "d": "upi.com",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzRjVWhoLWFYeEpMNXZ0d1ZBdW9ZOVRxRFRWdFJOMEJ2OFNIamtyZGY2MGFoeEt0UE9wUkZNMGJJNDhKekhuWllwbThsTHUyY3NoUjkyZE9Xb1J3X3NYcFNGQ0ZkRkx5di1ZclBBN0QtUTBWSjVrMlZmTERidmVCMXBISEJwNkpNV3JCR0dod2NCY21Da2E2OdIBngFBVV95cUxNbzRENWVyaVNqYktKMGFWZjlsbkthUzgzSEc4QmI3Smx3UVY0SFc5T3Y1Rnp6TUFJaFU1cDdoVmg4Ynh5OTB3azYxdHdLTWFqbXlpLUhEcFhiN0pvMU96ZFVMa29LRGpfamt2cHZjU01DcThFWHNMbDFQWDZ6dUNvaV90ZDVZVVBjRWVCTUpVT3ZaWWdzWXNHVF9Oc2FEQQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "NSA working with AI labs to protect US tech from foreign spies",
+        "NSA says it's collaborating with AI labs against foreign threats",
+        "NSA is teaming up with AI companies to tackle foreign spying threats",
+        "NSA working with AI companies to counter foreign intelligence threats"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-08T20:01:39.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "What job seekers should do as employers prioritize critical thinking over AI skills",
+      "s": "What job seekers should do as employers prioritize critical thinking over AI skills KATU",
+      "b": [
+        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills",
+        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills",
+        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills"
+      ],
+      "body": [
+        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills KATU",
+        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills WZTV",
+        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills KTXS"
+      ],
+      "l": [
+        {
+          "d": "fox17.com",
+          "u": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNGJfaDRBemRNQnNZdU8tRDNHQVBOQVJBMnJEZC1MYTI4cmtERFE0dXkxUTgwd0NvWnloQ1R3ajMxamE3Y1dPWk9FbE02cXN1TEl0dk16cVpCVWw0SlRzb2RGVEl2SlFOOWhDakZxWElUTm1rbC1SLV9jb1hrcWlIMkR5cS1VNnVuczNrVjAxWHlYQkJoVjlUbU12LUpNdWdqaWtCb3JpTjdSek1qbTRPZUpYenk2MEU1RS1oSzMwbWpQZ0VfZksydk9VOGFsTDhNOHVnMm96enkzdENGd2NsQjRRVlJYdExxc250c3c4SHBHWjk5OWw0d3NoQkx0V20tVHFUOEpQQUFIZElNcHEwbks2aG93c1l4ZFRYLUJ3dEx3dmVka19VN1JwdS1mZGQ2OWFCY1QyMmNyQ2ZaOGwxMF9tUkRWLTFud0F5WnZhczVXS3M1NFRqd3BkbVdjaHVhSEFQdU9CbDhpS01VdDlJ?oc=5"
+        },
+        {
+          "d": "wpde.com",
+          "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNS3RqSnJXR0dqWjdVRDNxRUlGdTRyTGdNcjlwRzZkUXVqa2FaZWhGYmxBVWI2elJlRWVSQk1lTFl5ZDFTcE9tSXNWdnowbjZINTNMUFlhNzhxOUZLU3pTRW1EaTd4TXZzR3hUcVFMdDFZR3FwdGtYZ3V5Um5SWUNZYTFJbUU1WVRtUkZ6MXhydFAwcVQyd0JDTVN4UERXdVE2Q1BsZVNfd1JzUlp1aXdoa0RweVVUR0dYd3N4NW5XMlFwQlpkV3ZxNUllNzBNTU9sZjNheFNFRTltWHl1MW9KSjQybmtGXzFlTVNSNjVSNGxFM095NzVXd203MHVzS3Y4bjVVQXg5MVJLem14TVE3dHY4cmE2akFiYmF3bTJRRjlaVWE2NHhjdmxJa0hCblZ4eHY1QXV2bVRycVc0bmx1dmF2MVRCQWI0X19FbXhXdm5YUXlvekFPVHRYSDBZWXVHdVhmaUpvV1BaWndMNUE?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "What job seekers should do as employers prioritize critical thinking over AI skills",
+        "What job seekers should do as employers prioritize critical thinking over AI skills"
       ]
     },
     {
       "cat": "models",
       "signal": 27,
       "sources": 1,
-      "ts": "2026-12-08T17:00:00.000Z",
+      "ts": "2026-12-08T18:00:00.000Z",
       "writtenSources": 1,
       "draft": true,
-      "h": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "s": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic,",
+      "h": "Scaling a coordinated response to critical vulnerabilities",
+      "s": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "b": [
-        "technologyreview.com: The creator of Pokémon Go has built an AI model that mirrors the real world"
+        "openai.com: Scaling a coordinated response to critical vulnerabilities"
       ],
       "body": [
-        "technologyreview.com: Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Spatial was able to build San Francisco from aerial and street-level imagery over the course of a weekend. In the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by othe"
+        "openai.com: Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
       ],
       "l": [
         {
-          "d": "technologyreview.com",
-          "u": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          "d": "openai.com",
+          "u": "https://openai.com/index/vulnerability-response-with-ai/"
         }
       ],
       "srcTitles": [
-        "The creator of Pokémon Go has built an AI model that mirrors the real world"
+        "Scaling a coordinated response to critical vulnerabilities"
       ]
     },
     {
@@ -618,6 +647,56 @@
         "Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
         "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
         "When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "s": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "b": [
+        "blog.google: Create and edit images in Search with Nano Banana 3, our best image model yet."
+      ],
+      "body": [
+        "blog.google: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "srcTitles": [
+        "Create and edit images in Search with Nano Banana 3, our best image model yet."
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "s": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic,",
+      "b": [
+        "technologyreview.com: The creator of Pokémon Go has built an AI model that mirrors the real world"
+      ],
+      "body": [
+        "technologyreview.com: Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Spatial was able to build San Francisco from aerial and street-level imagery over the course of a weekend. In the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by othe"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ],
+      "srcTitles": [
+        "The creator of Pokémon Go has built an AI model that mirrors the real world"
       ]
     }
   ]
