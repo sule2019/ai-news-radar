@@ -1,4 +1,69 @@
 {
   "date": "2026-12-08",
-  "stories": []
+  "stories": [
+    {
+      "cat": "models",
+      "signal": 62,
+      "sources": 2,
+      "ts": "2026-12-08T06:32:20.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
+      "s": "Karen Weise / New York Times : The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok The lawsuit is ",
+      "b": [
+        "techmeme.com: The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
+        "nytimes.com: The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
+      ],
+      "body": [
+        "techmeme.com: Karen Weise / New York Times : The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+        "nytimes.com: The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement The New York Times"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p6#a261208p6"
+        },
+        {
+          "d": "nytimes.com",
+          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
+        "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 54,
+      "sources": 2,
+      "ts": "2026-12-08T07:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+      "s": "OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
+      "b": [
+        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes",
+        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes"
+      ],
+      "body": [
+        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
+        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes France 24"
+      ],
+      "l": [
+        {
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFJGc3F4WUpTS2hXcHpNZXdGdGlXY1NsMWhTRkhadlVEYzV1RWF5LTJBZ1FXb1RtV0JkYk1pUml6bmRSZmhXaUc5bUVVX2xaZGZ2N3RwU0s2WWNJNFRNemVFeXhFZnVNcmM5emZ5c20tSk1RX1Q3ZXhmeldsWjBUMERzTGFrQ0FxNDBHMTQyenVJeWltY1pmTmNQSnJiYW9V?oc=5"
+        },
+        {
+          "d": "france24.com",
+          "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI and Anthropic unveil AI speedometers but no brakes",
+        "OpenAI and Anthropic unveil AI speedometers but no brakes"
+      ]
+    }
+  ]
 }
