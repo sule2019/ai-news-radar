@@ -3,8 +3,53 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 59,
-      "sources": 2,
+      "signal": 79,
+      "sources": 11,
+      "ts": "2026-12-08T07:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+      "s": "OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
+      "b": [
+        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes",
+        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes"
+      ],
+      "body": [
+        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
+        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes France 24"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "d": "simonwillison.net",
+          "u": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        },
+        {
+          "d": "wired.com",
+          "u": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p36#a261208p36"
+        },
+        {
+          "d": "+7"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "Quoting Anthropic",
+        "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+        "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security (Claude)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 67,
+      "sources": 3,
       "ts": "2026-12-08T06:32:20.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,22 +65,222 @@
       ],
       "l": [
         {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261208/p6#a261208p6"
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
         },
         {
-          "d": "nytimes.com",
-          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5"
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        },
+        {
+          "d": "arstechnica.com",
+          "u": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
         }
       ],
       "srcTitles": [
-        "The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging unauthorized use of its news articles to develop and deploy generative AI powering Grok (Karen Weise/New York Times)",
-        "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
+        "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "New York Times sues SpaceX over Grok copyright infringement",
+        "New York Times sues SpaceX to stop Grok from stealing news in real time"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Google s Nano Banana 3 adds layers to take on pro image editing",
+      "s": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "b": [
+        "techcrunch.com: Google s Nano Banana 3 adds layers to take on pro image editing",
+        "arstechnica.com: Google unveils Nano Banana 3 image model supporting transparency and layers"
+      ],
+      "body": [
+        "techcrunch.com: The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+        "arstechnica.com: Google's summer AI drought is well and truly over. After releasing a spate of text and audio models , the company is now returning to images following its early 2026 Nano Banana 2 release. Nano Banana 3 is rolling out today , and Google says it incorporates much of the feedback it has gotten on image generation over the past year. The new model promises better accuracy thanks to Gemini's real-world knowledge, plus better multi-turn editing and support for transparency and layers. The new model is just called Nano Banana 3—Google is dropping the more specific Gemini lineage naming, for example, Gemini 3.1 Flash Image for Nano Banana 2.1. The company won't even confirm if this model is part of the Gemini 4 family, saying only that it's \"built on Gemini's core intelligence.\" Multi-turn editing consistency Multi-turn editing consistency Consistency is a big focus of Nano Banana 3. Whether you're uploading a reference image or making multiple edits to a piece of content, the model's outputs should be more accurate. So if you're giving it an image of a person, the results should look more like them and less like typical AI slop. Likewise, Nano Banana 3 preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models. Read full article Comments"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        },
+        {
+          "d": "arstechnica.com",
+          "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+        }
+      ],
+      "srcTitles": [
+        "Google s Nano Banana 3 adds layers to take on pro image editing",
+        "Google unveils Nano Banana 3 image model supporting transparency and layers"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 60,
+      "sources": 2,
+      "ts": "2026-12-08T14:20:38.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Nano Banana 3 brings precise creative control to your images",
+      "s": "Covered by 2 outlets.",
+      "b": [
+        "blog.google: Nano Banana 3 brings precise creative control to your images",
+        "theverge.com: Google’s Nano Banana 3 AI image generator can match your custom style"
+      ],
+      "body": [
+        "theverge.com: Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [ ]"
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        }
+      ],
+      "srcTitles": [
+        "Nano Banana 3 brings precise creative control to your images",
+        "Google’s Nano Banana 3 AI image generator can match your custom style"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 59,
+      "sources": 7,
+      "ts": "2026-12-08T12:00:01.000Z",
+      "writtenSources": 7,
+      "draft": true,
+      "h": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "s": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation CNBC",
+      "b": [
+        "cnbc.com: Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "theguardian.com: Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+        "abcnews.com: Microsoft president warns AI is 'slipping beyond our control' - ABC News"
+      ],
+      "body": [
+        "cnbc.com: Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation CNBC",
+        "theguardian.com: Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence) The Guardian",
+        "abcnews.com: Microsoft president warns AI is 'slipping beyond our control' ABC News - Breaking News, Latest News and Videos",
+        "thehill.com: Microsoft president: AI is ‘slipping beyond our control’ The Hill"
+      ],
+      "l": [
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5"
+        },
+        {
+          "d": "theguardian.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5"
+        },
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWg?oc=5"
+        },
+        {
+          "d": "thehill.com",
+          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUE2bkNTRUtfRkMtR0ZlOFlUS0Y4MVdIVU1aXzk2REhaaTBFX19VdS1uY3lxOW5YbEF6LU52ZmRMZ2o4TVVzalNVRmZ6dWpoTjNISlBZVzFnaFVSQjF5WWZfLTVlUXpud1lpdmtpQ1JLRWFaallZdFJvd1VjWlZEa3BXUWlZNlN10gGOAUFVX3lxTFBnbHRDVGdoZGNuMFJDMTZNVVN6OFZxYnVUR3kxajI3Tml0Q0cwRXFkemZpeEhPZkZncFpNbkNTVDktMkVqSzVMOU5SSWlTSGVNbVRESjA1ZzNWT2d4a2RYWlNBSk9JcE5mQktWRmRyZzFSY2VIYXh2MTVFU25HN05QYVptX3AyTTczSXVCalE?oc=5"
+        },
+        {
+          "d": "+3"
+        }
+      ],
+      "srcTitles": [
+        "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+        "Microsoft president warns AI is 'slipping beyond our control' - ABC News",
+        "Microsoft president: AI is ‘slipping beyond our control’"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 53,
+      "sources": 4,
+      "ts": "2026-12-08T18:00:00.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "s": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "b": [
+        "techcrunch.com: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "techmeme.com: Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
+        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’"
+      ],
+      "body": [
+        "techcrunch.com: Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+        "techmeme.com: Ivan Mehta / TechCrunch : Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up Canva today released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
+        "computerworld.com: Canva launches Cora, its AI assistant ‘do-over’ Computerworld",
+        "theverge.com: Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [ ]"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p37#a261208p37"
+        },
+        {
+          "d": "computerworld.com",
+          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTYzNWRBWTBwdHZkUFZwbGpIbzF5Y0ZoTG9PazltamdWbTZEMDlvUDJyUUtuazh3ZHF5Vl8zR0J3c2t6QnJWdTRuTkpOVGZZWXlMS1p3bXB2UHBqLVV0YmZ2U0J5NXVLdnZkczF3RXVuclRoM0dobmpReDFiYzJSNEo2MFMtQ1U0LVlOX1lkUmNsQ1V0TmcybkExdlJlVDcxOTBROGZtQUdOMGZYcC1qeTdqZk5Xa29WOTI3UVBsN3ZoejNkeVI0d3BR?oc=5"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        }
+      ],
+      "srcTitles": [
+        "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up (Ivan Mehta/TechCrunch)",
+        "Canva launches Cora, its AI assistant ‘do-over’",
+        "Canva’s new AI agent can design across its entire platform"
       ]
     },
     {
       "cat": "models",
-      "signal": 54,
+      "signal": 52,
+      "sources": 3,
+      "ts": "2026-12-08T13:42:01.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+      "s": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. The Motley Fool",
+      "b": [
+        "fool.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+        "nasdaq.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+        "finance.yahoo.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next."
+      ],
+      "body": [
+        "fool.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. The Motley Fool",
+        "nasdaq.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. Nasdaq",
+        "finance.yahoo.com: Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. Yahoo Finance"
+      ],
+      "l": [
+        {
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5"
+        },
+        {
+          "d": "nasdaq.com",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5"
+        },
+        {
+          "d": "finance.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+        "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next.",
+        "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next."
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 50,
       "sources": 4,
       "ts": "2026-12-07T22:00:02.000Z",
       "writtenSources": 4,
@@ -80,34 +325,299 @@
     },
     {
       "cat": "models",
-      "signal": 51,
-      "sources": 2,
-      "ts": "2026-12-08T07:00:00.000Z",
-      "writtenSources": 2,
+      "signal": 49,
+      "sources": 1,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 1,
       "draft": true,
-      "h": "OpenAI and Anthropic unveil AI speedometers but no brakes",
-      "s": "OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
+      "h": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "s": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "b": [
-        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes",
-        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes"
+        "blog.google: See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
       ],
       "body": [
-        "yahoo.com: OpenAI and Anthropic unveil AI speedometers but no brakes Yahoo",
-        "france24.com: OpenAI and Anthropic unveil AI speedometers but no brakes France 24"
+        "blog.google: Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
       ],
       "l": [
         {
-          "d": "techxplore.com",
-          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5"
-        },
-        {
-          "d": "france24.com",
-          "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5"
+          "d": "blog.google",
+          "u": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
         }
       ],
       "srcTitles": [
-        "OpenAI and Anthropic unveil AI speedometers but no brakes",
-        "OpenAI and Anthropic unveil AI speedometers but no brakes"
+        "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 48,
+      "sources": 2,
+      "ts": "2026-12-08T15:35:02.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+      "s": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
+      "b": [
+        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
+      ],
+      "body": [
+        "finance.yahoo.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
+        "fool.com: Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks The Motley Fool"
+      ],
+      "l": [
+        {
+          "d": "finance.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5"
+        },
+        {
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+        "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-08T05:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Millennium expands access to OpenAI models and expertise",
+      "s": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "b": [
+        "openai.com: Millennium expands access to OpenAI models and expertise"
+      ],
+      "body": [
+        "openai.com: Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/millennium-expands-openai-access/"
+        }
+      ],
+      "srcTitles": [
+        "Millennium expands access to OpenAI models and expertise"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 37,
+      "sources": 2,
+      "ts": "2026-12-08T17:00:16.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+      "s": "OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens ",
+      "b": [
+        "techmeme.com: State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+        "openrouter.ai: State of AI 2026 by OpenRouter"
+      ],
+      "body": [
+        "techmeme.com: OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% What 3.1 quadrillion tokens say about how the world used AI this year. View as deckCopy for agent PART I",
+        "openrouter.ai: Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 152 # Comments: 54"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261208/p41#a261208p41"
+        },
+        {
+          "d": "openrouter.ai",
+          "u": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ],
+      "srcTitles": [
+        "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
+        "State of AI 2026 by OpenRouter"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 36,
+      "sources": 3,
+      "ts": "2026-12-08T20:01:39.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "What job seekers should do as employers prioritize critical thinking over AI skills",
+      "s": "What job seekers should do as employers prioritize critical thinking over AI skills KATU",
+      "b": [
+        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills",
+        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills",
+        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills"
+      ],
+      "body": [
+        "katu.com: What job seekers should do as employers prioritize critical thinking over AI skills KATU",
+        "fox17.com: What job seekers should do as employers prioritize critical thinking over AI skills WZTV",
+        "ktxs.com: What job seekers should do as employers prioritize critical thinking over AI skills KTXS"
+      ],
+      "l": [
+        {
+          "d": "katu.com",
+          "u": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPSERQeDY3ZkpER2ZYRjZSSTJXQ0k0RTQ3UGsxemhvYUc3WktDeUZJMEg0U1BJTFJlOTlEaFlPUlItbTlwR1M4dFdIZEl3M2I1NGN1d1MycE5IVklwNkFEdW4xaW1jWDVqdkRSMHFXTDllc3lNUFlfLWFZb3ZWc2NzQ2FLMWxyUzlQa3RPWVc3dVZxNTJIcmNHRldhSDJfbXdJYUxJNVE3MU14Q1NqQUxoYnJ5VDgyQkxqYWdSUUEyWXZaSURuSVI1VUkta2xtbU1ya1FKUUp0dGNfcy05a0stcmg4bXFWSE9CeWZRT28tOUg5TFpiUnF5MGxhY1NrMmUzM1l3Y3RwOVo1cGRNVHpsSGRfVmtFb1NhREx6Q3hyR3FIc1dDcUV4OEFJY3pLVEo5aWwtRmZGaV91MC1tUUFRNVhUUDIzVmZQQVlGN0U3ZFBwLWN0MlItV290Tm9EeW5YSzBKOEhfRERTaGNXX1dWRkpoZ1RSX2lhbTRTSGlrM01NNUtQOS1qSGxhMnVSdw?oc=5"
+        },
+        {
+          "d": "fox17.com",
+          "u": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNGJfaDRBemRNQnNZdU8tRDNHQVBOQVJBMnJEZC1MYTI4cmtERFE0dXkxUTgwd0NvWnloQ1R3ajMxamE3Y1dPWk9FbE02cXN1TEl0dk16cVpCVWw0SlRzb2RGVEl2SlFOOWhDakZxWElUTm1rbC1SLV9jb1hrcWlIMkR5cS1VNnVuczNrVjAxWHlYQkJoVjlUbU12LUpNdWdqaWtCb3JpTjdSek1qbTRPZUpYenk2MEU1RS1oSzMwbWpQZ0VfZksydk9VOGFsTDhNOHVnMm96enkzdENGd2NsQjRRVlJYdExxc250c3c4SHBHWjk5OWw0d3NoQkx0V20tVHFUOEpQQUFIZElNcHEwbks2aG93c1l4ZFRYLUJ3dEx3dmVka19VN1JwdS1mZGQ2OWFCY1QyMmNyQ2ZaOGwxMF9tUkRWLTFud0F5WnZhczVXS3M1NFRqd3BkbVdjaHVhSEFQdU9CbDhpS01VdDlJ?oc=5"
+        },
+        {
+          "d": "ktxs.com",
+          "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUFdwNUlsXzBybkNRWER4MkhfMFFRdGdHRGo2SVE4ZUtRUE9CNHFmQURTU0lBYUZ2TGlPUUFzdXhNS29Kb3ZFdjFkV0hESU1fZFJxeTRUSE1qd2tsV2wxOTNnbkVKMGtNcWFseFJRQjROVzI1bFotSzNVQmc5NUlPejlpNFVVZExNY29YcENnRmFYVlZMSTVLcXNpakp6azdpMUdSVUl4MWVvYjZpSFgwMDRvem1Wak5ydnlsbzBWRFhGcDNWV2Q1Z2J2MkVzRGw1LWNMWDMwMnFiNVNsZ2x3YVhRNUpPbVJFTVEtdndMRFpSWldKbjhuSnVCTm1aeUFBaGFPRjZ4VEZzdlBleHZILUNjYWVIeFd3TVNTT05ZX19iemgxOXpXcmdTLXp4Z3hMbmtQNl9tWThBYjJ4ZGpRaFlHa3diZ240Qk55N1hTMEk1MndpNHU1Z2Roek0xTFVCeVlaZmNxYUZKeGlna0E?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "What job seekers should do as employers prioritize critical thinking over AI skills",
+        "What job seekers should do as employers prioritize critical thinking over AI skills",
+        "What job seekers should do as employers prioritize critical thinking over AI skills"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 36,
+      "sources": 2,
+      "ts": "2026-12-08T02:19:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+      "s": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI ABC7 Bay Area",
+      "b": [
+        "abc7news.com: California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+        "kfiam640.iheart.com: California Lawmakers to Consider Legislation to Put Guardrails on Artificial Intelligence"
+      ],
+      "body": [
+        "abc7news.com: California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI ABC7 Bay Area",
+        "kfiam640.iheart.com: California Lawmakers to Consider Legislation to Put Guardrails on Artificial Intelligence KFI AM 640"
+      ],
+      "l": [
+        {
+          "d": "abc7news.com",
+          "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2pmcnhZUjh5TWxfMnkyU1dFcS0weVhtSS1qSnNJUGszSE1xcC0xY2U4UzVYbWNST1NQc054TkZKT2lLYzNBcWxnTWkzdzVTcFVwOHVJS2RyeGtYaEJTNnRqSkRFY3B1MEVQeWJjYldqSkw0a3F3MVlIVkcwS09RNUdOVkd2c3pFNUdoX0I4YzBkVkp6c0FpM1NPeXJhOWROM2VIckhDQVhPSmFKQUpQQWFoU21rQ2pqRFZGb0Z1RTdRUFRzV0gzdGs3SWNXeXRGLWp1ejZNejTSAd4BQVVfeXFMTlBHZHZDN1JIalUxSnN1LWFRd3ZhNWY4VTNYSVNVcUtITnhUVHZ3RzY0VEdfYmljZDVLZWZIV1JwUnBQQlppc2NKc2l1czJuS0R4WTFjTHVSeXFwTWJSN1dPSldySjRUTl96aUR2ZnpRNThSQUFYbWtiVWk0NGQ0Z3pPVmowclBWYWRGMlJQQVZUWTVJYkU4US1hSFhvaGZiRkxoTGxIa3J5WFNuVUt5N08xM3VYUlkxUl9YdjhTcUtVdndHX3RLOTJWSm5lbkhDVklHM0dnR0lrZ210TUdn?oc=5"
+        },
+        {
+          "d": "kfiam640.iheart.com",
+          "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVNZNkFSNk5yTGJXajdsWnZIVk9aQkprd19LVk1KNC1xeHMybnNpSFlHZldWQi0wbHJhaVN6TUJwRjZ3emdsMDE4eTZmcEg3VDNjVm5WZjVld0RwaDl5d2U4YU5Oc1NGNjlicEwzS3d0VG1WZXlfUzE5cXlEOTlIU0VpV2Myb1hXd3dHajBqWkkxUlltRGozcGppcFFyaUtNYjZwbGtpN3FDNHVwOExIV1NMaS02cGFEbVFhQTd2c2w5RC1taWRhalc1MWNtYWxWSXZz0gHbAUFVX3lxTE53ZnNXVkJSTnFNWGhCYmY1ZHBKanBYeUtIc2Z1di1BeDRHX0M3Vy1MRGRvZ29nQTFYNVlkZUlYdXlTcXlMRzExdXJsQXpnNG9jYnRhLVljakN3TlFGdWxmOWQ4SGV2RzBFZ3g1b3BnTTdkNkZMOS1TUUlWdWR3OEQ2NVc0NldxYm81LUZ4MVh4R2hDMk8wOXRRNGtUY0p6U2pZSWZiT2dZeGwtVVl3aExrYi1KZnBHSnhpejVZZXF2X05uUHhDcGpfSVBaalQtbFhuVWZfMW44LXl6bw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+        "California Lawmakers to Consider Legislation to Put Guardrails on Artificial Intelligence"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 34,
+      "sources": 1,
+      "ts": "2026-12-08T08:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "s": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "b": [
+        "openai.com: Perplexity builds and secures AI search with Codex and Daybreak"
+      ],
+      "body": [
+        "openai.com: See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
+        }
+      ],
+      "srcTitles": [
+        "Perplexity builds and secures AI search with Codex and Daybreak"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "s": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "b": [
+        "blog.google: Create and edit images in Search with Nano Banana 3, our best image model yet."
+      ],
+      "body": [
+        "blog.google: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "srcTitles": [
+        "Create and edit images in Search with Nano Banana 3, our best image model yet."
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-08T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "s": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic,",
+      "b": [
+        "technologyreview.com: The creator of Pokémon Go has built an AI model that mirrors the real world"
+      ],
+      "body": [
+        "technologyreview.com: Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Spatial was able to build San Francisco from aerial and street-level imagery over the course of a weekend. In the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by othe"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+        }
+      ],
+      "srcTitles": [
+        "The creator of Pokémon Go has built an AI model that mirrors the real world"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-08T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Learning in a feedback loop",
+      "s": "Learning in a feedback loop Deccan Herald",
+      "b": [
+        "deccanherald.com: Learning in a feedback loop",
+        "arxiv.org: Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
+        "arxiv.org: Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback"
+      ],
+      "body": [
+        "deccanherald.com: Learning in a feedback loop Deccan Herald",
+        "arxiv.org: arXiv:2612.08453v1 Announce Type: new Abstract: Modern aerospace system design increasingly relies on high-fidelity, multidisciplinary simulation models to assess performance and reliability. In early-stage conceptual design, however, these models are often subject to significant uncertainty arising from operating conditions, environmental variability, and modelling assumptions. Accounting for such uncertainties within multidisciplinary design optimization (MDO) frameworks remains challenging, as conventional multidisciplinary design optimization under uncertainty (MDOUU) approaches typically rely on nested, double-loop structures that incur prohibitive computational cost. This limitation restricts the practical use of MDOUU in aerospace system design, particularly when every model evaluation is computationally expensive. This paper presents look-ahead Bayesian optimization under uncertainty (LA-BOUU): a single-loop Bayesian framework for low- to moderate-dimensional MDOUU problems. The approach builds a Gaussian process surrogate in the joint design--uncertainty space and reformulates MDOUU as a sequential learning problem. Uncertainty quantification and optimization are therefore combined to a single-loop process, and each iteration requires only one model evaluation. The framework is evaluated on a scalable analytical benchmark and an aerostructural wing design problem. Numerical results show that the proposed LA-BOUU method exhibits better performance than the existing methods for low- to moderate-dimensional MDOUU problems under a limited computational budget.",
+        "arxiv.org: arXiv:2612.09188v1 Announce Type: new Abstract: Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that obscure where bias occurs and what it means pedagogically. We develop a span-level approach for auditing gender-conditioned variation in LLM-generated writing feedback. Using 600 school essays, we generated counterfactual feedback with GPT-4o-mini, GPT-5-mini, and LLaMA-3-8B under both learner-profile and text-internal gender cues. Responses were segmented into semantically coherent spans, aligned across conditions, and applied leave-one-out attribution with permutation-based localisation. Localised spans were further annotated for feedback module, pedagogical function, learner positioning, and linguistic patterns. Across 250,368 analysable span pairs, 8,896 (3.55\\%) were retained as high-influence candidates for subsequent exploratory linguistic and pedagogical characterisation. Results showed that: (1) divergence was unevenly localised across response positions and feedback modules, with model-specific profiles. (2) More importantly, among the selected spans, female-profile feedback in GPT-4o-mini shifted toward task-level evaluation, whereas male-profile feedback contained more process-level and strategy-oriented guidance; learner-positioning differences also suggested more controlling agency framing in some female-cued contrasts and stereotype-consistent variation in writer roles. (3) Gender-conditioned differences were also observed within individual feedback modules, although their directions varied across models and modules. These findings show that comparable feedback content can entail different pedagogical affordances. The approach provides an inspectable audit pathway linking statistical localisation to pedagogical interpretation for more equitable AI-supported feedback.",
+        "arxiv.org: arXiv:2612.08735v1 Announce Type: cross Abstract: AI \"co-scientists\" can accelerate scientific discovery by proposing experimental candidates using knowledge distilled from scientific literature and other pretraining data. However, their guidance can be unreliable on under-studied targets, and the extent to which a model has relevant knowledge of a given target is generally unknown in advance. To address this, we propose HARIBO, a simple and interpretable framework that learns the reliability of an AI co-scientist's prior from experimental observations. Specifically, HARIBO adds the prior as a single feature in a Bayesian optimization (BO) surrogate and learns its coefficient through ridge regression with a closed-form solution. This coefficient provides a direct, interpretable measure of the prior's contribution beyond the candidate features, allowing the surrogate to exploit, ignore, or invert its guidance. Across gene perturbation, protein variant effects, and antibody developability, with priors from LLM agents and domain-specific foundation models, HARIBO improves on BO when the prior is informative and matches it when uninformative. Under a systematically misleading prior, it learns to reverse the guidance and remains above BO, while the evaluated prior-weighting baselines fall below it. HARIBO achieves these results with a prior obtained only once before experiment, using 32-34x fewer calls and 28-234x fewer tokens on gene screens than querying the agent every round. By learning prior reliability from experimental feedback, HARIBO enables AI co-scientists to enter discovery loops more safely and efficiently."
+      ],
+      "l": [
+        {
+          "d": "deccanherald.com",
+          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwQTBBb0swbE40ZEdLNFQwdnF6QjgtYzdiTmlWR1pDb1RaZlBTZWR5Q25rM0JTdVVTNHlFLVp2OFlEYTlpSEN6Nm1rZzl6QWw2Y3NOQ3lKWl9JallsZUFYOFdhV1dnYTU2c19xb3BlRm9PbEpzME9oRnBYWlU?oc=5"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.08453"
+        }
+      ],
+      "srcTitles": [
+        "Learning in a feedback loop",
+        "Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
+        "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+        "When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization"
       ]
     }
   ]
