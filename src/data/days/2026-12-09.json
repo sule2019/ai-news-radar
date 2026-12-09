@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "products",
-      "signal": 67,
+      "signal": 63,
       "sources": 3,
       "ts": "2026-12-09T14:30:00.000Z",
       "writtenSources": 3,
@@ -74,7 +74,7 @@
     },
     {
       "cat": "funding",
-      "signal": 59,
+      "signal": 55,
       "sources": 2,
       "ts": "2026-12-09T18:56:34.000Z",
       "writtenSources": 2,
@@ -106,7 +106,7 @@
     },
     {
       "cat": "models",
-      "signal": 58,
+      "signal": 54,
       "sources": 2,
       "ts": "2026-12-09T06:03:11.000Z",
       "writtenSources": 2,
@@ -172,8 +172,33 @@
       "srcTitles": [
         "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
         "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
-        "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says.",
+        "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
         "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 52,
+      "sources": 1,
+      "ts": "2026-12-09T22:30:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Try your Google AI Ultra plan in eligible coding agents",
+      "s": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "b": [
+        "blog.google: Try your Google AI Ultra plan in eligible coding agents"
+      ],
+      "body": [
+        "blog.google: Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "srcTitles": [
+        "Try your Google AI Ultra plan in eligible coding agents"
       ]
     },
     {
@@ -194,7 +219,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/violence-interventions-in-chatgpt/"
+          "u": "https://openai.com/index/violence-interventions-in-chatgpt"
         }
       ],
       "srcTitles": [
@@ -219,7 +244,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+          "u": "https://openai.com/index/mazda-openai-automotive-design-astra"
         }
       ],
       "srcTitles": [
@@ -227,8 +252,53 @@
       ]
     },
     {
+      "cat": "policy",
+      "signal": 38,
+      "sources": 4,
+      "ts": "2026-12-09T22:07:45.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Fears over AI's ability to break encryption intensify calls for regulation",
+      "s": "Fears over AI's ability to break encryption intensify calls for regulation KOMO",
+      "b": [
+        "komonews.com: Fears over AI's ability to break encryption intensify calls for regulation",
+        "foxbaltimore.com: Fears over AI's ability to break encryption intensify calls for regulation",
+        "katv.com: Fears over AI's ability to break encryption intensify calls for regulation"
+      ],
+      "body": [
+        "komonews.com: Fears over AI's ability to break encryption intensify calls for regulation KOMO",
+        "foxbaltimore.com: Fears over AI's ability to break encryption intensify calls for regulation WBFF",
+        "katv.com: Fears over AI's ability to break encryption intensify calls for regulation KATV",
+        "wpde.com: Fears over AI's ability to break encryption intensify calls for regulation WPDE"
+      ],
+      "l": [
+        {
+          "d": "komonews.com",
+          "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMUtGYXI2Qi1FWDd0VzRLT3JYN05IRWwtalc5WmlGVW9BZ21MSnFILWdTR2xnWUxTMWtDUkFFSVh6RVdzaUpkeE1QT0lIRTBCUFZMMlRxVlBwOTVUbnFqbWRrZVRTX3Q0UHZyc0ZDcUk1SHdweFMyTzNsalI5T2h0WkpHYVZCZm9UY0ZwUnp2WVBvcEJvd1Z4U19FdWR5aWd3a3hKQ3hoTUdncVJyY0VueTgxOTdIV1UycjY2bmZiUXRsVFI1OXNZdHZSS0NkVURZT21SeXZxbkJoNW5hM3RibkNtYzBsdlFVeEtwSFE2V0dBUklJdHI0V0JYZHA3RktaZ0pFLUZBY29VSG9HRXo0dlM5cjF2MDg?oc=5"
+        },
+        {
+          "d": "foxbaltimore.com",
+          "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPakVkbjZ0ZUxFNFE0NnRYbU5zd01HaWFFbG4tZjlzRHhNWW9iR2dDYkhiNG9ja19WcGRETFRIS3BlRmlXQ0gtSTdwWlZMMnU1NWpDZzdSOWZOdllCSy1TZjdiTXFYYWZkMm5yVWlzb2RNZVRTb282czREb3VsYlFJSkJ1djZyaDY3WmNicGN6QmwwWGdtZ3pLRXpGVnNFcUlfbTEtb3RoVkRiTWpGb0VFQjUtMEdKMmxIQ0stbldQTjk1eWU1OEV3ZzdoR1JzYzdNT3B1VzNKc2k3R2lkeW5MQkNvSDdFcGdWSnBvOVptWlAyS3dtdW9JXzBkSUZlRzA0R3ZlTm9nMjJLWDQ1VG5qVTNidko5TFNzRVMyVQ?oc=5"
+        },
+        {
+          "d": "katv.com",
+          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONnhHYW9GX19CeUdyQ3o2WmRIZ0k2NDhNOEVpLTBXMnpxNUhLTWdqZUlxQmx6aUhVSC1ad29aYXluX1hLVUxhRFFCT19YLWI2aVpfVlR3R3otU0JyeElYdUh4Zm8tODRtSXRtZ1FEcEFTVHNEbWFaRTA5RkotUU5sVUZCMEJpaTNhUnFaZ28yaDlWcjduVGNUVGtzNWpNQmtHRkJhNi1iZ0lrMnhPY21ZS2VoaERiUXEtb1FxZVZWZDktTlE2OXdYSFE4UngtY0ZSUkdueS10RHpkc3BJVW9pUkpqX2RmdXVlS19QOWpqdkhRRlcxM0NPbkUtb090aF9zWmNFbUlYeEFuV1lyNk53My1B?oc=5"
+        },
+        {
+          "d": "wpde.com",
+          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQai1uTTAwX0JXaXRTd2p1cldTZ0Z1UmVRN3lfUndZQzB2N1p1SzljTDdrek1SY2JDb0lGUmdEMUdzdlFTdUNKa1JwOXEtelJEb2djcnZlMWhLckwzMWExdnpqR0JWSWloaXkwLUtUUHhsQmdzLWZYeXVRbHRCbGFMdkJ1MGtQX3lEdlBRV1JXbFFhcVNSdHR5WjVpVk9mY3ZIRzlOTk9xZkZPcHlyOVNTb1dRZVNLelljZi0yajNJNXZXdFBVM2s5Z1kyQzMtY2dZQ3ZRN0VHSzdTQ3VwRXlfMmQwMm41WlVfV0x0UWtJTTVlQWhNaXp0UDJhX1RXakR2V0cwRHpMa1NTU05uN3Z0RF93?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Fears over AI's ability to break encryption intensify calls for regulation",
+        "Fears over AI's ability to break encryption intensify calls for regulation",
+        "Fears over AI's ability to break encryption intensify calls for regulation",
+        "Fears over AI's ability to break encryption intensify calls for regulation"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 40,
+      "signal": 36,
       "sources": 2,
       "ts": "2026-12-09T20:38:00.000Z",
       "writtenSources": 2,
@@ -260,7 +330,7 @@
     },
     {
       "cat": "models",
-      "signal": 30,
+      "signal": 26,
       "sources": 3,
       "ts": "2026-12-09T00:35:01.000Z",
       "writtenSources": 2,
@@ -296,31 +366,6 @@
       ]
     },
     {
-      "cat": "policy",
-      "signal": 27,
-      "sources": 1,
-      "ts": "2026-12-09T17:00:00.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "We’re co-designing an AI research assistant for policymakers.",
-      "s": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "b": [
-        "blog.google: We’re co-designing an AI research assistant for policymakers."
-      ],
-      "body": [
-        "blog.google: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-      ],
-      "l": [
-        {
-          "d": "blog.google",
-          "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-        }
-      ],
-      "srcTitles": [
-        "We’re co-designing an AI research assistant for policymakers."
-      ]
-    },
-    {
       "cat": "models",
       "signal": 26,
       "sources": 2,
@@ -350,6 +395,31 @@
       "srcTitles": [
         "Reid Hoffman Floats ‘AI New Deal’ as Artificial Intelligence Threatens Widespread Job Displacement: ‘Help",
         "Reid Hoffman Floats ‘AI New Deal’ as Artificial Intelligence Threatens Widespread Job Displacement: ‘Help Me Find New Work’"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-09T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "We’re co-designing an AI research assistant for policymakers.",
+      "s": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "b": [
+        "blog.google: We’re co-designing an AI research assistant for policymakers."
+      ],
+      "body": [
+        "blog.google: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "srcTitles": [
+        "We’re co-designing an AI research assistant for policymakers."
       ]
     },
     {
@@ -420,7 +490,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
         }
       ],
       "srcTitles": [
