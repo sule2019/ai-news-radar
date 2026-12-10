@@ -35,8 +35,8 @@
     },
     {
       "cat": "models",
-      "signal": 32,
-      "sources": 4,
+      "signal": 30,
+      "sources": 3,
       "ts": "2026-12-10T01:00:56.000Z",
       "writtenSources": 4,
       "draft": true,
@@ -65,17 +65,12 @@
         {
           "d": "theguardian.com",
           "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5"
-        },
-        {
-          "d": "cbsnews.com",
-          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJYZmRNc3lmVk5SWjFMZmJGWnB0SDFmc2R6Z3BlcHM4NTBINTY0UllsajFUd0lQQ01BMUFYS1k5b2JtZ2E3YTdPSXpGOUJlbGFoYkNqTjhoYWN1T0FJNGs3NUp2cmI0T21HSFJFU1l6TFI5bm1VZV9JUE5hb1h1OXR0WE4?oc=5"
         }
       ],
       "srcTitles": [
         "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
         "Artificial intelligence attacks hit unemployment systems in at least 17 states",
-        "AI attacks targeted at least 17 US states’ unemployment systems",
-        "Suspected AI cyberattacks hit multiple state unemployment websites"
+        "AI attacks targeted at least 17 US states’ unemployment systems"
       ]
     }
   ]
