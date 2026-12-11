@@ -24,7 +24,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "u": "https://openai.com/index/introducing-gpt-6-3-astra"
         },
         {
           "d": "theverge.com",
@@ -96,7 +96,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
+          "u": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         }
       ],
       "srcTitles": [
@@ -194,6 +194,38 @@
     },
     {
       "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-10T22:40:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
+      "s": "Artificial intelligence poses an existential risk to humanity, Mark Carney says Toronto Star",
+      "b": [
+        "thestar.com: Artificial intelligence poses an existential risk to humanity, Mark Carney says",
+        "castanet.net: Do you think artificial intelligence is an existential threat to humanity?"
+      ],
+      "body": [
+        "thestar.com: Artificial intelligence poses an existential risk to humanity, Mark Carney says Toronto Star",
+        "castanet.net: Do you think artificial intelligence is an existential threat to humanity? Castanet"
+      ],
+      "l": [
+        {
+          "d": "keiseruniversity.edu",
+          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXdGdGFGdHRLd3JLWGFGYm1DNHNMT2JZMi1VVkRnbXdQNXJydUpSSlc0NEdnRWlNUnpDeXlvSEdkekZFY0s2bGR2NDlrN1MzUHU1SkJBS1JVTmx0Y3VzamhRQTh6alJ6REE5eFc4M0wxOTNjWGU0N0lJVDlFNUx4TVk4blg0TGNCRng5RVkwbTZwSy0zUjRPa2p2R1JTdw?oc=5"
+        },
+        {
+          "d": "castanet.net",
+          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFU0ZEVvTkJXRGptcjJUZ1NaYlJweFFmVldOR3d4cVVlQ3J2VnFiRnpIVlFzVEdReVZ0MmIzTThmMF9XdXpwR1JEMllLRU16cDRVLXVMOGxNaTRONnk1Uk5nMjhheWNEMEZybGJqTmZtUExDZXM4d0h6Q0ZGei1JbkdRV0NOV3FuaVFlRVlqQUo5UjN5UG9YRWctUHJHblpkRUFVZzFraEZFRWlYQXJNWlplcFd1aE0?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype",
+        "Do you think artificial intelligence is an existential threat to humanity?"
+      ]
+    },
+    {
+      "cat": "models",
       "signal": 24,
       "sources": 1,
       "ts": "2026-12-11T14:59:34.000Z",
@@ -215,38 +247,6 @@
       ],
       "srcTitles": [
         "Easing power grid congestion"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 21,
-      "sources": 2,
-      "ts": "2026-12-10T22:40:00.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
-      "s": "Artificial intelligence poses an existential risk to humanity, Mark Carney says Toronto Star",
-      "b": [
-        "thestar.com: Artificial intelligence poses an existential risk to humanity, Mark Carney says",
-        "castanet.net: Do you think artificial intelligence is an existential threat to humanity?"
-      ],
-      "body": [
-        "thestar.com: Artificial intelligence poses an existential risk to humanity, Mark Carney says Toronto Star",
-        "castanet.net: Do you think artificial intelligence is an existential threat to humanity? Castanet"
-      ],
-      "l": [
-        {
-          "d": "thestar.com",
-          "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMEdRWEE2bWFtdVVOV2pwTUttUHVUZkZhNWhNRE40YV82U0tXTTFleTZ2Tk10RHFqZlVPWnBOSHhoZ3VKR0I3WnBMU19YeTJZblFmVXBrX0dVWFVYazhJMEo3ZGFXMFBRLUhza2Rwb0tQbkM5TkdkTkdka1gwS01PUkF0LXRHbWRRTUNpTFlhRUxDdVdWS3B1UmUzalZSc3kzQ01KTFg4LTZvdmdiTTk3cmVwa2I3c0lCQ0Raa0h3MGtlNzd2QWlNVG1PckdaLUVSNVBLa1FQQ21fYTZ0VnZBam5oSzhPdEpTVzgwdVNMSm1FLTdMSlZKQkgtdDRzQQ?oc=5"
-        },
-        {
-          "d": "castanet.net",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFU0ZEVvTkJXRGptcjJUZ1NaYlJweFFmVldOR3d4cVVlQ3J2VnFiRnpIVlFzVEdReVZ0MmIzTThmMF9XdXpwR1JEMllLRU16cDRVLXVMOGxNaTRONnk1Uk5nMjhheWNEMEZybGJqTmZtUExDZXM4d0h6Q0ZGei1JbkdRV0NOV3FuaVFlRVlqQUo5UjN5UG9YRWctUHJHblpkRUFVZzFraEZFRWlYQXJNWlplcFd1aE0?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
-        "Do you think artificial intelligence is an existential threat to humanity?"
       ]
     }
   ]
