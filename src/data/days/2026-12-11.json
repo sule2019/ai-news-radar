@@ -2,8 +2,224 @@
   "date": "2026-12-11",
   "stories": [
     {
+      "cat": "products",
+      "signal": 77,
+      "sources": 4,
+      "ts": "2026-12-11T19:00:00.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Introducing GPT‑6.3 Astra",
+      "s": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "b": [
+        "openai.com: Introducing GPT‑6.3 Astra",
+        "theverge.com: OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "techmeme.com: OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)"
+      ],
+      "body": [
+        "openai.com: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "theverge.com: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [ ]",
+        "techmeme.com: OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement We're introducing GPT-6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
+        "techmeme.com: Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task"
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261211/p29#a261211p29"
+        },
+        {
+          "d": "linkedin.com",
+          "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEYyRVR5MlEtbzdMSW9YUVJySGRpYmxvaEhjNVAyRms2N2k0YzdlZzRfTkhsZW0tWUJvaFphTGZlYWNISktXU1g1aDRPNWFBaTUweVFXOWp2SlZ2UFF0M25mUEhTNFRCX0hRMUc3NVA2RjRlX3p1U21rMnJfTDAwUVNTQ3kyak42OWxaVktscmdsUGphQlMtZjJuTms3M0U?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Introducing GPT‑6.3 Astra",
+        "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+        "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-11T01:19:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+      "s": "Politico : Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI Lawmakers on Capitol Hill left",
+      "b": [
+        "techmeme.com: Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+        "politico.com: Congress asks for billions for NSA after encryption threat briefings"
+      ],
+      "body": [
+        "techmeme.com: Politico : Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI Lawmakers on Capitol Hill left classified briefings on artificial intelligence and its ability to crack encryption so rattled",
+        "politico.com: Congress asks for billions for NSA after encryption threat briefings Politico"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261211/p27#a261211p27"
+        },
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2pqWjJHSmJsMTBudFhCWEFveF8xYlNKdjF3ZFRDNGhtbDhSaElBOVdMUHEtNE41VW1fM0JtTmJibjlDQjBOM3hkUUtud3ByRW8ydmhUSlpIUlhFRnRHeEo4d1BQRFlJU3JYakFRUEFNRE5rNHhOUGFRTjRXb1JJRXNUeVNJektWTElMR1VCck9VWmdQSWhsMXhDdw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+        "Congress asks for billions for NSA after encryption threat briefings"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 25,
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-11T00:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "s": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "b": [
+        "openai.com: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      ],
+      "body": [
+        "openai.com: Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
+        }
+      ],
+      "srcTitles": [
+        "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-11T18:23:07.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Why dim software factories are the way forward",
+      "s": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building",
+      "b": [
+        "technologyreview.com: Why dim software factories are the way forward"
+      ],
+      "body": [
+        "technologyreview.com: In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it. Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence. A typical response to ensuring code is ready to ship is having a “human in the loop” to check it. Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. But when AI agents create 10 or 100 times the code, reviewers can’t read everything, and they start deferring to AI to check it for them. In Wharton research , participants followed AI’s advice 93% of the time when it was right and still followed it 80% of the time when it was wrong. Human review alone can’t be the safety net. Engineer Addy Osmani describes two ends of a spectrum. In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn t hold up at agent volume. In a dark factory, agents ship code that nobody reads, which can be a serious concern in regulated industries. While only 5% of developers and engineering managers use agentic software factories today, 34% expect t"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        }
+      ],
+      "srcTitles": [
+        "Why dim software factories are the way forward"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-11T15:00:49.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "The AI Singularity Explained: Could Artificial Intelligence Become Smarter Than Humans, And Should We Be Afraid?",
+      "s": "The AI Singularity Explained: Could Artificial Intelligence Become Smarter Than Humans, And Should We Be Afraid? NewsOne",
+      "b": [
+        "newsone.com: The AI Singularity Explained: Could Artificial Intelligence Become Smarter Than Humans, And Should We Be Afraid?",
+        "timesofindia.indiatimes.com: Explained: What is Physical AI, the next major chapter in artificial intelligence"
+      ],
+      "body": [
+        "newsone.com: The AI Singularity Explained: Could Artificial Intelligence Become Smarter Than Humans, And Should We Be Afraid? NewsOne",
+        "timesofindia.indiatimes.com: Explained: What is Physical AI, the next major chapter in artificial intelligence The Times of India"
+      ],
+      "l": [
+        {
+          "d": "newsone.com",
+          "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EajRveU9mVzZkck1maXg4QjZQMjhYVm1PcDF3dVJfUTB1QmR0elRlSWlOZU9KbWxLaG1HWGsyOFNuRlo0MjFmckhKdjVfNGFDcERDUENrazhPeTVaN0V6REdTT1NjZUVoMFVTN3lQTUVPWWxmN0VEMkJ3LXRRZ2s?oc=5"
+        },
+        {
+          "d": "timesofindia.indiatimes.com",
+          "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS0kybmNUUUpOb0dNTjhSSEltaFczdDg1Wm9qbmpqUTBFNWJFbmlQVWx1V0VJYmNYQmM1U1dGaGJFNjFLajhQUjRXQkhTV0dTM1cyM1F4Tmg3S0VWOHJtSDdQS2lmRDVNaWYyNjZDZk5mSkRUQkhCY2JyODNmNEVENUJ1ekV3UFlTRlhTeFlMT3ZjbEt4WG1RUFRMYVhFRE0xekZuTlNlcHJnenp3Ym5pUi12UVdIMzQ3eTlTYk12MUU4TVVGS2VZR3FIcDl6aXNiZHlhbzlKbkVCLUExSlpLbGtpUnc0d0tZQkRZY1VDT3B0R1BJ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "The AI Singularity Explained: Could Artificial Intelligence Become Smarter Than Humans, And Should We Be Afraid?",
+        "Explained: What is Physical AI, the next major chapter in artificial intelligence"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-11T13:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Conversations That Matter: Supporting businesses with artificial intelligence",
+      "s": "Conversations That Matter: Supporting businesses with artificial intelligence Vancouver Sun",
+      "b": [
+        "vancouversun.com: Conversations That Matter: Supporting businesses with artificial intelligence",
+        "ca.news.yahoo.com: Conversations That Matter: Supporting businesses with artificial intelligence"
+      ],
+      "body": [
+        "vancouversun.com: Conversations That Matter: Supporting businesses with artificial intelligence Vancouver Sun",
+        "ca.news.yahoo.com: Conversations That Matter: Supporting businesses with artificial intelligence Yahoo News Canada"
+      ],
+      "l": [
+        {
+          "d": "vancouversun.com",
+          "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDZqaG5FbkVETGs3RG1ScTUtN0c3RWFjTnlQazBCQkVScFBFTXZfWlZMT3lYRTRzMk9Oc2xiRUpVOHFYbDJSeXlDQTI3dFRSb2RNM05pcGVNSHRsS1h6d2pZektwV2tjUkJ1cUdMR0Q5T3UtV08yWVM2RWJzLWVzNlo4aXhzQUhIbTNCM0NWQ3hsQ1VIUndZQjNCMEFUSkVuWU9VYnh4c1NoeTA?oc=5"
+        },
+        {
+          "d": "ca.news.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSC1qU0hSWTB0VW5IMGdzY3VXazB6cy1FMC1OVXNRbVJ5RmlxS0Q5TkNKR2wyZDBfVUc5VEZDT1VhalVJcVEwUkVYdWQxSGpKejRPeGRTNVZ0VmV6VUM2emYzdVIxNW93UmRTREFxUUotRWJIOW1ySVJKR2hzcHN2Mk5DMVRQLVBLZTVTbWU2YklDejhHZ29laDJn?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Conversations That Matter: Supporting businesses with artificial intelligence",
+        "Conversations That Matter: Supporting businesses with artificial intelligence"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-11T14:59:34.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Easing power grid congestion",
+      "s": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "b": [
+        "deepmind.google: Easing power grid congestion"
+      ],
+      "body": [
+        "deepmind.google: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+      ],
+      "l": [
+        {
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "srcTitles": [
+        "Easing power grid congestion"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 21,
       "sources": 2,
       "ts": "2026-12-10T22:40:00.000Z",
       "writtenSources": 2,
