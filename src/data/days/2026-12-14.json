@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "cat": "models",
+      "signal": 30,
+      "sources": 3,
+      "ts": "2026-12-13T22:35:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Iowa’s prison system is using AI to try to reduce recidivism",
+      "s": "Iowa’s prison system is using AI to try to reduce recidivism KWQC",
+      "b": [
+        "kwqc.com: Iowa’s prison system is using AI to try to reduce recidivism",
+        "arxiv.org: AI for the Energy System",
+        "arxiv.org: Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems"
+      ],
+      "body": [
+        "kwqc.com: Iowa’s prison system is using AI to try to reduce recidivism KWQC",
+        "arxiv.org: arXiv:2612.18456v1 Announce Type: new Abstract: This paper reports the findings of a workshop on AI in the Energy System held in April 2026 in Paris and organised jointly by IEA Wind Tasks 51 and 25/63. Electric grid systems aiming to operate with high penetrations of weatherdriven renewable generation and other weather-related components need interdisciplinary forecasting approaches to optimise system economics and reliability. Both Tasks are anchored in the IEA Wind Technology Collaboration Programme. Task 51 'Forecasting for the Weather Driven Energy System' maximises forecasting performance and value across a wider scope that includes PV, hydro, biomass, hydrogen, storage and collaboration with other IEA Technology Collaboration Programmes and IEC standardisation. Task 25/63 focuses on large-scale integration of variable renewables into power systems. The workshop addressed topics from AI weather prediction and AI-assisted downscaling to power-system management, privacy-preserving data sharing through federated learning, and opportunities for collaboration.",
+        "arxiv.org: arXiv:2612.18882v1 Announce Type: cross Abstract: Despite extensive research and strong experimental results, AI has not reached widespread deployment in power-system operations. Its appropriate role cannot be determined uniformly across the grid: the autonomy assigned to AI should reflect the consequences of its possible failures, with stronger safeguards and human oversight in safety-critical applications. However, even where substantial autonomy could already be justified, deployment remains limited. We argue that this is no longer primarily an algorithmic problem, but the result of three mutually reinforcing barriers: (i) practitioners lack credible real-world evidence on which to base trust; (ii) AI expertise and power-system practice remain insufficiently integrated; and (iii) current market and regulatory designs often fail to make AI-enabled services economically viable. We argue that long-term, operator-embedded projects on real assets should become a central research priority rather than a final implementation step. Such projects can demonstrate whether AI systems remain reliable and valuable under actual operating conditions, build the interdisciplinary capabilities needed for their integration and maintenance, and establish a viable path from experimental pilots to sustained operation. Progress in power-system AI should therefore be measured not only by improvements on simulated benchmarks, but by whether AI systems can be trusted, integrated, and sustained in practice.",
+        "arxiv.org: arXiv:2611.30793v2 Announce Type: replace-cross Abstract: Human-AI interaction depends on systems acting on user intent rather than explicit procedures, even when that intent is incomplete, evolving, or partially communicable. Literature organizing systems by interaction technique, workflow stage, or division of labor offers limited insight into which facet of intent an interaction mechanism addresses. We introduce a six-facet taxonomy of intent, grounded in philosophical accounts of mind, action, and meaning, and apply it to human-AI co-creative systems from 198 papers across eleven SIGCHI venues. Our analysis reveals that different forms of incomplete intent call for distinct interaction and authorship strategies, and that seemingly similar mechanisms often address fundamentally different intent-related problems. This points to research opportunities, as intent is rarely represented as an interaction object, authorship provenance rarely tracked, and tentative preferences not distinguished from firm commitments. The taxonomy offers a lens for analyzing and designing AI systems around the facets of intent they address."
+      ],
+      "l": [
+        {
+          "d": "kwqc.com",
+          "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXcxMW1XU1lRVWhTbk85S2ZaOEZhdjY4NlMtN2lTYWJCNTNiQVRxYUJKMmN4MUIyZDA1b1VhVThTNFNQSF9BR0NVeDZLYVRDUm5VT1IxakhFTTBmSlhNMHdKRlduc05wVW9YOEdjUHRUWWlDOTVYVXFCVVVjRUdpV0VzQm5NVlc5d24zTnBEMNIBowFBVV95cUxPOWxGNi1FODRqSjdLNDdsZEZ2ank0ZnRVaEJYdk1GYnhFaEh2NDg1WDNIUWN1dDN2UXRHNVVLckU3d0ZPMkxCeEpRWjJfbk9yMHdJSXhmM2hzSkJKWDhBcjYzbDlfdjJldnFCQnVzSHpHUkcwSE5EN1pXYnBTd05FRnF0ZmQ4bU1wREVQd0lPRUFlc3hudk1fM1J3REFqT2l4NFNB?oc=5"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.18456"
+        },
+        {
+          "d": "the-scientist.com",
+          "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSkdYYlhhSXpCT2VGQzFsRm1sR29ZZy1Da0JTZVE3RHZ4NmN4ZGJjR2hHV2hPdTFfNDBRQUFQeVdrRDhnNVFzMVJiTjNGZmNUWEJZanVNNWhmcm9UcXJZRHRlWWE5dVl2UUVzVjM1akZOYXh2aHYteUpONVpodFlJb3l1cw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Iowa’s prison system is using AI to try to reduce recidivism",
+        "AI for the Energy System",
+        "Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems",
+        "How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation"
+      ]
+    }
+  ]
+}
