@@ -2,8 +2,501 @@
   "date": "2026-12-16",
   "stories": [
     {
+      "cat": "products",
+      "signal": 70,
+      "sources": 3,
+      "ts": "2026-12-16T18:30:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Muse arrives on Meta AI glasses in the US",
+      "s": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "b": [
+        "techcrunch.com: Muse arrives on Meta AI glasses in the US",
+        "theverge.com: You can talk to Muse on Meta’s AI smart glasses now",
+        "techmeme.com: Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)"
+      ],
+      "body": [
+        "techcrunch.com: The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "theverge.com: Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [ ]",
+        "techmeme.com: Karissa Bell / Engadget : Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet You'll have to choose between the company's two assistants. Keep up with Engadget: Meta is beginning to integrate its AI agent into its lineup of smart glasses."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261216/p64#a261216p64"
+        }
+      ],
+      "srcTitles": [
+        "Muse arrives on Meta AI glasses in the US",
+        "You can talk to Muse on Meta’s AI smart glasses now",
+        "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 26,
+      "signal": 66,
+      "sources": 7,
+      "ts": "2026-12-16T13:00:03.000Z",
+      "writtenSources": 7,
+      "draft": true,
+      "h": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "s": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that the",
+      "b": [
+        "theverge.com: States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "reuters.com: Four US states sue American, Chinese AI giants, demand independent safety oversight",
+        "npr.org: States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks"
+      ],
+      "body": [
+        "theverge.com: Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [ ]",
+        "reuters.com: Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters",
+        "npr.org: States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks NPR",
+        "lawcommentary.com: Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight Law Commentary"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5"
+        },
+        {
+          "d": "npr.org",
+          "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
+        },
+        {
+          "d": "lawcommentary.com",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVVpRHhDRW9VS2szTjVwLUxzOEl4Y1BrcnM4Q2FyX2JSMlhFRk9xMG5wRDliNFVzc2lNaWhUS3p3cEpLVl85LU5GQndOck5xTW4tSTlwUkFJWGg5VkxsLVhEVjVYUnNiejMzX1BYUlVEV2Y5RksycDI1SVBWdUM5WkdHWkFyWHhyUUZ5amFyLVlPdw?oc=5"
+        },
+        {
+          "d": "+3"
+        }
+      ],
+      "srcTitles": [
+        "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+        "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+        "Four States Sue OpenAI, Google and Meta to Halt Development of High-Risk AI Without Independent Oversight"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 63,
+      "sources": 5,
+      "ts": "2026-12-16T15:54:59.000Z",
+      "writtenSources": 5,
+      "draft": true,
+      "h": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "s": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "b": [
+        "techcrunch.com: Google will let schools switch off AI in Search after $1B FTC settlement",
+        "politico.com: Google to allow schools to turn off AI tools in $1B FTC settlement",
+        "abcnews.com: Google says it will let schools using its search tool opt out of AI in an FTC settlement - ABC News"
+      ],
+      "body": [
+        "techcrunch.com: Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+        "politico.com: Google to allow schools to turn off AI tools in $1B FTC settlement Politico",
+        "abcnews.com: Google says it will let schools using its search tool opt out of AI in an FTC settlement ABC News - Breaking News, Latest News and Videos",
+        "usnews.com: Google Says It Will Let Schools Using Its Search Tool Opt Out of AI Following a $1B Settlement U.S. News & World Report"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXFQQ1htMEZPOWxnOGFSV2hZNUNXelg2X1lWNG9Samw2QUN4ZFpaRUpEdzUzV3Q3Q0pvaVRoMFhvYmUtSkdzWlVrWklPWGhuSGgwUnpITzZJd2tBUkprTHlNYkwtMThlYzA2V3RGSE9GcGdXaHRhc0gwRVdKMVM4UW9LQk5OOEU?oc=5"
+        },
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWFVOG9mZHp2TlRIQ29LR0xHdld6cTdQaWNZWDFJZ2UxMmhTS0dYSUtJMkFyeWk5NzN4QnBkUWpNVWNvVlFhWnVTdW5YOG1tRndsVS0tcFpkV2R2WTR3R3R0bzhVM05pQTQyZ054MS1mZGp3UjVSZWxMU0RxY005YnZiZ2RXdHZQZTZoZnVTWHFaSGgta3lZVlJnVEladUJ40gGmAUFVX3lxTE5SODFnU1ZOWlA1cHZDejdZeG9Wd2hHQ1FLdllDSWV4ZkJMSVFIN2NKallURDhaTDVOWTBvREhIdE5pb0xJeFpfX0d3OG1BZWh2eVBvdFBBakVCQm1lZnhDaDkzdWlpRFNmc1VsWUp5cENMNkU4YjhyU2xHem1FLWxrb1BuWlBjNjUtaVZKcnBENlY2a280a3FjRWZ5b2VIS0NBS2Zxdmc?oc=5"
+        },
+        {
+          "d": "usnews.com",
+          "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNblpnWmVXc2dFSUtrR251SDNkWndxNm5QZllXRTBDdkQ1TzZGSnVIYkNEbGNCY1MtaXNfUWpFS0RkMkotWktXd00ySkRpbk9mZDRCaHdBcHRNczlpTmpPQm1CM0hSV2ltRmc2T1lNcFNQVG5jZ0lJZUJtNnZpdmFUa3prTkFhWG44SDNzS09KSWJhVFBESExHLVI3bUFtSjZDQXRyX01iMWxWM2FoN3h3ZnlNZ0RhbEt6MVR6ME5GMkpfVDg2eG1MckdsOHRHMkk2OGtSVXZRb1dybEJuNjhXVFFWMTZtcEZEa25fTmZ4TXI?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "Google to allow schools to turn off AI tools in $1B FTC settlement",
+        "Google says it will let schools using its search tool opt out of AI in an FTC settlement - ABC News",
+        "Google Says It Will Let Schools Using Its Search Tool Opt Out of AI Following a $1B Settlement"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 62,
+      "sources": 2,
+      "ts": "2026-12-16T16:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Advancing frontier cyber defense with Gemini Titanium",
+      "s": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "b": [
+        "blog.google: Advancing frontier cyber defense with Gemini Titanium",
+        "blog.google: Advancing frontier cyber defense with Gemini Titanium"
+      ],
+      "body": [
+        "blog.google: Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "srcTitles": [
+        "Advancing frontier cyber defense with Gemini Titanium",
+        "Advancing frontier cyber defense with Gemini Titanium"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 59,
+      "sources": 2,
+      "ts": "2026-12-16T17:45:01.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "s": "Justin Papp / CNBC : Speaker-designee Hakeem Jeffries releases an AI Bill of Rights , laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress Choose CNBC as your pr",
+      "b": [
+        "techmeme.com: Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+        "washingtonpost.com: House Democrats unveil an ‘AI Bill of Rights’"
+      ],
+      "body": [
+        "techmeme.com: Justin Papp / CNBC : Speaker-designee Hakeem Jeffries releases an AI Bill of Rights , laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+        "washingtonpost.com: House Democrats unveil an ‘AI Bill of Rights’ The Washington Post"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261216/p58#a261216p58"
+        },
+        {
+          "d": "washingtonpost.com",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+        "House Democrats unveil an ‘AI Bill of Rights’"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-16T16:33:19.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI thinks AI agents need to get simpler",
+      "s": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
+      "b": [
+        "theverge.com: OpenAI thinks AI agents need to get simpler",
+        "pymnts.com: OpenAI Gets More Websites to Permit AI Agent Access"
+      ],
+      "body": [
+        "theverge.com: Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [ ]",
+        "pymnts.com: OpenAI Gets More Websites to Permit AI Agent Access PYMNTS.com"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        },
+        {
+          "d": "pymnts.com",
+          "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWXRqbHRVWXRDaTVVaHlqQzR3OXRuaGVCTVY1RDY3aWg2N3BwLXdfLU93SllDV0FaaHJteGY5VktxMENkWlc3Tk04c2UyeVBhT2ZHQjFVTEc5NkstVnZqTXh2cUV2ZVRBNFJHMmFaSnFBU2ttWXUwRGt0RlN5MnFwWFVtRXBCd3RDRmp0S3VyQUVfb0liVGI1cGg5c2VIUkZTOUJqZXNVS3JsX09YN2c?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI thinks AI agents need to get simpler",
+        "OpenAI Gets More Websites to Permit AI Agent Access"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 52,
+      "sources": 1,
+      "ts": "2026-12-16T20:03:38.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "s": "Covered by 1 outlet.",
+      "b": [
+        "blog.google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      ],
+      "body": [],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ],
+      "srcTitles": [
+        "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 2,
+      "ts": "2026-12-16T14:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "s": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "b": [
+        "techcrunch.com: Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "theverge.com: Photoshop and Lightroom will let you disable generative AI"
+      ],
+      "body": [
+        "techcrunch.com: Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "theverge.com: After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [ ]"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+        }
+      ],
+      "srcTitles": [
+        "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "Photoshop and Lightroom will let you disable generative AI"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 38,
+      "sources": 8,
+      "ts": "2026-12-16T14:07:58.000Z",
+      "writtenSources": 8,
+      "draft": true,
+      "h": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+      "s": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models AP News",
+      "b": [
+        "apnews.com: Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+        "pbs.org: 4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+        "nbcboston.com: NH, RI among 4 states suing major AI companies over ‘high-risk' technology"
+      ],
+      "body": [
+        "apnews.com: Four states sue AI companies to require safety measures before release of ‘high-risk’ models AP News",
+        "pbs.org: 4 states sue AI companies for more safety measures before 'high-risk' technology is released PBS",
+        "nbcboston.com: NH, RI among 4 states suing major AI companies over ‘high-risk' technology NBC Boston",
+        "trentonian.com: Four states sue AI companies to require safety measures before release of ‘high-risk’ models Trentonian"
+      ],
+      "l": [
+        {
+          "d": "apnews.com",
+          "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
+        },
+        {
+          "d": "pbs.org",
+          "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1?oc=5"
+        },
+        {
+          "d": "nbcboston.com",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjE3UjRQcXBKSk13MTJ4VVh0NzBlQ0o3eHhJbkdnbWtoYmxTVl9EUS12bXhQNzdNcWdRckwxZ1dMdGY0VG1lM19pYzdWVUw0bXpSRDF5Sl9nRVVVbXJmY09DMTZTMXN0WWtQejlva0htREhEazh3V1hWQWJkWFBIakRlLVhBYWNXdFFrNUx2dnE4SDd5dk5BR0NlQnhJTUNrTFVMUmttQlZRbDJqdjdrVlZEUmJCOU1R0gHAAUFVX3lxTFB0Z1BtU0N5ZGl0cE9zcjI1bDBacDdlVkpkV0c0NXB4VUpCVnpCbms3T0RVb05HQk1VSEMyMlhaUVRRYjVJcEJqRGZWV24xVVZZMWkzRjlOMmtaZExSc2hGMnlUNE5HaHplSE9lM200TU9RcG55VWlaVS1rMzRDeGtqd3FlVDBaaHgxX2N5aVN0MzVlOHJiQlR4TURsNlZvRkY4TVA4UWVwSmRRYzRwOUNqcFA4LWRSU01NcmpwSlJ1Vg?oc=5"
+        },
+        {
+          "d": "trentonian.com",
+          "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsanRPWFprbXUydnplQVhiTGVFaHRkLThNejlKMi1CUnVNdGtmcnZKdGlQSFl6QlNyTEM1VkI0OVJDVTBhaFZXb0xXQXNaa0ZpQTdrN0VfT3VXWVJ4aEhWOFp1NkpBZGJvMmJodFlneUhXQ1YzSWt0TmpnVQ?oc=5"
+        },
+        {
+          "d": "+4"
+        }
+      ],
+      "srcTitles": [
+        "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+        "4 states sue AI companies for more safety measures before 'high-risk' technology is released",
+        "NH, RI among 4 states suing major AI companies over ‘high-risk' technology",
+        "Four states sue AI companies to require safety measures before release of ‘high-risk’ models"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 30,
+      "sources": 3,
+      "ts": "2026-12-16T14:03:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+      "s": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream AP News",
+      "b": [
+        "apnews.com: AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+        "news4jax.com: Here's what people are saying about AI doomsday fears, which went mainstream in 2026",
+        "wrbl.com: Here’s what people are saying about AI doomsday fears, which went mainstream in 2026"
+      ],
+      "body": [
+        "apnews.com: AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream AP News",
+        "news4jax.com: Here's what people are saying about AI doomsday fears, which went mainstream in 2026 News4JAX",
+        "wrbl.com: Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 WRBL"
+      ],
+      "l": [
+        {
+          "d": "apnews.com",
+          "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5"
+        },
+        {
+          "d": "news4jax.com",
+          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVRQdGtuTHE5NkUyNlNGV1pPRm1zZEZ2SGVPTkNyV3NwbGpXWWxUdkhwMnZWU0xYUVdLb3F0cDNJNGRYMjRDSUJuRDdfWXduNi1wSTdvYXotSnNmZC02RTEtRFk4a1hlM0pvcUpZMWpBX2hHQjFiZDhSX2JOb18yeFdBZzVPX0dkT1NKbERLOTBpNkRQcnRWNmVROUhUbHVib3BWY05KRnpDaTNnR0ZaX1N6cWRxRWJqaFlVYjdaZGF1Zw?oc=5"
+        },
+        {
+          "d": "wrbl.com",
+          "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzBlaDhIZEhlSXhhUm1sWWZ0YURKRjM2ckktSDNyY3ctem9WMDBOU3o4V0VlSWUtZTNFX0Z3cXZpaHlaZWdDVFZmNGhyYUttR2pzSG1PZS1rZEN3MFRQbC1UYjZLTUlCMi12VTNRZVhyOWFmV3VCX0szUGJaYS1yYm9fU3E0Smk4SnJudE1NUHVLMVk1Z2NMZGFmTTN6X0VPNFZhVzRSb0tWWE5NOUdPUE1fTDRmS3dBRktzT1VWYlZ5amgwaUNEMdIBzgFBVV95cUxQd1ZFUkdZMDZEREo1TFZPV1J0V1BVNjBVV3ZPOGtnQkhJaGl6WkhzQlNVQmpSTDdraGd1VWUwSy1Ma1F2LWdxa1k0aW1Ecjl2MHF5QWxfM083S0NSdGw2Vjh3Y1pnOGFHLWF4R01DVFY3RWtLUzdJTUYtN2dMMlRYQmowUnZqVTRrOC1NeG1JNGYya3F3V0hMVklWVS0xYnZNSVN6NVZuN0s3cWtKM0h1RWVLdHZtRGdzYUhLUU1oRk8xNmtfeHdSLVNJM3k5dw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+        "Here's what people are saying about AI doomsday fears, which went mainstream in 2026",
+        "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-16T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Bots have taken over the internet. The data confirms it",
+      "s": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That s the headline finding from the lat",
+      "b": [
+        "technologyreview.com: Bots have taken over the internet. The data confirms it"
+      ],
+      "body": [
+        "technologyreview.com: The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar . The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes. Send in the bots Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans. The largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models. Human traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person "
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        }
+      ],
+      "srcTitles": [
+        "Bots have taken over the internet. The data confirms it"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-16T13:30:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Modernizing enterprise infrastructure for AI",
+      "s": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
+      "b": [
+        "technologyreview.com: Modernizing enterprise infrastructure for AI"
+      ],
+      "body": [
+        "technologyreview.com: For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027. DOWNLOAD THE REPORT This trajectory is happening for a few reasons. AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences. Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond prevention and prioritize business continuity, companies are giving more weight to environments where they can tightly control access and swiftly restore operations. Still, the on-premises environments enterprises are returning to are not the ones they remember from the cloud-dominant era of the mid-2010s. The term “on-prem” once implied an isolated setup: The data center was the data center, the cloud was the cloud, and the two didn’t really commingle. But in recent years, hybrid architectures have established greater reciprocity. Modern on-prem environments now integrate directly with public cloud services, and both environments are often managed via the same tooling. Now the focus is turning to what belongs where. Companies must determine which environment best suits the requirements of each workload based on economics, performance, governance, and resilience needs. As a result, Octavian Tanase, chief product officer at Hitachi Vantara, believes that we’re entering a new era of infrastructure planning. “The most effective approach is not just thinking of infrastructure or cloud-first or on-prem first. It’s a workload-smart, data-aware, resilient-by-design,"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+        }
+      ],
+      "srcTitles": [
+        "Modernizing enterprise infrastructure for AI"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-16T13:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Making data security an advantage in the AI era",
+      "s": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
+      "b": [
+        "technologyreview.com: Making data security an advantage in the AI era"
+      ],
+      "body": [
+        "technologyreview.com: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. For businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI. Vince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions. How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck? explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt. Today, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before it enters the d"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        }
+      ],
+      "srcTitles": [
+        "Making data security an advantage in the AI era"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-16T00:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "How Deutsche Telekom turns conversation into connection",
+      "s": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "b": [
+        "openai.com: How Deutsche Telekom turns conversation into connection"
+      ],
+      "body": [
+        "openai.com: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+        }
+      ],
+      "srcTitles": [
+        "How Deutsche Telekom turns conversation into connection"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-16T00:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "How Brex is testing Daybreak to speed up security reviews",
+      "s": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "b": [
+        "openai.com: How Brex is testing Daybreak to speed up security reviews"
+      ],
+      "body": [
+        "openai.com: Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/"
+        }
+      ],
+      "srcTitles": [
+        "How Brex is testing Daybreak to speed up security reviews"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-16T03:06:00.000Z",
       "writtenSources": 2,
@@ -31,31 +524,6 @@
       "srcTitles": [
         "Artificial intelligence encryption threats are getting seriously out of hand",
         "Getting more value from Artificial Intelligence"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 24,
-      "sources": 1,
-      "ts": "2026-12-16T00:00:00.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "How Deutsche Telekom turns conversation into connection",
-      "s": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "b": [
-        "openai.com: How Deutsche Telekom turns conversation into connection"
-      ],
-      "body": [
-        "openai.com: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-      ],
-      "l": [
-        {
-          "d": "openai.com",
-          "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-        }
-      ],
-      "srcTitles": [
-        "How Deutsche Telekom turns conversation into connection"
       ]
     }
   ]
