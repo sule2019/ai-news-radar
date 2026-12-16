@@ -3,6 +3,38 @@
   "stories": [
     {
       "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-16T03:06:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Artificial intelligence encryption threats are getting seriously out of hand",
+      "s": "Artificial intelligence encryption threats are getting seriously out of hand The Japan Times",
+      "b": [
+        "japantimes.co.jp: Artificial intelligence encryption threats are getting seriously out of hand",
+        "gamingintelligence.com: Getting more value from Artificial Intelligence"
+      ],
+      "body": [
+        "japantimes.co.jp: Artificial intelligence encryption threats are getting seriously out of hand The Japan Times",
+        "gamingintelligence.com: Getting more value from Artificial Intelligence Gaming Intelligence"
+      ],
+      "l": [
+        {
+          "d": "japantimes.co.jp",
+          "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWpoVk1qWlVGWjhMblc2empiV0NpUEZ6ZXVzUlhJN0E1QkRpcDNybU5nYWM0UWNNejRVZGtKZFM1bTRKMThsbWhORTI4RXRDV3NvcENCSExGRjM1cXQ4OEw2alFEMWgwamZmZjNDR0pSU3hPQy1ZSVRxTU1UcnhPZ1Nxb2xaVDdwQVNJdw?oc=5"
+        },
+        {
+          "d": "gamingintelligence.com",
+          "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzFQZVdSR3pQSHZnREpTMURBOEdtZ2sxcGhPdWMyVEd1YXJXVmpDNzlUU3pzQ2ZYbnVCUlpscW9qVmJFdFM2SUZ6ajlaTmVkaHRNSlNEZW9RbVhTdDlwWk5iMnFaYWxmUkRKTFJWQTV6MnRTcm1VenJ1QnhkakFnNS0waWtyWHVaRXNfWVB6WFpIcG40WEE?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Artificial intelligence encryption threats are getting seriously out of hand",
+        "Getting more value from Artificial Intelligence"
+      ]
+    },
+    {
+      "cat": "models",
       "signal": 24,
       "sources": 1,
       "ts": "2026-12-16T00:00:00.000Z",
@@ -19,7 +51,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/"
+          "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
         }
       ],
       "srcTitles": [
