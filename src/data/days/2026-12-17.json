@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "policy",
-      "signal": 58,
+      "signal": 54,
       "sources": 2,
       "ts": "2026-12-17T00:21:58.000Z",
       "writtenSources": 2,
@@ -34,8 +34,33 @@
       ]
     },
     {
+      "cat": "products",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-17T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "What artists taught us about creative tools in 2026",
+      "s": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "b": [
+        "blog.google: What artists taught us about creative tools in 2026"
+      ],
+      "body": [
+        "blog.google: Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+        }
+      ],
+      "srcTitles": [
+        "What artists taught us about creative tools in 2026"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 30,
+      "signal": 24,
       "sources": 1,
       "ts": "2026-12-17T09:40:09.000Z",
       "writtenSources": 1,
