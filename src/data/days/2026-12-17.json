@@ -2,8 +2,129 @@
   "date": "2026-12-17",
   "stories": [
     {
+      "cat": "models",
+      "signal": 64,
+      "sources": 2,
+      "ts": "2026-12-17T19:35:01.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "s": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "b": [
+        "techcrunch.com: Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "techmeme.com: Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)"
+      ],
+      "body": [
+        "techcrunch.com: \"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "techmeme.com: Matt Egan / CNN : Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce Secretary Howard Lutnick did not intensify the Nvidia scandal."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261217/p53#a261217p53"
+        }
+      ],
+      "srcTitles": [
+        "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-17T18:53:08.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "s": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un",
+      "b": [
+        "theverge.com: People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "techmeme.com: Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)"
+      ],
+      "body": [
+        "theverge.com: From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [ ]",
+        "techmeme.com: Robert Hart / The Verge : Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more Can OpenAI's flagship model be used to recover shredded documents, guess passwords, and read people's lips? Our results were mixed but concerning."
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261217/p55#a261217p55"
+        }
+      ],
+      "srcTitles": [
+        "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-17T18:29:37.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Mistral takes aim at China’s open AI dominance with two new models",
+      "s": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "b": [
+        "techcrunch.com: Mistral takes aim at China’s open AI dominance with two new models",
+        "wired.com: Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
+      ],
+      "body": [
+        "techcrunch.com: French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "wired.com: The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "d": "wired.com",
+          "u": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        }
+      ],
+      "srcTitles": [
+        "Mistral takes aim at China’s open AI dominance with two new models",
+        "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 49,
+      "sources": 1,
+      "ts": "2026-12-17T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "s": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "b": [
+        "blog.google: Try the new Google Finance app on iOS for real-time market data and instant insights."
+      ],
+      "body": [
+        "blog.google: The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+        }
+      ],
+      "srcTitles": [
+        "Try the new Google Finance app on iOS for real-time market data and instant insights."
+      ]
+    },
+    {
       "cat": "policy",
-      "signal": 50,
+      "signal": 46,
       "sources": 2,
       "ts": "2026-12-17T00:21:58.000Z",
       "writtenSources": 2,
@@ -34,8 +155,58 @@
       ]
     },
     {
-      "cat": "products",
+      "cat": "models",
       "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-17T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Global post-election report",
+      "s": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "b": [
+        "openai.com: Global post-election report"
+      ],
+      "body": [
+        "openai.com: OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/global-post-election-report/"
+        }
+      ],
+      "srcTitles": [
+        "Global post-election report"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 27,
+      "sources": 1,
+      "ts": "2026-12-17T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Introducing EmbeddingGemma for Biomedicine",
+      "s": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "b": [
+        "blog.google: Introducing EmbeddingGemma for Biomedicine"
+      ],
+      "body": [
+        "blog.google: Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ],
+      "srcTitles": [
+        "Introducing EmbeddingGemma for Biomedicine"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 24,
       "sources": 1,
       "ts": "2026-12-17T14:00:00.000Z",
       "writtenSources": 1,
@@ -80,7 +251,6 @@
         }
       ],
       "srcTitles": [
-        "These 10 charts show what changed in AI in 2026",
         "These 10 charts show what changed in AI in 2026"
       ]
     },
