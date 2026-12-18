@@ -2,49 +2,40 @@
   "date": "2026-12-18",
   "stories": [
     {
-      "cat": "products",
-      "signal": 69,
-      "sources": 3,
-      "ts": "2026-12-18T08:00:00.000Z",
-      "writtenSources": 3,
+      "cat": "models",
+      "signal": 59,
+      "sources": 2,
+      "ts": "2026-12-18T20:30:37.000Z",
+      "writtenSources": 2,
       "draft": true,
-      "h": "Introducing GPT-Live-1.2 with full-duplex video",
-      "s": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "h": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+      "s": "Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an AI Chernobyl Exclusive: Neel Nan",
       "b": [
-        "openai.com: Introducing GPT-Live-1.2 with full-duplex video",
-        "techmeme.com: OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
-        "techcrunch.com: OpenAI adds live video chat to ChatGPT"
+        "techmeme.com: Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+        "x.com: I resigned from Google today. I ran the AI interpretability team for 3 years"
       ],
       "body": [
-        "openai.com: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "techmeme.com: OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API A new voice model that can listen, speak, and see all at the same time We're introducing GPT-Live-1.2, our smartest",
-        "techcrunch.com: This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "techmeme.com: Ivan Mehta / TechCrunch : OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video."
+        "techmeme.com: Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an AI Chernobyl Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate",
+        "x.com: Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 128 # Comments: 188"
       ],
       "l": [
         {
-          "d": "openai.com",
-          "u": "https://openai.com/index/introducing-gpt-live-1-2"
-        },
-        {
           "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261218/p19#a261218p19"
+          "u": "https://www.techmeme.com/261218/p39#a261218p39"
         },
         {
-          "d": "techcrunch.com",
-          "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+          "d": "x.com",
+          "u": "https://x.com/NeelNanda5/status/2134011578966216936"
         }
       ],
       "srcTitles": [
-        "Introducing GPT-Live-1.2 with full-duplex video",
-        "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
-        "OpenAI adds live video chat to ChatGPT",
-        "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)"
+        "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+        "I resigned from Google today. I ran the AI interpretability team for 3 years"
       ]
     },
     {
       "cat": "products",
-      "signal": 61,
+      "signal": 57,
       "sources": 2,
       "ts": "2026-12-18T16:25:01.000Z",
       "writtenSources": 2,
@@ -75,8 +66,56 @@
       ]
     },
     {
+      "cat": "products",
+      "signal": 50,
+      "sources": 6,
+      "ts": "2026-12-17T23:51:32.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Scaling AI agents for the enterprise",
+      "s": "Scaling AI agents for the enterprise CIO",
+      "b": [
+        "cio.com: Scaling AI agents for the enterprise",
+        "arxiv.org: From Assistants to Coworkers: AI Agents in the Enterprise",
+        "arxiv.org: Inference Scaling"
+      ],
+      "body": [
+        "cio.com: Scaling AI agents for the enterprise CIO",
+        "arxiv.org: arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.",
+        "arxiv.org: arXiv:2612.27736v1 Announce Type: new Abstract: Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation. Effective scaling must therefore pair compute allocation with efficient search and sampling: search directs where compute goes, sampling filters candidates via reward signals, and verification granularity matches search structure. Inspired by how reinforcement learning (RL) shapes preferences from multi-sample rewards, we propose Inference Scaling, a training-free algorithm applying multi-sample feedback directly to the current problem with frozen weights, approximating the RL target without value networks. It organizes generation into stages: each stage explores candidate prefixes in parallel, scores prefixes via base completions to prune weak branches mid-way, and retains one scored complete response, avoiding rediscovering strong continuations from scratch. Relying solely on whole-response scores, it works uniformly with verifiers, reward models, and internal signals. Theoretically, retaining a complete response prevents multi-stage drift, yielding a stage-independent finite-sample guarantee and clarifying how width and staging affect error. In practice, shared prefixes enable parallel execution and adaptive early stopping for long responses. Across multiple open models (1.5B-35B) and seven math, coding, and science benchmarks, Inference Scaling outperforms test-time scaling baselines such as Best-of-N, Beam Search, and Suffix MH in accuracy and compute efficiency, matches or exceeds same-start RL models without weight updates, gains up to 18.3 percentage points on competition math via internal signals alone, and shortens long reasoning chains without length penalties.",
+        "arxiv.org: arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a general-purpose runtime framework that dynamically adjusts the LLM's GPU and KV cache usage to mitigate this contention. To prevent context-dependent quality degradation, our framework dynamically selects a compression policy using a Quality Cost Function (QCF) that predicts the quality retained at runtime. It further employs QCF gating to refuse compression when severe quality loss is predicted even with the best policy. On the same Galaxy S25 setup running the 3D game alongside LLM inference, our framework maintains the game frame rate at 95.6% or more of its standalone level, whereas llama.cpp allows it to drop to 41.9% at an 8K context. Furthermore, under memory pressure scenarios where the OS would otherwise terminate a running process, our framework prevents such out-of-memory (OOM) terminations. With an overhead of at most 0.5% of decode time, QCF retains at least 91% of the best policy's accuracy across all evaluated models and benchmarks, whereas a static policy retains as little as 3% in the worst case. QCF gating with a threshold of 0.20 refuses compression for 26% of requests (83% on BFCL) and further improves accuracy by 12.1 pp on average (48.1 pp on BFCL)."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/faster-inference-with-etched"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.27736"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261218/p35#a261218p35"
+        },
+        {
+          "d": "nature.com",
+          "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5"
+        },
+        {
+          "d": "+2"
+        }
+      ],
+      "srcTitles": [
+        "From better models to faster inference with Etched",
+        "Inference Scaling",
+        "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+        "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 52,
+      "signal": 48,
       "sources": 3,
       "ts": "2026-12-18T09:00:00.000Z",
       "writtenSources": 3,
@@ -114,6 +153,61 @@
       ]
     },
     {
+      "cat": "research",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-18T16:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "s": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "b": [
+        "blog.google: Google’s 2026 year in review: Research breakthroughs for the agentic era"
+      ],
+      "body": [
+        "blog.google: Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        }
+      ],
+      "srcTitles": [
+        "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-18T08:00:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Introducing GPT-Live-1.2 with full-duplex video",
+      "s": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "b": [
+        "openai.com: Introducing GPT-Live-1.2 with full-duplex video",
+        "techmeme.com: OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
+        "techcrunch.com: OpenAI adds live video chat to ChatGPT"
+      ],
+      "body": [
+        "openai.com: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "techmeme.com: OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API A new voice model that can listen, speak, and see all at the same time We're introducing GPT-Live-1.2, our smartest",
+        "techcrunch.com: This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "techmeme.com: Ivan Mehta / TechCrunch : OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ],
+      "srcTitles": [
+        "Introducing GPT-Live-1.2 with full-duplex video"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 46,
       "sources": 1,
@@ -139,49 +233,154 @@
       ]
     },
     {
-      "cat": "products",
-      "signal": 30,
-      "sources": 3,
-      "ts": "2026-12-17T23:51:32.000Z",
+      "cat": "models",
+      "signal": 32,
+      "sources": 2,
+      "ts": "2026-12-18T22:03:44.000Z",
       "writtenSources": 2,
       "draft": true,
-      "h": "Scaling AI agents for the enterprise",
-      "s": "Scaling AI agents for the enterprise CIO",
+      "h": "North Las Vegas AI-Powered Code Enforcement Pilot Begins",
+      "s": "North Las Vegas AI-Powered Code Enforcement Pilot Begins GovTech",
       "b": [
-        "cio.com: Scaling AI agents for the enterprise",
-        "arxiv.org: From Assistants to Coworkers: AI Agents in the Enterprise",
-        "arxiv.org: Inference Scaling"
+        "govtech.com: North Las Vegas AI-Powered Code Enforcement Pilot Begins",
+        "nevadacurrent.com: North Las Vegas pilots AI-powered camera that scans for code violations"
       ],
       "body": [
-        "cio.com: Scaling AI agents for the enterprise CIO",
-        "arxiv.org: arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.",
-        "arxiv.org: arXiv:2612.27736v1 Announce Type: new Abstract: Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation. Effective scaling must therefore pair compute allocation with efficient search and sampling: search directs where compute goes, sampling filters candidates via reward signals, and verification granularity matches search structure. Inspired by how reinforcement learning (RL) shapes preferences from multi-sample rewards, we propose Inference Scaling, a training-free algorithm applying multi-sample feedback directly to the current problem with frozen weights, approximating the RL target without value networks. It organizes generation into stages: each stage explores candidate prefixes in parallel, scores prefixes via base completions to prune weak branches mid-way, and retains one scored complete response, avoiding rediscovering strong continuations from scratch. Relying solely on whole-response scores, it works uniformly with verifiers, reward models, and internal signals. Theoretically, retaining a complete response prevents multi-stage drift, yielding a stage-independent finite-sample guarantee and clarifying how width and staging affect error. In practice, shared prefixes enable parallel execution and adaptive early stopping for long responses. Across multiple open models (1.5B-35B) and seven math, coding, and science benchmarks, Inference Scaling outperforms test-time scaling baselines such as Best-of-N, Beam Search, and Suffix MH in accuracy and compute efficiency, matches or exceeds same-start RL models without weight updates, gains up to 18.3 percentage points on competition math via internal signals alone, and shortens long reasoning chains without length penalties.",
-        "arxiv.org: arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a general-purpose runtime framework that dynamically adjusts the LLM's GPU and KV cache usage to mitigate this contention. To prevent context-dependent quality degradation, our framework dynamically selects a compression policy using a Quality Cost Function (QCF) that predicts the quality retained at runtime. It further employs QCF gating to refuse compression when severe quality loss is predicted even with the best policy. On the same Galaxy S25 setup running the 3D game alongside LLM inference, our framework maintains the game frame rate at 95.6% or more of its standalone level, whereas llama.cpp allows it to drop to 41.9% at an 8K context. Furthermore, under memory pressure scenarios where the OS would otherwise terminate a running process, our framework prevents such out-of-memory (OOM) terminations. With an overhead of at most 0.5% of decode time, QCF retains at least 91% of the best policy's accuracy across all evaluated models and benchmarks, whereas a static policy retains as little as 3% in the worst case. QCF gating with a threshold of 0.20 refuses compression for 26% of requests (83% on BFCL) and further improves accuracy by 12.1 pp on average (48.1 pp on BFCL)."
+        "govtech.com: North Las Vegas AI-Powered Code Enforcement Pilot Begins GovTech",
+        "nevadacurrent.com: North Las Vegas pilots AI-powered camera that scans for code violations Nevada Current"
       ],
       "l": [
         {
-          "d": "nature.com",
-          "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5"
+          "d": "govtech.com",
+          "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU19zRGt0RW9HbG5rc0dBYzB1SkdpdUpMX213LVRCNzRibjBDbjh4c2YxTEQzNGs4SUc5QmVLbE1weG9fd3BKakt5cm9WRGxmRVd5LTBJVm9kMGxNWHRDQmZFbE80cFpTSTBDM0p3MmFqR0pNajNlTTQ4dk5GaVdPMU5SeHJBS0x4dHRXQ3pKOV9PdGxja1RzNjU0NzdhcW5rSHFQV05rWQ?oc=5"
         },
         {
-          "d": "arxiv.org",
-          "u": "https://arxiv.org/abs/2612.27736"
-        },
-        {
-          "d": "aws.amazon.com",
-          "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXM5aEM0dWRQcm1Dc0RzSWVfa3l4alZGYm9iNHdUZEZOTVFIZ0FHNFdDWThfUlhSVmlPVG9YVWVnRmFVS3NWdjk2NjlFLTVVSWFFVV9XTjYwbHRkcXVxTnQxOGs1LVlfcHdfN1dlaUw0bFdRbHRjVzItcmRpaDFRTHJuS181QzFtNGc1MGw4R05ZWkpDN2tpQmk2anoxM2JEVEVKdzM1NVBZckxjV3pYcmJNQzRPZw?oc=5"
+          "d": "nevadacurrent.com",
+          "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckdSSG9kUmdGV3ozUlc3WVc4dWM0c19hajBpSWhULUNnMmxRWjVYVVUxc2tmZmxzX0lMdUw4Zm80YzByYV9UZm0xZktkdnBsb3N6eEZCUWd5bU9IU0lsZUtnWFl4MENhMVJMbXp6c1pBMnhIZ1JBSjBlQl9kSTAxLXZfSXlROFFqUDFndG9FYXpxNWRSeXBnQkNfbjBabF9NNDFXV1NhYk9JVm1uVGc?oc=5"
         }
       ],
       "srcTitles": [
-        "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-        "Inference Scaling",
-        "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-        "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference"
+        "North Las Vegas AI-Powered Code Enforcement Pilot Begins",
+        "North Las Vegas pilots AI-powered camera that scans for code violations"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 32,
+      "sources": 2,
+      "ts": "2026-12-18T21:10:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice",
+      "s": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice Finviz",
+      "b": [
+        "finviz.com: Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice",
+        "tradingview.com: Virtus Artificial Intelligence & Technology Opportunities Fund Announces $1.510 Special Distribution"
+      ],
+      "body": [
+        "finviz.com: Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice Finviz",
+        "tradingview.com: Virtus Artificial Intelligence & Technology Opportunities Fund Announces $1.510 Special Distribution TradingView"
+      ],
+      "l": [
+        {
+          "d": "finviz.com",
+          "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaGxnX0I0TkZ6OWRUdGQ4cWMtbWp3WU1KaEZ4RWZXYlVfNDFPcWF0ZkFTdTBEOHBqMi1OSVNreHJodTRsLVo0d2FCYUZvYXd0VUwwaWdGQTlicU1lSHFGQTl5NnVENHVialJhcE56aFdhZTB4aGpsd0c3LS1IN3RkV1Rlci1OYnJWaGdDM2xUbXI2c2htU0JDX0x1cHZUb0pJZ09UYUVwbnVwYlE5dWFDZl8ySVJxU0tKUS00dGVJWmdCSzRQMmVCYWhkR0JoTmtQM2VNOUdpS3J1c2lpMUFzYk4xZGVpRTUwdm11R1NjclBfSjd1ZS1XTzN6WDZmc3dSb3VHOFJpa25GLWhRYmozMFVhY2lSb2M?oc=5"
+        },
+        {
+          "d": "tradingview.com",
+          "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQV0RzZnRwNV92UVlUTFdObFhJTkhSTlFja1YzS3F4czYtTnlSXzhxWF9vVFFRaDVqaFJaLTN2Um1xRmlmOW5tQWFvVUFmS2l1cmhsU3JURnJhM2VvS2tvRmFuNnVYdi1nb2FUZ0Y1Ukx6cU1LNHRKNkRzT2Mxd24tV0hqREx4b3VrRDJoTjVtYTJha2t1TFh2Wk5xNEV0ay00aGNlVlhxTWxsZnRtaTZKNFNzd2VvM3hqNEZ6RUlVaXdsVVZicGJlUmVXSnRCc1pwWGZxeFQ0SDFSRTJlSEh3Q2hkVTlxTnRCQ1RDbkVDS2w?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice",
+        "Virtus Artificial Intelligence & Technology Opportunities Fund Announces $1.510 Special Distribution"
       ]
     },
     {
       "cat": "models",
       "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-18T17:42:08.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules",
+      "s": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules Legis1",
+      "b": [
+        "legis1.com: House Judiciary Panel Weighs Federal Artificial Intelligence Rules",
+        "yourwyominglink.com: Debate grows over federal artificial intelligence rules"
+      ],
+      "body": [
+        "legis1.com: House Judiciary Panel Weighs Federal Artificial Intelligence Rules Legis1",
+        "yourwyominglink.com: Debate grows over federal artificial intelligence rules Your Wyoming Link"
+      ],
+      "l": [
+        {
+          "d": "legis1.com",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdmhobWtYUkhfUWllVnpER1FOQXR2Sm0yQklJbzM2TVpwYm5VOUIzSm5ZNkVOVUIxdjRRcGJ5WUtweE5BMlNpMVR2U3FFUEl6N2NPclBJcTI4a2Nmam1TVGk0c2xWcThWR0dCT3FuNTRxMjV2N2I5NQ?oc=5"
+        },
+        {
+          "d": "yourwyominglink.com",
+          "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNDlHd3JqcDdVRmprNFprOHA5aXdhN3kybjFKYjhjZ2wydHBGQ1VrdEJCSE92Mks3QjBxdFBOUENmemVoeWVYMXlPeHlPNFBRNW5TZ0Y4WDI5cGU0TVM4dWZ6eGUzRG1hRjFVT2syN1ZQX3lKU05MOVp4M3F3bG1VNVdIbTZZZVhMN0Rzb0hNN19RSmptbkVUckx4WnliMzdvWWM4cC1jN1BaNjl3SnE3S1F1bmwtaUotQ0tsN1J4d0t6THFEeF9nT3VaUDgzZklj?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "House Judiciary Panel Weighs Federal Artificial Intelligence Rules",
+        "Debate grows over federal artificial intelligence rules"
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-18T11:30:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "s": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "b": [
+        "openai.com: Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      ],
+      "body": [
+        "openai.com: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ],
+      "srcTitles": [
+        "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-18T00:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Market beyond your means",
+      "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "b": [
+        "openai.com: Market beyond your means"
+      ],
+      "body": [
+        "openai.com: Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/market-beyond-your-means"
+        }
+      ],
+      "srcTitles": [
+        "Market beyond your means"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-18T13:01:04.000Z",
       "writtenSources": 2,
@@ -212,33 +411,8 @@
       ]
     },
     {
-      "cat": "models",
-      "signal": 24,
-      "sources": 1,
-      "ts": "2026-12-18T00:00:00.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "Market beyond your means",
-      "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "b": [
-        "openai.com: Market beyond your means"
-      ],
-      "body": [
-        "openai.com: Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ],
-      "l": [
-        {
-          "d": "openai.com",
-          "u": "https://openai.com/index/market-beyond-your-means"
-        }
-      ],
-      "srcTitles": [
-        "Market beyond your means"
-      ]
-    },
-    {
       "cat": "products",
-      "signal": 20,
+      "signal": 16,
       "sources": 2,
       "ts": "2026-12-18T00:25:03.000Z",
       "writtenSources": 2,
