@@ -3,7 +3,55 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 44,
+      "signal": 42,
+      "sources": 6,
+      "ts": "2026-12-19T03:21:01.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "s": "New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with ",
+      "b": [
+        "techmeme.com: Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports"
+      ],
+      "body": [
+        "techmeme.com: New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by",
+        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times",
+        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports Reuters",
+        "forth.news: FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261218/p48#a261218p48"
+        },
+        {
+          "d": "nytimes.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
+        },
+        {
+          "d": "abc7ny.com",
+          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZlVoZ2NkTTBySmVPbUhXRnNrMDZicmdjQ0xYSm4yUEZiN3BuQ2RLeld0Y01LU0FuQnRnZERFZ2hKdjNrXzdTZXlWMUpwMXZEbU5zX01JVVU4RDA1c1lrdXE2Y2tiaFdOTU51VkdRTl8yaDM4OHRRbTBGWmFvQTQ5NTVxaHhUcmtqYUFGNXc5NDFSbGNob2hVOHJ1c2p0cmotR1BfMUQyMlM0Z1lTVFgyV3JHWU9RanZBbXZ1WE1ZWXJNWWFwc1BZOUhXbFZHNmpZTnJNNkl5WHZGbU9kZ2p6NUlB0gHnAUFVX3lxTE5HaExwMFRhRHVkMzBBWFBZUmljWkxLZGI5VVdzbkMxdW1FaWt0YXgzVGFRQkk0RE1Cek44Ukg2NjUwNkNjUnYzWDFKMk1Ec3NDZDlJRHljbU0xMVdZX0I5d2N2NVNyajhVaGVWT0ExQXJmcG56ZTQ4QVphVllaZUI0MXR0ckh3RGswa1R1dnhGVXE1SWJlM1RSbU9WdkZQTVVaSlo0TXJ5cERWbWhvYWhKXzBWRFBSNm1PNFNGdDd3N0lrZGJBVEJQWmZ5MGx6QXhmRkpaaExXX3hTY0VxWURVd3lKTzhfWQ?oc=5"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5"
+        },
+        {
+          "d": "+2"
+        }
+      ],
+      "srcTitles": [
+        "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+        "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+        "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
+        "FAA officials push for AI to take some air traffic control duties, NYT reports"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 40,
       "sources": 2,
       "ts": "2026-12-19T01:56:00.000Z",
       "writtenSources": 2,
@@ -35,47 +83,34 @@
     },
     {
       "cat": "models",
-      "signal": 39,
-      "sources": 4,
-      "ts": "2026-12-19T03:21:01.000Z",
-      "writtenSources": 4,
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-19T09:23:21.000Z",
+      "writtenSources": 2,
       "draft": true,
-      "h": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-      "s": "New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with ",
+      "h": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
+      "s": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence Yahoo Sports",
       "b": [
-        "techmeme.com: Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports"
+        "sports.yahoo.com: Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
+        "hitc.com: Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence"
       ],
       "body": [
-        "techmeme.com: New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by",
-        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times",
-        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports Reuters",
-        "forth.news: FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News"
+        "sports.yahoo.com: Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence Yahoo Sports",
+        "hitc.com: Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence HITC"
       ],
       "l": [
         {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261218/p48#a261218p48"
+          "d": "sports.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5"
         },
         {
-          "d": "nytimes.com",
-          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
-        },
-        {
-          "d": "reuters.com",
-          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5"
-        },
-        {
-          "d": "forth.news",
-          "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5"
+          "d": "hitc.com",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakpSdDgzakpaanl3NjFBSU9lUWp2dV93S1labWtxR2VMdmszTEdUeGJ0R251ZWtETjlsVjBqNnZCLTNzQkxNQ2pTS2E2WnBRTV9yMGc5YnZjSWFScU9vY2dHbGVOUk5jWUlHcGlzMXZmTFpmUHVrR1d2eDJxYUpTRFdTWGkwSkhQVHVvcGpESDU3Tjh1cWtucHl6YXF5N2lHdmc?oc=5"
         }
       ],
       "srcTitles": [
-        "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-        "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-        "FAA officials push for AI to take some air traffic control duties, NYT reports",
-        "FAA officials privately push for AI to take some air traffic control duties, NYT reports"
+        "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
+        "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence"
       ]
     }
   ]
