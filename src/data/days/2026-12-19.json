@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 50,
+      "signal": 48,
       "sources": 2,
       "ts": "2026-12-19T01:56:00.000Z",
       "writtenSources": 2,
@@ -20,8 +20,8 @@
       ],
       "l": [
         {
-          "d": "wral.com",
-          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSzVHTHR2YmFFcE12aXhKdmk1TmNaaGduOFJqSmZaZEZqRGRpVDIwRFAtUExrekhveG04dzZpMmVZVDhkSDdmUmJVYUxwWDFyczhCZkV3b1kwY3RuWHZESDEyUHZobmpVM1BoWEg5YnZxdVhzemgxaGZVM1I3SW9VSXpGTFZMNG12NXN6aEtEWlFZYV9fN3lv?oc=5"
+          "d": "nbcwashington.com",
+          "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHM3MVpPQ1I3OHZBam5Vc0h0dHJCOWc1WVNVNnhER3Z1SjdZZDV3aldhU1ZFNlRYOVVGMjA2TkRfbUpFUWlxMHdRSVJJTkJuUDhFT1R4NWVSLVVMRDhaa1VJcGJzSWkxYXU5cVE5TTdpT0FOVjJHY2htY21tVXZLbkF4R1ZIaUxxQ0xWanFFRUJQUENGWUpCdG5NVENGZmhOazdEeDNMbW8wdzDSAbMBQVVfeXFMUHBqVjZQSTNrOFlOdFNTMkk5VDJ6aV9fU2lfdTJyY0ZwNmM4UVN6YlJxeGxvRTRidkdkQXVkemFxN2ZnZnRLQ0hBSlFsZTh2eXMwRzhPbWxDeXpNSGxDeVZUNmQ1emViYjV4YzFCY2lMOXoxUVdTU1daejBkYVBfWU14Yy04TGdXSEV1VXVLRjVESV82UkNVaXlLemRLclpxZk91RWF5dk4wbW4yeW85NWNZam8?oc=5"
         },
         {
           "d": "usnews.com",
@@ -31,6 +31,51 @@
       "srcTitles": [
         "Second Google engineer resigns publicly amid AI concerns",
         "Second Google Engineer Resigns Publicly Amid AI Concerns"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 42,
+      "sources": 4,
+      "ts": "2026-12-19T03:21:01.000Z",
+      "writtenSources": 4,
+      "draft": true,
+      "h": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+      "s": "New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with ",
+      "b": [
+        "techmeme.com: Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports"
+      ],
+      "body": [
+        "techmeme.com: New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by",
+        "nytimes.com: F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times",
+        "reuters.com: FAA officials push for AI to take some air traffic control duties, NYT reports Reuters",
+        "forth.news: FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261218/p48#a261218p48"
+        },
+        {
+          "d": "nytimes.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5"
+        },
+        {
+          "d": "forth.news",
+          "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
+        "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+        "FAA officials push for AI to take some air traffic control duties, NYT reports",
+        "FAA officials privately push for AI to take some air traffic control duties, NYT reports"
       ]
     }
   ]
