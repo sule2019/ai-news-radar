@@ -2,8 +2,50 @@
   "date": "2026-12-19",
   "stories": [
     {
+      "cat": "models",
+      "signal": 54,
+      "sources": 4,
+      "ts": "2026-12-19T01:56:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Second Google engineer resigns publicly amid AI concerns",
+      "s": "Second Google engineer resigns publicly amid AI concerns WRAL",
+      "b": [
+        "wral.com: Second Google engineer resigns publicly amid AI concerns",
+        "usnews.com: Second Google Engineer Resigns Publicly Amid AI Concerns"
+      ],
+      "body": [
+        "wral.com: Second Google engineer resigns publicly amid AI concerns WRAL",
+        "usnews.com: Second Google Engineer Resigns Publicly Amid AI Concerns U.S. News & World Report"
+      ],
+      "l": [
+        {
+          "d": "theguardian.com",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5"
+        },
+        {
+          "d": "cbc.ca",
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5"
+        },
+        {
+          "d": "abc7chicago.com",
+          "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5"
+        },
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "Another leading Google engineer resigns, warning AI is 'going too fast'",
+        "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
+        "Second Google engineer resigns publicly amid AI concerns - ABC News"
+      ]
+    },
+    {
       "cat": "research",
-      "signal": 56,
+      "signal": 52,
       "sources": 2,
       "ts": "2026-12-19T03:05:01.000Z",
       "writtenSources": 2,
@@ -35,40 +77,8 @@
     },
     {
       "cat": "models",
-      "signal": 48,
-      "sources": 2,
-      "ts": "2026-12-19T01:56:00.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Second Google engineer resigns publicly amid AI concerns",
-      "s": "Second Google engineer resigns publicly amid AI concerns WRAL",
-      "b": [
-        "wral.com: Second Google engineer resigns publicly amid AI concerns",
-        "usnews.com: Second Google Engineer Resigns Publicly Amid AI Concerns"
-      ],
-      "body": [
-        "wral.com: Second Google engineer resigns publicly amid AI concerns WRAL",
-        "usnews.com: Second Google Engineer Resigns Publicly Amid AI Concerns U.S. News & World Report"
-      ],
-      "l": [
-        {
-          "d": "abc7.com",
-          "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQktKNWV3bEpYbDdGb3NKR1B6UGNFSDZOQjJnTk1KVEszTTBLYjVSajBJQTgyLWNsc0h2bmZ1UXZsak9EN1M3dU5JVDAteldYZzRPVGhYX0p2VDNieDZ3MjZramhqaHJiY25sb29jYWxHQ09KZmQtYUlzRUNQNWN0SHF5VzdsWWJrNDNReVpvZVY5STRkMjhVbGFKN0wzMWpZZEJLYkdYN3YxeUxWR0dQZ3hrUzg5ekc5OWUwUGJQUWNkRlZyemY5UDJlbXoxekVSMmVOc0JSOTRISUVqWWlWZNIB5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5"
-        },
-        {
-          "d": "abcnews.com",
-          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
-        "Second Google engineer resigns publicly amid AI concerns - ABC News"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 41,
-      "sources": 5,
+      "signal": 44,
+      "sources": 8,
       "ts": "2026-12-19T03:21:01.000Z",
       "writtenSources": 4,
       "draft": true,
@@ -91,26 +101,26 @@
           "u": "https://www.techmeme.com/261218/p48#a261218p48"
         },
         {
-          "d": "abc11.com",
-          "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1E2VHNHbzMwV3NBREdldjVFVTZWRUxNejc4T29SaVVlUXJ6YmlTYmVpZk1jMDhZVEYwWS1vRmt6cTRtLVBCbXZsN2VQc29Pb0V1UExQZXRwVXFCRzhfeHdId1lUR1dUMjZHNmJraTNNT3FiV3hDSHdDS0FSYk9DbW1RY2dacTU0aHNkQVc1MUVoY1NnY3VIcnVWT0drNVRJbDEycHNmTjhBa1A4Z01RUVZPaHNSc1pTclByZVE3LTl4MTJRaWU5LVN3SDF4SGFkbGVXWFJOdDQ0MnVPbm1CTtIB5gFBVV95cUxQUmRLMVJnUzFiNWQ2b2hNYjdpRkNSMGlkZzRmT0xDVS05ODY3V3dxSENBZ2d5cTFhenlNN2VzcUxYMU5yajNTOTJGY09ScThHSEEtamtjck1rLXBYcUlScG9aaDFzVFVETjB2aWRXS1pFeDlHMGR0Skt3enhMb0M5SkpIcTNDZ1J4akNvbDN6TjJnSjRxdHdkSGNjSDQtUXJZaXNjWUN1V0I4Y3F1SjBRQzctSklpY0NScUtSaXRfQ3M1VEh6Mk9DQ3I5bjZJX205WFdKRENZa2xVNUtxNTFNYmdDdnJCUQ?oc=5"
+          "d": "nytimes.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
         },
         {
           "d": "reuters.com",
           "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5"
         },
         {
-          "d": "nytimes.com",
-          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5"
+          "d": "thehill.com",
+          "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5"
         },
         {
-          "d": "+1"
+          "d": "+4"
         }
       ],
       "srcTitles": [
         "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)",
-        "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
+        "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
         "FAA officials push for AI to take some air traffic control duties, NYT reports",
-        "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties"
+        "FAA officials advocate for AI to take over some air traffic control duties: Report"
       ]
     },
     {
