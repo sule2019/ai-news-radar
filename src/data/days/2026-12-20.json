@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "policy",
-      "signal": 68,
+      "signal": 65,
       "sources": 3,
       "ts": "2026-12-20T17:25:01.000Z",
       "writtenSources": 2,
@@ -39,8 +39,85 @@
       ]
     },
     {
+      "cat": "funding",
+      "signal": 54,
+      "sources": 2,
+      "ts": "2026-12-20T21:03:37.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "s": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations PBS",
+      "b": [
+        "pbs.org: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+        "latimes.com: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+      ],
+      "body": [
+        "pbs.org: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations PBS",
+        "latimes.com: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations Los Angeles Times"
+      ],
+      "l": [
+        {
+          "d": "pbs.org",
+          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5"
+        },
+        {
+          "d": "latimes.com",
+          "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+        "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 48,
+      "signal": 45,
+      "sources": 9,
+      "ts": "2026-12-20T06:13:30.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
+      "s": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights The Hollywood Reporter",
+      "b": [
+        "hollywoodreporter.com: Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
+        "thewrap.com: Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die'"
+      ],
+      "body": [
+        "hollywoodreporter.com: Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights The Hollywood Reporter",
+        "thewrap.com: Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die' TheWrap"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        },
+        {
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5"
+        },
+        {
+          "d": "variety.com",
+          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5"
+        },
+        {
+          "d": "nbcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
+        },
+        {
+          "d": "+5"
+        }
+      ],
+      "srcTitles": [
+        "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video",
+        "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+        "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 44,
       "sources": 2,
       "ts": "2026-12-20T11:59:15.000Z",
       "writtenSources": 2,
@@ -71,51 +148,6 @@
       ]
     },
     {
-      "cat": "models",
-      "signal": 45,
-      "sources": 9,
-      "ts": "2026-12-20T06:13:30.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-      "s": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights The Hollywood Reporter",
-      "b": [
-        "hollywoodreporter.com: Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-        "thewrap.com: Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die'"
-      ],
-      "body": [
-        "hollywoodreporter.com: Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights The Hollywood Reporter",
-        "thewrap.com: Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die' TheWrap"
-      ],
-      "l": [
-        {
-          "d": "techcrunch.com",
-          "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-        },
-        {
-          "d": "yahoo.com",
-          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5"
-        },
-        {
-          "d": "nbcnews.com",
-          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
-        },
-        {
-          "d": "variety.com",
-          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5"
-        },
-        {
-          "d": "+5"
-        }
-      ],
-      "srcTitles": [
-        "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video",
-        "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-        "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’"
-      ]
-    },
-    {
       "cat": "research",
       "signal": 26,
       "sources": 2,
@@ -136,12 +168,12 @@
       ],
       "l": [
         {
-          "d": "newsnationnow.com",
-          "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnB0UDhXQ25xbTNIUWV5UWZQa282bVZQaHJHVXd5cjhXRng0VU13aldTV3FKdzFlNnlmN3cyS0JuVHY1b3ZUa0FsMWtZTC1xWUpkZ3pQM3ozYkphVUZtMTUtdE9UOU4tcy1QWUFsRmN6Y2FhOWo5dmItZ3RnOWl4SGFR0gGHAUFVX3lxTE9UZXVZYkt5TFpWT2ZNajlFMU1hMHhsQzh2TlpCaFg1a3l0SllZY05Nc3A3Ul9wZ240bzZYYVhKZkJDYlYzbUlPWnBYVUYxQlpxbkVycm8za1RWSmpISkg2UXFFYktEckFYOVBqWlFfcmVITm9QSV9DVDE1OHBrNUYwWDhJcG1pUQ?oc=5"
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWdDZmxMamZHQzhLcUswODZRWkR4WHdfLXVSOHFIZWxiTmZKb1AyekpGcjdaeHVVdmV3T2tYckhobk5GMnRXcGcwUkV4bjhWVER2UHhfeFB4cUtac3lxTlBRbFJrVDNRSEpqOGZSVG14M2p2cDBYNE1RbXRrZUpqN2t4V3BGclpMMHJxVTdTWkNnbFJFUGZtR1RCckROSWtR?oc=5"
         },
         {
-          "d": "yahoo.com",
-          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDVKc1JTZDFjcW1NVXk0QXoyUE9JVHNHMEhCcW1ReF9lYm1zNEFpSndwVE9LaTgxVmtTY3pZcDRDUzloaTk5RGxaMzIwSGQtaGpkM1Njc05ZNmhhRlRhNzlQVDJjejB1dWFkcmtnRm9xRWFsWjFNMlVsekFJVExIcDZaNjA1cnZLaFd4VFFaeGx2UFE?oc=5"
+          "d": "newsnationnow.com",
+          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1Y2bEs4QjJnYjZVdFFUT0RQcUpSVUduQUhnc2xua2lrcE1Ld0dheUtVSHl3Q3N1VFRwUzVtY2QwbXpZQUZFVTFOZ3pXYXhlcHRDbHdxSUdvVVNhU29CUHVJam1FTVhvNFcwUTZ5RmZzdTJqSUZwSHNQbEFScHhINjh2b3E5RVlydFphNVRBUjM1MVd0V193VTlNNXZCemhaOC1RYVZyU3JHMFpqQ1BFYQ?oc=5"
         }
       ],
       "srcTitles": [
@@ -152,7 +184,7 @@
     },
     {
       "cat": "models",
-      "signal": 20,
+      "signal": 16,
       "sources": 2,
       "ts": "2026-12-20T12:32:54.000Z",
       "writtenSources": 2,
