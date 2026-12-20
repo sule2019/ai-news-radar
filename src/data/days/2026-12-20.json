@@ -2,9 +2,73 @@
   "date": "2026-12-20",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 62,
+      "sources": 2,
+      "ts": "2026-12-20T17:25:01.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "s": "Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday The US Sena",
+      "b": [
+        "techmeme.com: The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+        "cnbc.com: Senate approves chip export control bills amid Nvidia scandal, sends to House"
+      ],
+      "body": [
+        "techmeme.com: Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation",
+        "cnbc.com: Senate approves chip export control bills amid Nvidia scandal, sends to House CNBC"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261220/p14#a261220p14"
+        },
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+        "Senate approves chip export control bills amid Nvidia scandal, sends to House"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 34,
-      "sources": 5,
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-20T11:59:15.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "s": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr",
+      "b": [
+        "theverge.com: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "aa.com.tr: OpenAI claims to have solved another major math problem"
+      ],
+      "body": [
+        "theverge.com: OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [ ]",
+        "aa.com.tr: OpenAI claims to have solved another major math problem Anadolu Ajansı"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        },
+        {
+          "d": "aa.com.tr",
+          "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdW93U29ReVFvdm9xMUxUd1F5c2loOUY3YUJoX1VVcndJRzRPaldFa3Z2MEZRNjB6ekRtbE5QNFpDU1QxZkIwNjRuUXI0Qmc2UjFET1VVVmFsZi1XOG5ZaHlPX3lMU01CTUNNRWViOTBMakg0aFYwdEg3LVQteDZqSjdrZDJPMWp4MlJpVE02clFjbmJvcWlGYUxvTGh1TjNtNUZES3o4Z1pFenVsbnctTWxR?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "OpenAI claims to have solved another major math problem"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 44,
+      "sources": 8,
       "ts": "2026-12-20T06:13:30.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,6 +84,10 @@
       ],
       "l": [
         {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        },
+        {
           "d": "nbcnews.com",
           "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
         },
@@ -28,27 +96,23 @@
           "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5"
         },
         {
-          "d": "variety.com",
-          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5"
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5"
         },
         {
-          "d": "nypost.com",
-          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTlGdkhmeGlwVHB2V3JZc2xueHFWbkRRdFJ4Z0lHZ1JfWDNNSC1LTGlWVjY3X050NEZJc0E2SzR2UW42ekx2LVBWbG5mM1BQb2pxaFJ3dTJZRFRnc3VmbV9rdERWNk9VajYxR2w3b3VteHI1Vlo3LUFWeEVUWlJjX0J2MHNOUDhuTGFoMmZrZkprY0taTUJiSE5uTnZjYjZtcUVwQlpMNnEyYjdfcHVfTklhS1dsb3ZxeGQwRTVvbDZ6M05aczZCZzVybzFwQQ?oc=5"
-        },
-        {
-          "d": "+1"
+          "d": "+4"
         }
       ],
       "srcTitles": [
+        "Timothée Chalamet closes SNL with a plea for AI guardrails",
         "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
         "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
-        "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-        "Timothée Chalamet drops F-bomb in off-script rant as he pleads for AI regulation during ‘SNL’ sign-off"
+        "Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video"
       ]
     },
     {
       "cat": "models",
-      "signal": 32,
+      "signal": 28,
       "sources": 2,
       "ts": "2026-12-20T12:32:54.000Z",
       "writtenSources": 2,
@@ -115,7 +179,7 @@
     },
     {
       "cat": "models",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-20T00:00:00.000Z",
       "writtenSources": 2,
