@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "policy",
-      "signal": 58,
-      "sources": 2,
+      "signal": 68,
+      "sources": 3,
       "ts": "2026-12-20T17:25:01.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,6 +20,10 @@
       ],
       "l": [
         {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
           "d": "techmeme.com",
           "u": "https://www.techmeme.com/261220/p14#a261220p14"
         },
@@ -29,13 +33,14 @@
         }
       ],
       "srcTitles": [
+        "US Senate passes new chip export controls",
         "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-        "Senate approves chip export control bills amid Nvidia scandal, sends to House"
+        "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
       ]
     },
     {
       "cat": "models",
-      "signal": 52,
+      "signal": 48,
       "sources": 2,
       "ts": "2026-12-20T11:59:15.000Z",
       "writtenSources": 2,
@@ -67,8 +72,8 @@
     },
     {
       "cat": "models",
-      "signal": 41,
-      "sources": 5,
+      "signal": 45,
+      "sources": 9,
       "ts": "2026-12-20T06:13:30.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -88,26 +93,26 @@
           "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkI4R2ZadFhQbElKYXhyTVJYUy03ZnJzZ3dLc3Njc2dndWxOLWMxb0MyQ3lMSW5EZFFFNkkwNjNwb2dRVDdMMWpDRjhCUmZsR0Z5ZERod3gzWDVIOHZqX2R0aWd1ZjNPVGFsOWV5aGdBcmtwWVJVbnZkWi1iNVJFZmVYYzJlRlJnUUtodUlnOXo2cTdfaC1JMVVCV2E3UzJGVE5rTVhRT0ZmZE40N1U4?oc=5"
+        },
+        {
           "d": "nbcnews.com",
           "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
         },
         {
-          "d": "cbsnews.com",
-          "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5"
+          "d": "variety.com",
+          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRaSFpvaEszbU9mUU1FYlI0MjE4N3o4cEtjcDBOQ2tFZEpyeXc0UUxLSHdIdC1OZnA5c2l3aWJuWE5za3g2dlhTTGRfek96TVNhSm5Jd0dzeF9MQXVpam1JMk5MOGZPS0FaTldHaS1DQ3RPRGU5M2VhZnp2M3l2eGFVTUM2azNa?oc=5"
         },
         {
-          "d": "cbc.ca",
-          "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
-        },
-        {
-          "d": "+1"
+          "d": "+5"
         }
       ],
       "srcTitles": [
         "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "Timothée Chalamet ends 'SNL' with a plea for AI guardrails: Watch the video",
         "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-        "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
-        "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue"
+        "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’"
       ]
     },
     {
@@ -147,7 +152,7 @@
     },
     {
       "cat": "models",
-      "signal": 24,
+      "signal": 20,
       "sources": 2,
       "ts": "2026-12-20T12:32:54.000Z",
       "writtenSources": 2,
@@ -179,7 +184,7 @@
     },
     {
       "cat": "models",
-      "signal": 18,
+      "signal": 15,
       "sources": 2,
       "ts": "2026-12-20T00:00:00.000Z",
       "writtenSources": 2,
