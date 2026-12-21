@@ -2,6 +2,70 @@
   "date": "2026-12-21",
   "stories": [
     {
+      "cat": "models",
+      "signal": 62,
+      "sources": 2,
+      "ts": "2026-12-21T01:20:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "s": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
+      "b": [
+        "theverge.com: OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "cnbc.com: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+      ],
+      "body": [
+        "theverge.com: Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [ ]",
+        "cnbc.com: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        },
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 59,
+      "sources": 2,
+      "ts": "2026-12-20T23:12:56.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+      "s": "OpenAI : OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact Internal research Incident date",
+      "b": [
+        "techmeme.com: OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+        "bloomberg.com: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals"
+      ],
+      "body": [
+        "techmeme.com: OpenAI : OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact Internal research Incident date: Dec 17-19, 2026 Summary On December 19, we identified an incident involving",
+        "bloomberg.com: OpenAI Halts Experimental AI After Agents Pursue Their Own Goals Bloomberg.com"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261220/p22#a261220p22"
+        },
+        {
+          "d": "bloomberg.com",
+          "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+        "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals"
+      ]
+    },
+    {
       "cat": "products",
       "signal": 32,
       "sources": 2,
@@ -24,8 +88,8 @@
           "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUjJ3XzZycEt6aVhrZ0JpcFFlZkVVdV9DLWRYZnVWbE5oVFRIUlpRYmh4dHp2YkRZeDJmV0JlSDVtaTJtdk9NUmZ1bVFlSDFXd1k4dUtIa3k2cy1za1FNN0lpYzdwTnVISklnZm9TTEFNR2pwV0JHejJpU3RjX0JhUDF3aWFZT0Exell6WXlDMXMtdHNKMUY2VXVXUHo4dE1SemNGX0haY29CWXJUTWRUUTlBYW9vWTRFVks5RWNEOHd4MnZqZTB2dE5wdE5BQ2hTZzA0Ymw5ODBPU3QxUWU2ZmtIaw?oc=5"
         },
         {
-          "d": "theglobeandmail.com",
-          "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNYmpmbmg3Ml9jdmhzZkoyTzN4dFluc1hZM3pfRExtckQtY214V2lQQ2FlMlBJQW1FaVV0NWJpY2xBQ2loUkFTc1BIS0lwWUQ1SElrQWZPb0JyRWlrRFF5LUpfRURlVkdiaTg4czBDb055aFQ5OVY0VjgwSThGRURLRE12RW1PN1pIREEyVWc1Z2lJR05VcnBOVEVsbzlidktmVU1uQm04UXg2SlRiZ1F3ZjFLdzlUblZ0Q3R0RHJ2SFg1R2NKMkYxU21qQTBka25oalQxYmJFNmhkRU9DTU5CajduU1pmV3NtWjVXcTdPM2lqa1VqNmlad1B1aGJoZ2UxNkl2SnNPVlRsT3ZuLS1JTVFFblczSnBCUGc?oc=5"
+          "d": "nasdaq.com",
+          "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa0JFQnMtSGNZVnI4VVcwOE1Hd0JzZDgwcHRDTE91aDNqZi1kb3BaWnpwZ3YtWGxEU3hxRTFPcUhnS1VvbWlySDhVMGp1MVljcUhIWllLTUJDUDNWUWd6SU5za1NqdnJBbGVQWVZPTERicHA3TUpSTFFIVVdaQ2dHcjI4bjBTYTUwV241dm1Xa2RUMGZoTG5mamVWdUJvQXduV3BZa1VDNGFYSkN3OVA4VklBV1dWWEV0?oc=5"
         }
       ],
       "srcTitles": [
