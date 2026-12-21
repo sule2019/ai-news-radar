@@ -2,8 +2,49 @@
   "date": "2026-12-21",
   "stories": [
     {
+      "cat": "research",
+      "signal": 72,
+      "sources": 3,
+      "ts": "2026-12-21T13:50:07.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Introducing OpenAI Voyager",
+      "s": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "b": [
+        "openai.com: Introducing OpenAI Voyager",
+        "techcrunch.com: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "techmeme.com: Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)"
+      ],
+      "body": [
+        "openai.com: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "techcrunch.com: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "techmeme.com: Madison Mills / Axios : Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners",
+        "techmeme.com: Bloomberg : OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models"
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/voyager/"
+        },
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261221/p21#a261221p21"
+        }
+      ],
+      "srcTitles": [
+        "Introducing OpenAI Voyager",
+        "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
+        "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 66,
+      "signal": 71,
       "sources": 7,
       "ts": "2026-12-21T01:20:00.000Z",
       "writtenSources": 2,
@@ -20,12 +61,8 @@
       ],
       "l": [
         {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-        },
-        {
-          "d": "cnbc.com",
-          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5"
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
         },
         {
           "d": "bloomberg.com",
@@ -36,19 +73,87 @@
           "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTZEbk4xLUc5aE9qc29GSUpvUVJwbXY5Wkl5S3h2dXJ3eDRJTXB3QkpnamhNVFJCVDI1c3NZSmlfLXBEVUUtVUxPWlgwN2tZaUhNSHdvM3A5ZXhhMndVZDRnRVN5dEdkWFBFZnpZVmFWdzBLZ0dVTS1ZNUJvVW52RFoxRXNULThxUTUwbGZEb2o?oc=5"
         },
         {
+          "d": "reuters.com",
+          "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+        },
+        {
           "d": "+3"
         }
       ],
       "srcTitles": [
-        "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
         "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-        "OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding"
+        "OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding",
+        "OpenAI halts AI experiment after agents begin pursuing own goals"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-21T14:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AI agent Instinct now lets you browse Amazon, but you ll need to use Alexa to check out",
+      "s": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "b": [
+        "techcrunch.com: AI agent Instinct now lets you browse Amazon, but you ll need to use Alexa to check out",
+        "theverge.com: Instinct is the first AI agent given access to Amazon listings"
+      ],
+      "body": [
+        "techcrunch.com: Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+        "theverge.com: Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [ ]"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        }
+      ],
+      "srcTitles": [
+        "AI agent Instinct now lets you browse Amazon, but you ll need to use Alexa to check out",
+        "Instinct is the first AI agent given access to Amazon listings"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-21T10:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
+      "s": "Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom The world's largest tech firms ",
+      "b": [
+        "techmeme.com: Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
+        "aimagazine.com: OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers"
+      ],
+      "body": [
+        "techmeme.com: Bloomberg : Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.",
+        "aimagazine.com: OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers AI Magazine"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261221/p19#a261221p19"
+        },
+        {
+          "d": "aimagazine.com",
+          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFgzRmdHMjJXT2dGOHJfS014YllJS0pNMVVkbFBOZGF0b3JZaFFiNDRQVVBoWWF2aVVYd1RMZG1mLUZLSlpJenhHYkFBNER4QmhXdFlfNlAwZkxfdEJkMW5DUDZiMmVuSXRNUGp6U3g0WXNNVVdySUdWT09McFNaSHJycFdURGl2MjMwWkxxNnZ3MjN4SXktNUl4MjU0b3U3SVotbl8zQXZwOGM2REZN?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
+        "OpenAI, NVIDIA & Microsoft: AI Magazine's Year In Covers"
       ]
     },
     {
       "cat": "products",
-      "signal": 56,
+      "signal": 52,
       "sources": 2,
       "ts": "2026-12-21T01:00:00.000Z",
       "writtenSources": 2,
@@ -76,6 +181,159 @@
       "srcTitles": [
         "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "Can OpenAI claim $1 million prize? Artificial intelligence company claims to have solved decades-old mathematics problem"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-21T06:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "GPT-Ada helps physicists make progress on decades-old problems",
+      "s": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "b": [
+        "openai.com: GPT-Ada helps physicists make progress on decades-old problems"
+      ],
+      "body": [
+        "openai.com: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/gpt-ada-physics/"
+        }
+      ],
+      "srcTitles": [
+        "GPT-Ada helps physicists make progress on decades-old problems"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 43,
+      "sources": 3,
+      "ts": "2026-12-21T05:00:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "s": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "b": [
+        "techcrunch.com: Earendil releases Pi Roam, an open-source agentic operating system",
+        "techmeme.com: Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
+        "arxiv.org: PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
+      ],
+      "body": [
+        "techcrunch.com: Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "techmeme.com: Tim Fernholz / TechCrunch : Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents The start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share and run AI agents.",
+        "arxiv.org: arXiv:2612.07943v2 Announce Type: replace-cross Abstract: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261221/p31#a261221p31"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.07943"
+        }
+      ],
+      "srcTitles": [
+        "Earendil releases Pi Roam, an open-source agentic operating system",
+        "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
+        "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-21T14:20:43.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AI poses harder-to-predict risks for insurers in 2027",
+      "s": "AI poses harder-to-predict risks for insurers in 2027 Reuters",
+      "b": [
+        "reuters.com: AI poses harder-to-predict risks for insurers in 2027",
+        "whbl.com: AI poses harder-to-predict risks for insurers in 2027"
+      ],
+      "body": [
+        "reuters.com: AI poses harder-to-predict risks for insurers in 2027 Reuters",
+        "whbl.com: AI poses harder-to-predict risks for insurers in 2027 WHBL News"
+      ],
+      "l": [
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5"
+        },
+        {
+          "d": "whbl.com",
+          "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM0U5ajB0SjJjdks3MFNVeUp1LW5LenptZDZ3ZnhORGd3ZXhBbUxORVR0TDFpRFlDQzZoRk94eHNyLU0tSm8wa29jOXFWRUFGN2M0d01zV3cybWJKRnZEYkMyNjFENHdsVU4tZ1BBcGN3VDE3MGlyTDduSHRNbkpKaGdqVVZ3YldoUmc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "AI poses harder-to-predict risks for insurers in 2027",
+        "AI poses harder-to-predict risks for insurers in 2027"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-21T14:00:02.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Duke men’s basketball announces 5-year jersey patch deal with AI company Serval",
+      "s": "Duke men’s basketball announces 5-year jersey patch deal with AI company Serval The Duke Chronicle",
+      "b": [
+        "dukechronicle.com: Duke men’s basketball announces 5-year jersey patch deal with AI company Serval",
+        "cnbc.com: Duke signs jersey patch deal with AI startup Serval"
+      ],
+      "body": [
+        "dukechronicle.com: Duke men’s basketball announces 5-year jersey patch deal with AI company Serval The Duke Chronicle",
+        "cnbc.com: Duke signs jersey patch deal with AI startup Serval CNBC"
+      ],
+      "l": [
+        {
+          "d": "dukechronicle.com",
+          "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0lCc3J2RndBaWphZTdCcy10ckQteExRc3ItS2pSenU5bGJkUFluamVoMUpKQUxQbm9vOUhSQ01weTdyWDU2NmVuQXFkRUY2SVd2WEl3NDFsY1haN3B6ZHplUUEzSnZFQmlCYXFvRExjMnpSQ1E1UVNQckI0WTZIY25ETmNaRHVONzMyY2VkR1B5VC1ZOVkwc3NnZDBzMnFYdGFXMVk3b244RWlZNEhuQWcydWFESm5mUkpXSXBVVHRMdk5waGI2NzFlbzdyQjRGZFAtZmhWczQ4UlU?oc=5"
+        },
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSnpEb1paZlRaWHg4ckFSdXdlZmlQOEl3S1FjUXZBeVY5N0pUMHlBODlVeWF2SWFUZmZZZ0lhMkp1S096aVpXWHBKZkgyRFBPVldfQ0FZMjBYVUFkem0xZmFBaENISF95Z2ZDV0lIZzNqcUhoMEs4Y3R4RmxVeUhLakp3bUtQWTVZbUtMbnBVV3JHcTTSAZgBQVVfeXFMTkhOTmNzZ2NDX2dkMjIxR2tRWTA0S1hpa1pnRFpCc1BVMWlrbmVVUDFOeVRFWnF0UVQ3QTNjVmNaWGx4dEVwcnFWSFg4SzNPV01lN3BFRnV6RjBJVUplLTNWUmpqWEw1UlkzS2huZHpUcUk4QjRXZjVBc1JNU0NkUFdJU2VPWWFJSzNocWFGZ1ZRUVV6MGdxS0g?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Duke men’s basketball announces 5-year jersey patch deal with AI company Serval",
+        "Duke signs jersey patch deal with AI startup Serval"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-21T05:44:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "The next generation of game development",
+      "s": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "b": [
+        "openai.com: The next generation of game development"
+      ],
+      "body": [
+        "openai.com: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/next-generation-game-development/"
+        }
+      ],
+      "srcTitles": [
+        "The next generation of game development"
       ]
     }
   ]
