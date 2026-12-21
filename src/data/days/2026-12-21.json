@@ -2,50 +2,9 @@
   "date": "2026-12-21",
   "stories": [
     {
-      "cat": "research",
-      "signal": 72,
-      "sources": 3,
-      "ts": "2026-12-21T13:50:07.000Z",
-      "writtenSources": 3,
-      "draft": true,
-      "h": "Introducing OpenAI Voyager",
-      "s": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "b": [
-        "openai.com: Introducing OpenAI Voyager",
-        "techcrunch.com: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "techmeme.com: Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)"
-      ],
-      "body": [
-        "openai.com: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-        "techcrunch.com: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-        "techmeme.com: Madison Mills / Axios : Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners",
-        "techmeme.com: Bloomberg : OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models"
-      ],
-      "l": [
-        {
-          "d": "openai.com",
-          "u": "https://openai.com/index/voyager/"
-        },
-        {
-          "d": "techcrunch.com",
-          "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-        },
-        {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261221/p21#a261221p21"
-        }
-      ],
-      "srcTitles": [
-        "Introducing OpenAI Voyager",
-        "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
-        "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)"
-      ]
-    },
-    {
       "cat": "models",
-      "signal": 71,
-      "sources": 7,
+      "signal": 73,
+      "sources": 9,
       "ts": "2026-12-21T01:20:00.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -77,7 +36,7 @@
           "u": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
         },
         {
-          "d": "+3"
+          "d": "+5"
         }
       ],
       "srcTitles": [
@@ -88,8 +47,48 @@
       ]
     },
     {
+      "cat": "research",
+      "signal": 67,
+      "sources": 3,
+      "ts": "2026-12-21T13:50:07.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Introducing OpenAI Voyager",
+      "s": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "b": [
+        "openai.com: Introducing OpenAI Voyager",
+        "techcrunch.com: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "techmeme.com: Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)"
+      ],
+      "body": [
+        "openai.com: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "techcrunch.com: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "techmeme.com: Madison Mills / Axios : Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners",
+        "techmeme.com: Bloomberg : OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261221/p21#a261221p21"
+        }
+      ],
+      "srcTitles": [
+        "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "Anthropic debuts new models with controversial restrictions on AI research",
+        "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 61,
+      "signal": 58,
       "sources": 2,
       "ts": "2026-12-21T14:00:00.000Z",
       "writtenSources": 2,
@@ -121,7 +120,7 @@
     },
     {
       "cat": "models",
-      "signal": 56,
+      "signal": 52,
       "sources": 2,
       "ts": "2026-12-21T10:00:00.000Z",
       "writtenSources": 2,
@@ -153,8 +152,8 @@
     },
     {
       "cat": "products",
-      "signal": 52,
-      "sources": 2,
+      "signal": 50,
+      "sources": 32,
       "ts": "2026-12-21T01:00:00.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -170,17 +169,55 @@
       ],
       "l": [
         {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+          "d": "tmz.com",
+          "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZE1nWFBhOGlHNW11aXkzWkptb2c4SjlkZ1g0cEl1TFJWM2FlZC1OTHZrX3VDalVNXzQ5SVR0aUZ4bVNzWnhzX2VudlBvTmp5TC14MHlyYUlrWUhsRU83MXoyZElrY3F2VVZJVWxCeVczbTNwZHZXdW5Rd0FwRXRqbEtiZ2x0WHdqdkc5VDNJMjZEdkVr?oc=5"
         },
         {
-          "d": "livemint.com",
-          "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPemtEOUhSSUYxSGxMdmVOUDNBRGxxM2RORkFuZThLSlcyb1hOUmU4OThXWU94RzFRMG5aLXE4WHNwTldyNjhncUVTaXFlY3V4M0pYeHVSV1BnbVl4YWNScUVPbmVfQU16dVdyRl9ZT3NwMkQyT2xOMU43QmtJdGZOR3lSWFpXOHRLYktQRTJFamZKRVp3NzE2b1ZsU3hfX1dEOGw2WXNFTFZBYXgzYWkzMFByR2l3aUVFRXlKLUplRjM4TmxqU1J5WnQxQ2lLWV9hZmRMTXQ2eE9BS0ZnOEctV1BwRjY1ZXVsMTdYMUlfTXdTRzhCWXEweHd30gH_AUFVX3lxTFBIdE41QjROSEZqSWd3VXVTbV9oeDhNa05leEI4d1BYTGIyUE1OZXd2by1YZTRsVUtpelNhRDN3TXpRNkdKcnZwLVB2TGRwMjFjazBDdnFHeXdKZ3ItaTZ2RlVFYmxrUEFWeUhveTZjbDh5d2R0NmlMS2xaUmRRYlFjTUctWllVZTlUVWNoMGdXNThPWEdINWVTS0hMQ2xDY2VIend6WmdsbnZjMkhONngwVGh6T0FRcEc1am9mRTY0RWZuYkE4ZUxyaXl6UENLRm9pd1g0SWVTcWUzY25DNDRReTduZE54LWJHZUhIOFZHMVBRZFdneWE3VE5WeVNQSQ?oc=5"
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.26960"
+        },
+        {
+          "d": "wsj.com",
+          "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5"
+        },
+        {
+          "d": "familiesusa.org",
+          "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVDVhNkdQamV6V1Z5X3prXzRnU1BNalJfeWFwcVJ5UlpEYndkemp3MUJRWml3c0JiREZ5S0NDa09YMFE?oc=5"
+        },
+        {
+          "d": "+28"
         }
       ],
       "srcTitles": [
-        "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "Can OpenAI claim $1 million prize? Artificial intelligence company claims to have solved decades-old mathematics problem"
+        "TMZ, NYP 'The Low Down:' Is Artificial Intelligence on the Verge of Killing Us All?",
+        "Generative Artificial Intelligence",
+        "Opinion | Enough With the Artificial Intelligence Doomerism",
+        "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-21T14:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Introducing OpenAI Voyager",
+      "s": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "b": [
+        "openai.com: Introducing OpenAI Voyager"
+      ],
+      "body": [
+        "openai.com: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/voyager/"
+        }
+      ],
+      "srcTitles": [
+        "Introducing OpenAI Voyager"
       ]
     },
     {
@@ -201,7 +238,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/gpt-ada-physics/"
+          "u": "https://openai.com/index/gpt-ada-physics"
         }
       ],
       "srcTitles": [
@@ -242,14 +279,46 @@
         }
       ],
       "srcTitles": [
-        "Earendil releases Pi Roam, an open-source agentic operating system",
+        "Earendil releases Pi Roam, an open source agentic operating system",
         "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
         "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
       ]
     },
     {
       "cat": "models",
-      "signal": 29,
+      "signal": 36,
+      "sources": 2,
+      "ts": "2026-12-21T14:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Kaiser nurses across California strike over use of AI",
+      "s": "Kaiser nurses across California strike over use of AI Los Angeles Times",
+      "b": [
+        "latimes.com: Kaiser nurses across California strike over use of AI",
+        "calmatters.org: Kaiser nurses strike today across California over union’s AI concerns"
+      ],
+      "body": [
+        "latimes.com: Kaiser nurses across California strike over use of AI Los Angeles Times",
+        "calmatters.org: Kaiser nurses strike today across California over union’s AI concerns CalMatters"
+      ],
+      "l": [
+        {
+          "d": "latimes.com",
+          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDRMZl9HV1p2dkNfSGp0NmdlWFdlQUVvTHE3cDRNNjJEbjJTRENzMjhPRlVBV0hGV2MzWDN3VGdzRkhKMWFSejJ2UXZ3dmUzWk1IbEUyQTRmZjlkQnNnTGR5alFCbzNpbXh1Q1F4MEtHdmZsT2tLbU9ZUFEyc2VwOW5ETzhZX2Nvb0hUVTlOMTU5czlmZk54UHp5THoxZDlRY1lSN1ZR?oc=5"
+        },
+        {
+          "d": "calmatters.org",
+          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ25pYmtVa1BIbm94TkZva3hqc1RnUmlGSlNFcWVYV2xXQlgya2tqbVJ0WDM2MzZJR01aZ3g1OE5kUHpsd3BRVl9VV3YzQ2lPbWRlMlpjRG1ScWpyVXBiWFVuU2VnYmVDRVlJUzZESzROT3ZfanRXMGt5blZHWlM5ckYwN2cyZw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Kaiser nurses across California strike over use of AI",
+        "Kaiser nurses strike today across California over union’s AI concerns"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 25,
       "sources": 2,
       "ts": "2026-12-21T14:20:43.000Z",
       "writtenSources": 2,
@@ -281,7 +350,7 @@
     },
     {
       "cat": "models",
-      "signal": 29,
+      "signal": 25,
       "sources": 2,
       "ts": "2026-12-21T14:00:02.000Z",
       "writtenSources": 2,
@@ -329,7 +398,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/next-generation-game-development/"
+          "u": "https://openai.com/index/next-generation-game-development"
         }
       ],
       "srcTitles": [
