@@ -2,6 +2,130 @@
   "date": "2026-12-22",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 59,
+      "sources": 3,
+      "ts": "2026-12-22T16:20:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+      "s": "Sophia Cai / Politico : A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct The White House artifici",
+      "b": [
+        "techmeme.com: A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+        "nextgov.com: White House tells agencies to enforce existing laws on AI",
+        "politico.com: Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime"
+      ],
+      "body": [
+        "techmeme.com: Sophia Cai / Politico : A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct The White House artificial intelligence task force is circulating an 18-page memo identifying federal laws that agencies could use",
+        "nextgov.com: White House tells agencies to enforce existing laws on AI Nextgov/FCW",
+        "politico.com: Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime Politico"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261222/p31#a261222p31"
+        },
+        {
+          "d": "nextgov.com",
+          "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlpfWmpYSTNXOUk0eElIUDV2azVYLU41LUljb0ZlaFZZWVprTXl1dmdOSkZSc3JuZmFRbzltMXR4N3F5Xy03SjBOeHMtbENMdUlDS3ZIMUxkT3hKY29LYV8wNWlSMUhUOTBpN1VNNDVlNGV5NGFtUG5nSW9FRktoeWYyQVZVczg1dTVYMHhsbTM4bGNIeWN2Uk54VzhwR1JPVVc3ejRYX3hULTFEVHY2N29mRmN2V0E0UnNjNWE2N29ZT1ZfMmxCWHJBem1LQ1hmOG5Saw?oc=5"
+        },
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlRDY3c1Rnd3N0lOSWgtV2FVY3ZLcXozdkhVaWY4RlFHdWNFYldZSjctVFdpR29IaFZueWE2US1FVnVDZC1wdXBqVkFCS3l0NkUycG44YlNQazRWNWhEZFRYZ2VfSlM4akNGZUItSllReVdWbW5lQnZ3dU1qRldFYVpYVmVWZzQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "A leaked White House AI task force memo identifies federal laws that agencies could use to hold companies and users accountable for unlawful AI conduct (Sophia Cai/Politico)",
+        "White House tells agencies to enforce existing laws on AI",
+        "Trump’s AI task force maps laws it could use to hold companies accountable for cybercrime"
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-22T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+      "s": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have broug",
+      "b": [
+        "techmeme.com: Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+        "arxiv.org: Signature-Style",
+        "arxiv.org: Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
+      ],
+      "body": [
+        "techmeme.com: Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have brought extraordinary advances in mathematics, biology and computer science.",
+        "arxiv.org: arXiv:2612.34998v1 Announce Type: cross Abstract: When generative AI systems allow users to prompt the name of a well-known artist and instantly generate images in that artist's recognizable style, the resulting outputs may function as market substitutes for human authorship. The harm does not lie in copying any single work, but in the systematic reproduction of expressive patterns that identify an author across an oeuvre. Existing copyright doctrine struggles to address this phenomenon because it focuses on output-level similarity rather than on the upstream practices that enable expressive substitution at scale. This Article introduces the concept of surrogate-style to describe this dynamic. A signature-style reflects a durable, author-specific expressive identity forged through time, judgment, and social recognition. By contrast, generative AI systems produce surrogate-styles: stylistic simulations that extract expressive value without undergoing the developmental, personal, or normative processes traditionally associated with authorship. Surrogate-style is therefore not rivalrous imitation among human creators, but a form of surrogate extraction--the appropriation of value generated under conditions of human agency while bypassing those conditions. Departing from accounts that treat AI training as non-consumptive or normatively neutral, the Article reframes training on copyrighted works as the legally salient act when it functions as extraction rather than analysis. It evaluates existing doctrinal pathways--including merger, moral rights, \"look and feel\" analysis, plagiarism norms, trademark law, and unfair competition--and explains why each gestures toward, but ultimately fails to resolve, the problem of surrogate-style when considered in isolation.",
+        "arxiv.org: arXiv:2612.34922v1 Announce Type: cross Abstract: Identifiability results for self-supervised learning from augmentations recover the factors that every augmentation preserves and discard the rest, but only for encoders that align augmented views perfectly. Practical objectives such as InfoNCE deliberately stop short of perfect alignment to avoid collapse, and many well-used augmentation policies preserve many factors only some of the time: SimCLR's crops move an object on some draws and not on others, and its colour jitter changes the hues on most draws but not all. We study what happens to such partially preserved factors when the representations of augmented views are not perfectly aligned. For any representation, the expected distance between augmented views sharply bounds how differently a factor can be encoded in views that preserve and change it, so these factors are neither kept nor discarded but \"rationed\" by the distance between views and by how often they are preserved. If the factor is stored locally, in its own block, as would be desired in a causal representation, exact alignment of augmented views is impossible, and we give a sharp lower bound on the misalignment between augmentations required to read such factors from their block. Experiments on Causal3DIdent confirm both bounds: trained encoders retain partially preserved factors, and once a factor is stored locally it increases the distance between views. Learning causal factors from augmentations is therefore limited unless the causal structure is known in advance."
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261222/p32#a261222p32"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.34998"
+        }
+      ],
+      "srcTitles": [
+        "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+        "Signature-Style",
+        "Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 49,
+      "sources": 1,
+      "ts": "2026-12-22T19:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "s": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "b": [
+        "openai.com: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      ],
+      "body": [
+        "openai.com: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/chatgpt-financial-services-updates/"
+        }
+      ],
+      "srcTitles": [
+        "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-22T12:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "An update on OpenAI’s approach to safety cases",
+      "s": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "b": [
+        "openai.com: An update on OpenAI’s approach to safety cases"
+      ],
+      "body": [
+        "openai.com: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/openai-safety-cases-update/"
+        }
+      ],
+      "srcTitles": [
+        "An update on OpenAI’s approach to safety cases"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 46,
       "sources": 1,
@@ -24,6 +148,56 @@
       ],
       "srcTitles": [
         "Opening an OpenAI Office in Canada"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-22T14:02:46.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Bringing real-time security oversight to AI agents",
+      "s": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "b": [
+        "deepmind.google: Bringing real-time security oversight to AI agents"
+      ],
+      "body": [
+        "deepmind.google: An early assessment of Google DeepMind’s built-in security oversight agent."
+      ],
+      "l": [
+        {
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "srcTitles": [
+        "Bringing real-time security oversight to AI agents"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-22T10:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "AI in science: 5 existential questions, answered",
+      "s": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
+      "b": [
+        "technologyreview.com: AI in science: 5 existential questions, answered"
+      ],
+      "body": [
+        "technologyreview.com: The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040. A (human) generation may separate us from that future. But the shifts are already underway, and they’re raising existential questions about how science gets done. If an AI can make its own discoveries, what are humans for? Krenn’s work has become a high-profile illustration of AI’s ability to make discoveries that confound its creators. In 2021, a group of physicists reached out to him about generating new configurations for LIGO—the Laser Interferometer Gravitational-Wave Observatory, an instrument featuring sets of mirrors in two pairs of 2.5-mile vacuum tubes, each arranged in an “L,” that detects"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+        }
+      ],
+      "srcTitles": [
+        "AI in science: 5 existential questions, answered"
       ]
     }
   ]
