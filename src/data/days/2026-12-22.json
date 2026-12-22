@@ -1,4 +1,30 @@
 {
   "date": "2026-12-22",
-  "stories": []
+  "stories": [
+    {
+      "cat": "models",
+      "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-22T00:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Opening an OpenAI Office in Canada",
+      "s": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "b": [
+        "openai.com: Opening an OpenAI Office in Canada"
+      ],
+      "body": [
+        "openai.com: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/opening-an-openai-office-in-canada/"
+        }
+      ],
+      "srcTitles": [
+        "Opening an OpenAI Office in Canada"
+      ]
+    }
+  ]
 }
