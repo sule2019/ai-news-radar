@@ -2,8 +2,43 @@
   "date": "2026-12-22",
   "stories": [
     {
+      "cat": "research",
+      "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-22T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+      "s": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have broug",
+      "b": [
+        "techmeme.com: Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+        "arxiv.org: Signature-Style",
+        "arxiv.org: Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
+      ],
+      "body": [
+        "techmeme.com: Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have brought extraordinary advances in mathematics, biology and computer science.",
+        "arxiv.org: arXiv:2612.34998v1 Announce Type: cross Abstract: When generative AI systems allow users to prompt the name of a well-known artist and instantly generate images in that artist's recognizable style, the resulting outputs may function as market substitutes for human authorship. The harm does not lie in copying any single work, but in the systematic reproduction of expressive patterns that identify an author across an oeuvre. Existing copyright doctrine struggles to address this phenomenon because it focuses on output-level similarity rather than on the upstream practices that enable expressive substitution at scale. This Article introduces the concept of surrogate-style to describe this dynamic. A signature-style reflects a durable, author-specific expressive identity forged through time, judgment, and social recognition. By contrast, generative AI systems produce surrogate-styles: stylistic simulations that extract expressive value without undergoing the developmental, personal, or normative processes traditionally associated with authorship. Surrogate-style is therefore not rivalrous imitation among human creators, but a form of surrogate extraction--the appropriation of value generated under conditions of human agency while bypassing those conditions. Departing from accounts that treat AI training as non-consumptive or normatively neutral, the Article reframes training on copyrighted works as the legally salient act when it functions as extraction rather than analysis. It evaluates existing doctrinal pathways--including merger, moral rights, \"look and feel\" analysis, plagiarism norms, trademark law, and unfair competition--and explains why each gestures toward, but ultimately fails to resolve, the problem of surrogate-style when considered in isolation.",
+        "arxiv.org: arXiv:2612.34922v1 Announce Type: cross Abstract: Identifiability results for self-supervised learning from augmentations recover the factors that every augmentation preserves and discard the rest, but only for encoders that align augmented views perfectly. Practical objectives such as InfoNCE deliberately stop short of perfect alignment to avoid collapse, and many well-used augmentation policies preserve many factors only some of the time: SimCLR's crops move an object on some draws and not on others, and its colour jitter changes the hues on most draws but not all. We study what happens to such partially preserved factors when the representations of augmented views are not perfectly aligned. For any representation, the expected distance between augmented views sharply bounds how differently a factor can be encoded in views that preserve and change it, so these factors are neither kept nor discarded but \"rationed\" by the distance between views and by how often they are preserved. If the factor is stored locally, in its own block, as would be desired in a causal representation, exact alignment of augmented views is impossible, and we give a sharp lower bound on the misalignment between augmentations required to read such factors from their block. Experiments on Causal3DIdent confirm both bounds: trained encoders retain partially preserved factors, and once a factor is stored locally it increases the distance between views. Learning causal factors from augmentations is therefore limited unless the causal structure is known in advance."
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261222/p32#a261222p32"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.34998"
+        }
+      ],
+      "srcTitles": [
+        "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+        "Signature-Style",
+        "Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
+      ]
+    },
+    {
       "cat": "policy",
-      "signal": 59,
+      "signal": 55,
       "sources": 3,
       "ts": "2026-12-22T16:20:00.000Z",
       "writtenSources": 3,
@@ -41,41 +76,6 @@
       ]
     },
     {
-      "cat": "research",
-      "signal": 56,
-      "sources": 2,
-      "ts": "2026-12-22T05:00:00.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
-      "s": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have broug",
-      "b": [
-        "techmeme.com: Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
-        "arxiv.org: Signature-Style",
-        "arxiv.org: Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
-      ],
-      "body": [
-        "techmeme.com: Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more Recent months have brought extraordinary advances in mathematics, biology and computer science.",
-        "arxiv.org: arXiv:2612.34998v1 Announce Type: cross Abstract: When generative AI systems allow users to prompt the name of a well-known artist and instantly generate images in that artist's recognizable style, the resulting outputs may function as market substitutes for human authorship. The harm does not lie in copying any single work, but in the systematic reproduction of expressive patterns that identify an author across an oeuvre. Existing copyright doctrine struggles to address this phenomenon because it focuses on output-level similarity rather than on the upstream practices that enable expressive substitution at scale. This Article introduces the concept of surrogate-style to describe this dynamic. A signature-style reflects a durable, author-specific expressive identity forged through time, judgment, and social recognition. By contrast, generative AI systems produce surrogate-styles: stylistic simulations that extract expressive value without undergoing the developmental, personal, or normative processes traditionally associated with authorship. Surrogate-style is therefore not rivalrous imitation among human creators, but a form of surrogate extraction--the appropriation of value generated under conditions of human agency while bypassing those conditions. Departing from accounts that treat AI training as non-consumptive or normatively neutral, the Article reframes training on copyrighted works as the legally salient act when it functions as extraction rather than analysis. It evaluates existing doctrinal pathways--including merger, moral rights, \"look and feel\" analysis, plagiarism norms, trademark law, and unfair competition--and explains why each gestures toward, but ultimately fails to resolve, the problem of surrogate-style when considered in isolation.",
-        "arxiv.org: arXiv:2612.34922v1 Announce Type: cross Abstract: Identifiability results for self-supervised learning from augmentations recover the factors that every augmentation preserves and discard the rest, but only for encoders that align augmented views perfectly. Practical objectives such as InfoNCE deliberately stop short of perfect alignment to avoid collapse, and many well-used augmentation policies preserve many factors only some of the time: SimCLR's crops move an object on some draws and not on others, and its colour jitter changes the hues on most draws but not all. We study what happens to such partially preserved factors when the representations of augmented views are not perfectly aligned. For any representation, the expected distance between augmented views sharply bounds how differently a factor can be encoded in views that preserve and change it, so these factors are neither kept nor discarded but \"rationed\" by the distance between views and by how often they are preserved. If the factor is stored locally, in its own block, as would be desired in a causal representation, exact alignment of augmented views is impossible, and we give a sharp lower bound on the misalignment between augmentations required to read such factors from their block. Experiments on Causal3DIdent confirm both bounds: trained encoders retain partially preserved factors, and once a factor is stored locally it increases the distance between views. Learning causal factors from augmentations is therefore limited unless the causal structure is known in advance."
-      ],
-      "l": [
-        {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261222/p32#a261222p32"
-        },
-        {
-          "d": "arxiv.org",
-          "u": "https://arxiv.org/abs/2612.34998"
-        }
-      ],
-      "srcTitles": [
-        "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
-        "Signature-Style",
-        "Beyond Content and Style: Partially Preserved Factors in Self-Supervised Learning from Augmentations"
-      ]
-    },
-    {
       "cat": "models",
       "signal": 49,
       "sources": 1,
@@ -93,7 +93,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/chatgpt-financial-services-updates/"
+          "u": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ],
       "srcTitles": [
@@ -118,7 +118,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/openai-safety-cases-update/"
+          "u": "https://openai.com/index/openai-safety-cases-update"
         }
       ],
       "srcTitles": [
@@ -148,6 +148,38 @@
       ],
       "srcTitles": [
         "Opening an OpenAI Office in Canada"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 42,
+      "sources": 2,
+      "ts": "2026-12-22T21:13:30.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "s": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "b": [
+        "techcrunch.com: Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "techmeme.com: After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)"
+      ],
+      "body": [
+        "techcrunch.com: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "techmeme.com: Sarah Perez / TechCrunch : After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261222/p43#a261222p43"
+        }
+      ],
+      "srcTitles": [
+        "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)"
       ]
     },
     {
