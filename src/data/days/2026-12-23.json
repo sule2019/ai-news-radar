@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 56,
-      "sources": 2,
+      "signal": 83,
+      "sources": 50,
       "ts": "2026-12-23T08:02:32.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,17 +20,30 @@
       ],
       "l": [
         {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         },
         {
-          "d": "bbc.com",
-          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5"
+          "d": "csoonline.com",
+          "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kUkNzRXF1WUkwUHB5LXNEb3VSVDMzSTlpMHRmN2VnWUpXcWR5QzQ4THdDTEtRam5hUlhPSlFRV2cxNEs5M3RQSE43VDY1emZ3T2xZS0lsV191X3FKRjZkVUUzZnFyTWlNS25lV3I4U0ltQ1QyNXBBWXFB?oc=5"
+        },
+        {
+          "d": "tomshardware.com",
+          "u": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5"
+        },
+        {
+          "d": "adriankrebs.ch",
+          "u": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+        },
+        {
+          "d": "+46"
         }
       ],
       "srcTitles": [
-        "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "Anthropic AI agents could bypass safety controls, report warns"
+        "Bringing real-time security oversight to AI agents",
+        "How to fight AI with AI",
+        "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
+        "Show HN: Tracking HN sentiment on AI labs and their models"
       ]
     },
     {
@@ -56,7 +69,7 @@
       "l": [
         {
           "d": "openai.com",
-          "u": "https://openai.com/index/animating-worlds/"
+          "u": "https://openai.com/index/animating-worlds"
         },
         {
           "d": "baytobaynews.com",
@@ -108,7 +121,7 @@
     },
     {
       "cat": "funding",
-      "signal": 30,
+      "signal": 27,
       "sources": 1,
       "ts": "2026-12-23T17:00:00.000Z",
       "writtenSources": 1,
@@ -133,7 +146,7 @@
     },
     {
       "cat": "funding",
-      "signal": 30,
+      "signal": 27,
       "sources": 1,
       "ts": "2026-12-23T17:00:00.000Z",
       "writtenSources": 1,
@@ -154,38 +167,6 @@
       ],
       "srcTitles": [
         "Federal surveillance video could reveal the truth about border deaths. But local investigators don t see it."
-      ]
-    },
-    {
-      "cat": "policy",
-      "signal": 29,
-      "sources": 2,
-      "ts": "2026-12-23T14:38:23.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "AI regulations, consumer measures among new 2027 laws",
-      "s": "AI regulations, consumer measures among new 2027 laws NPR Illinois",
-      "b": [
-        "nprillinois.org: AI regulations, consumer measures among new 2027 laws",
-        "news.wttw.com: AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027"
-      ],
-      "body": [
-        "nprillinois.org: AI regulations, consumer measures among new 2027 laws NPR Illinois",
-        "news.wttw.com: AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027 WTTW News"
-      ],
-      "l": [
-        {
-          "d": "nprillinois.org",
-          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekEwZXFhc2NlX3dmaXhxX2FPNTBwODd5ZkRGalNCd1ZZdFpqZkQxaEZycE54ckxQMldmX3NQZWs3M0htaHNnWXJydlo1RUhpemYxQ0J1elZmdlNPOHR0TXVaaE0zTXFKM1Bva1VLdUlLbXJFdm5razhJa3BnNjZkb2VqWmtodUx5dGl2eXROQmlfalhlSG4wSGtMLXQ2WVdDemc?oc=5"
-        },
-        {
-          "d": "news.wttw.com",
-          "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZTSTg4NTVyWTFiMjh3OE1pNmFCY2lyOUtkWnRZTkhHLWRZSmpFR1ViN0JvZUhjYV82RmhRUkRHcnVJaUE5c003MUhnNmktU2tRTGtXcGpyWTd2YzdPSW44X0U0YmtvTGExUlZMSGRjQ1JiWlNYd05hdUsxbHhjX1RBaEMwcTRrWjJJSFE5ZmlJVFQ3eS1kb015QWZpbVZrRGhnbGJ1bzlqeHVLQ0pCSFRKMA?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "AI regulations, consumer measures among new 2027 laws",
-        "AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027"
       ]
     },
     {
@@ -222,39 +203,7 @@
     },
     {
       "cat": "models",
-      "signal": 26,
-      "sources": 2,
-      "ts": "2026-12-23T05:00:00.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-      "s": "Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, ",
-      "b": [
-        "techmeme.com: Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-        "arxiv.org: What the Weights Say and What the Model Knows"
-      ],
-      "body": [
-        "techmeme.com: Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average",
-        "arxiv.org: arXiv:2612.35664v1 Announce Type: cross Abstract: A hypernetwork can compile a document into a low-rank adapter on a frozen language model. We measure what that adapter stores, in the weights and in the answers, on the same controlled documents. Cosine similarity in the adapter ranks a one-fact edit as closer to the original than a paraphrase of the same facts. The probability that the paraphrase is closer is 0.000 for a shared-basis core and for the official Doc-to-LoRA checkpoint, against 0.133 for a sentence embedding. The same comparison on answer distributions reverses. A paraphrase is closer than a one-fact edit with probability 0.999 for the core and 1.000 for Doc-to-LoRA. Changing one attribute switches that answer and leaves the other answers in place. Changing the template, or the entity's name, does not. The installed function supports question answering and captures about half the gain of placing the document in the prompt. The core, which stores 180 times fewer numbers per document, does not improve on Doc-to-LoRA outside the training distribution, and summing adapters remains far below in-context reading. Amortized document adapters are a wording space that implements an attribute-value memory."
-      ],
-      "l": [
-        {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261223/p6#a261223p6"
-        },
-        {
-          "d": "arxiv.org",
-          "u": "https://arxiv.org/abs/2612.35664"
-        }
-      ],
-      "srcTitles": [
-        "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-        "What the Weights Say and What the Model Knows"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-23T05:00:00.000Z",
       "writtenSources": 2,
