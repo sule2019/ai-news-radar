@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 48,
+      "signal": 56,
       "sources": 2,
       "ts": "2026-12-23T08:02:32.000Z",
       "writtenSources": 2,
@@ -20,17 +20,58 @@
       ],
       "l": [
         {
-          "d": "bbc.com",
-          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5"
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
         },
         {
-          "d": "afp.com",
-          "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFZHRHF3Nkt4SUY4NGdJdG9qX0hzSGlXaG9qM3M3bGhIelVXOFkwNDJqcndnLWdHZ0ZiaXhPWXh4cjBfaU9Ec0JZSE5OQ0pMR1JBNGt1RTRXdW5ueXh6eG1Qa1F1aktYRWZGZ0lNZnpxcjlkWGFxdng3SzZKU0xzdktPbG1hbTFWdUI0dQ?oc=5"
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5"
         }
       ],
       "srcTitles": [
-        "Anthropic AI agents could bypass safety controls, report warns",
-        "Misbehavior by Anthropic AI agents becoming harder to detect: report"
+        "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "Anthropic AI agents could bypass safety controls, report warns"
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 39,
+      "sources": 3,
+      "ts": "2026-12-23T00:00:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Animating worlds",
+      "s": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "b": [
+        "openai.com: Animating worlds",
+        "baytobaynews.com: SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
+        "arxiv.org: State-Readout Decoupling for Latent World Models"
+      ],
+      "body": [
+        "openai.com: A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "baytobaynews.com: SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry Bay to Bay News",
+        "arxiv.org: arXiv:2612.36436v1 Announce Type: new Abstract: Reconstruction-free latent world models commonly construct multi-step trajectories by recursively feeding each predicted latent into a one-step transition model. Because the same latent serves as both a predictor readout and the input to the next transition, prediction errors are directly returned to later dynamics. We propose State-Readout Decoupling (SRD), which reformulates rollout around a planning-horizon sequence of recurrent hidden states and reads out future latents from this sequence without reusing them as inputs to subsequent transitions. SRD therefore changes the native prediction object from a recursively constructed chain of latent predictions to a horizon-level hidden state trajectory. We realize this formulation with a matched hidden state rollout predictor: a GRU advances the hidden state sequence over the full action horizon, while a shared readout maps every hidden state to a planner-facing latent prediction under horizon-aligned supervision. Across LeWM and PLDM on four visual goal-reaching tasks, SRD achieves higher mean success in seven of eight backbone-task settings while using 53-58% fewer predictor parameters and 44% less evaluation time on average. In the long-horizon stress test, SRD's success advantage over autoregressive rollout widens from 8 to 32 percentage points; at the longest horizon, it reduces open-loop error by 17.2% and evaluation time by 86.8%.",
+        "arxiv.org: arXiv:2612.36753v1 Announce Type: new Abstract: World-action models (WAMs) built on native V-JEPA latents predict future visual states in a pretrained predictive representation space and couple these predictions to action generation, without pixel-level reconstruction. The representation space, however, is fixed by upstream self-supervised pretraining, and whether downstream training should supplement it with complementary visual information---and where such information should enter---remains open. We study training-only auxiliary supervision from frozen VAE and DINO teachers in a native V-JEPA WAM, guided by two design principles: reconstruction-trained and discriminative teachers suit different predictor depths (hierarchical supervision), and global versus close-range cameras suit different teachers (asymmetric supervision). Depth scans and routing comparisons validate the resulting design. We therefore propose HA-WAM (Hierarchical--Asymmetric supervision): VAE supervision on head-view future queries at a shallow block, DINO supervision on wrist-view queries at an intermediate block, and random camera dropout, which withholds one camera's input while still supervising that view's future features, intended to encourage cross-view completion over view-specific shortcuts. On the LIBERO-Plus robustness benchmark, HA-WAM substantially improves success rate over the native baseline and surpasses reported scores of related WAMs and VLA baselines trained under comparable from-scratch regimes. All auxiliary teachers and heads are discarded at inference, leaving the deployed policy unchanged."
+      ],
+      "l": [
+        {
+          "d": "openai.com",
+          "u": "https://openai.com/index/animating-worlds/"
+        },
+        {
+          "d": "baytobaynews.com",
+          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRC1vMU5oMTdqY0JEWkt4b3BLSGFqS29pWklFZ3FtR1lMak9kMXNjOHhDOV9QemtWYXMyWWNlakxBN2RCeHQwZk9vQUg2QTVmVmo4czRrZVhrNWFtVVJmdmdOT1JSRXNyWmo5bHBPU3oxejllaDlWS2x3RHFtTGNEdXlCV0NZSGN3bHVlSXRncl9PMGk5YUQ3aWQ3dHNqdUt5VEkxU1oydi1iUWFaZTZPSHNKTlp1cnBuWmZkN3JYZFVUQ28?oc=5"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.36436"
+        }
+      ],
+      "srcTitles": [
+        "Animating worlds",
+        "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
+        "State-Readout Decoupling for Latent World Models",
+        "HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models"
       ]
     },
     {
@@ -66,35 +107,85 @@
       ]
     },
     {
-      "cat": "models",
+      "cat": "funding",
       "signal": 30,
-      "sources": 2,
-      "ts": "2026-12-23T05:00:00.000Z",
-      "writtenSources": 2,
+      "sources": 1,
+      "ts": "2026-12-23T17:00:00.000Z",
+      "writtenSources": 1,
       "draft": true,
-      "h": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-      "s": "Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, ",
+      "h": "See the data behind our investigation of deaths at the border",
+      "s": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Revie",
       "b": [
-        "techmeme.com: Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-        "arxiv.org: What the Weights Say and What the Model Knows"
+        "technologyreview.com: See the data behind our investigation of deaths at the border"
       ],
       "body": [
-        "techmeme.com: Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average",
-        "arxiv.org: arXiv:2612.35664v1 Announce Type: cross Abstract: A hypernetwork can compile a document into a low-rank adapter on a frozen language model. We measure what that adapter stores, in the weights and in the answers, on the same controlled documents. Cosine similarity in the adapter ranks a one-fact edit as closer to the original than a paraphrase of the same facts. The probability that the paraphrase is closer is 0.000 for a shared-basis core and for the official Doc-to-LoRA checkpoint, against 0.133 for a sentence embedding. The same comparison on answer distributions reverses. A paraphrase is closer than a one-fact edit with probability 0.999 for the core and 1.000 for Doc-to-LoRA. Changing one attribute switches that answer and leaves the other answers in place. Changing the template, or the entity's name, does not. The installed function supports question answering and captures about half the gain of placing the document in the prompt. The core, which stores 180 times fewer numbers per document, does not improve on Doc-to-LoRA outside the training distribution, and summing adapters remains far below in-context reading. Amortized document adapters are a wording space that implements an attribute-value memory."
+        "technologyreview.com: Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented. We are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is"
       ],
       "l": [
         {
-          "d": "techmeme.com",
-          "u": "https://www.techmeme.com/261223/p6#a261223p6"
-        },
-        {
-          "d": "arxiv.org",
-          "u": "https://arxiv.org/abs/2612.35664"
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
         }
       ],
       "srcTitles": [
-        "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
-        "What the Weights Say and What the Model Knows"
+        "See the data behind our investigation of deaths at the border"
+      ]
+    },
+    {
+      "cat": "funding",
+      "signal": 30,
+      "sources": 1,
+      "ts": "2026-12-23T17:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Federal surveillance video could reveal the truth about border deaths. But local investigators don t see it.",
+      "s": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez kne",
+      "b": [
+        "technologyreview.com: Federal surveillance video could reveal the truth about border deaths. But local investigators don t see it."
+      ],
+      "body": [
+        "technologyreview.com: After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , including more than 130 in California in the past four years . LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Any footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it. But they don’t, a Times of San Diego and MIT Technology Review investigation found. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations b"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+        }
+      ],
+      "srcTitles": [
+        "Federal surveillance video could reveal the truth about border deaths. But local investigators don t see it."
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-23T14:38:23.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AI regulations, consumer measures among new 2027 laws",
+      "s": "AI regulations, consumer measures among new 2027 laws NPR Illinois",
+      "b": [
+        "nprillinois.org: AI regulations, consumer measures among new 2027 laws",
+        "news.wttw.com: AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027"
+      ],
+      "body": [
+        "nprillinois.org: AI regulations, consumer measures among new 2027 laws NPR Illinois",
+        "news.wttw.com: AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027 WTTW News"
+      ],
+      "l": [
+        {
+          "d": "nprillinois.org",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekEwZXFhc2NlX3dmaXhxX2FPNTBwODd5ZkRGalNCd1ZZdFpqZkQxaEZycE54ckxQMldmX3NQZWs3M0htaHNnWXJydlo1RUhpemYxQ0J1elZmdlNPOHR0TXVaaE0zTXFKM1Bva1VLdUlLbXJFdm5razhJa3BnNjZkb2VqWmtodUx5dGl2eXROQmlfalhlSG4wSGtMLXQ2WVdDemc?oc=5"
+        },
+        {
+          "d": "news.wttw.com",
+          "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZTSTg4NTVyWTFiMjh3OE1pNmFCY2lyOUtkWnRZTkhHLWRZSmpFR1ViN0JvZUhjYV82RmhRUkRHcnVJaUE5c003MUhnNmktU2tRTGtXcGpyWTd2YzdPSW44X0U0YmtvTGExUlZMSGRjQ1JiWlNYd05hdUsxbHhjX1RBaEMwcTRrWjJJSFE5ZmlJVFQ3eS1kb015QWZpbVZrRGhnbGJ1bzlqeHVLQ0pCSFRKMA?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "AI regulations, consumer measures among new 2027 laws",
+        "AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027"
       ]
     },
     {
@@ -127,6 +218,38 @@
       "srcTitles": [
         "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials",
         "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-23T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
+      "s": "Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, ",
+      "b": [
+        "techmeme.com: Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
+        "arxiv.org: What the Weights Say and What the Model Knows"
+      ],
+      "body": [
+        "techmeme.com: Avery Yen / Epoch AI : Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average",
+        "arxiv.org: arXiv:2612.35664v1 Announce Type: cross Abstract: A hypernetwork can compile a document into a low-rank adapter on a frozen language model. We measure what that adapter stores, in the weights and in the answers, on the same controlled documents. Cosine similarity in the adapter ranks a one-fact edit as closer to the original than a paraphrase of the same facts. The probability that the paraphrase is closer is 0.000 for a shared-basis core and for the official Doc-to-LoRA checkpoint, against 0.133 for a sentence embedding. The same comparison on answer distributions reverses. A paraphrase is closer than a one-fact edit with probability 0.999 for the core and 1.000 for Doc-to-LoRA. Changing one attribute switches that answer and leaves the other answers in place. Changing the template, or the entity's name, does not. The installed function supports question answering and captures about half the gain of placing the document in the prompt. The core, which stores 180 times fewer numbers per document, does not improve on Doc-to-LoRA outside the training distribution, and summing adapters remains far below in-context reading. Amortized document adapters are a wording space that implements an attribute-value memory."
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261223/p6#a261223p6"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.35664"
+        }
+      ],
+      "srcTitles": [
+        "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
+        "What the Weights Say and What the Model Knows"
       ]
     },
     {
