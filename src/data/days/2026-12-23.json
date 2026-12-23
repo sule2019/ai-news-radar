@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 83,
-      "sources": 50,
+      "signal": 56,
+      "sources": 2,
       "ts": "2026-12-23T08:02:32.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,30 +20,81 @@
       ],
       "l": [
         {
-          "d": "deepmind.google",
-          "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
         },
         {
-          "d": "csoonline.com",
-          "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kUkNzRXF1WUkwUHB5LXNEb3VSVDMzSTlpMHRmN2VnWUpXcWR5QzQ4THdDTEtRam5hUlhPSlFRV2cxNEs5M3RQSE43VDY1emZ3T2xZS0lsV191X3FKRjZkVUUzZnFyTWlNS25lV3I4U0ltQ1QyNXBBWXFB?oc=5"
-        },
-        {
-          "d": "tomshardware.com",
-          "u": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5"
-        },
-        {
-          "d": "adriankrebs.ch",
-          "u": "https://www.adriankrebs.ch/hn-lab-sentiment/"
-        },
-        {
-          "d": "+46"
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5"
         }
       ],
       "srcTitles": [
-        "Bringing real-time security oversight to AI agents",
-        "How to fight AI with AI",
-        "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
-        "Show HN: Tracking HN sentiment on AI labs and their models"
+        "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "Anthropic AI agents could bypass safety controls, report warns"
+      ]
+    },
+    {
+      "cat": "research",
+      "signal": 51,
+      "sources": 2,
+      "ts": "2026-12-23T20:22:52.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+      "s": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds ABC7 Los Angeles",
+      "b": [
+        "abc7.com: Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+        "abc11.com: Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds"
+      ],
+      "body": [
+        "abc7.com: Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds ABC7 Los Angeles",
+        "abc11.com: Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds ABC11 News"
+      ],
+      "l": [
+        {
+          "d": "abc7.com",
+          "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hqbFBiM0NNRjg1S2syaXdUSmRESUlvY0lEUlFTUmVtV1RjT09QeGVtLXdNNE5MdGVZYThSSVg3S08yOTM4NDNmTlUwZTFQWE5IRmNENDdsdWZmWkM3eEE1Q01yOEFtT1R0TkJzVjlRWmpzYkZfVEtCQVFBM2ZraDNXbjJOaDNzRU02SU9kSXZuWEZvdkR5UzVVZUlzX2lSc3VvM0o1eHd2ZHNLdUJfTXMtb09TWDFRZWRjckJkR3pIemtmNTg0NFBadw?oc=5"
+        },
+        {
+          "d": "abc11.com",
+          "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkduWXhCckxXVm1SMVRpOWNsY1pTb19VSnY3WjB3LUExWTAtMjR3dFV5bGw0NE1waGY0U1g5c1Q3eU4zaXhMLVJqUHU3cExGU0U3a1ZLWEFBcjFiYUhoT2tURk9wSWpiWEY2VVN3REVvMHRydU9MTmJqOFFybGlvVGo4dl9MTnI1VXVXcW1USWFkMGFtZ2VobHNHLXlkRVBGTV9Yak96WjIzYktiSGwyOC1VdEVZUWRaRjBoOWdBWGhVam41Vy1yeHhkVkM?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+        "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 42,
+      "sources": 2,
+      "ts": "2026-12-23T21:30:01.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+      "s": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "b": [
+        "techcrunch.com: Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+        "techmeme.com: Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)"
+      ],
+      "body": [
+        "techcrunch.com: \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "techmeme.com: Sam Altman / @sama : Sam Altman outlines principles for a federal AI agency, including focusing on a handful of companies and limiting how smart AI can be relative to people This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate AI...."
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261223/p31#a261223p31"
+        }
+      ],
+      "srcTitles": [
+        "Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+        "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)"
       ]
     },
     {
@@ -88,6 +139,38 @@
       ]
     },
     {
+      "cat": "products",
+      "signal": 36,
+      "sources": 2,
+      "ts": "2026-12-23T16:43:29.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "s": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "b": [
+        "techcrunch.com: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "techmeme.com: Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)"
+      ],
+      "body": [
+        "techcrunch.com: AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "techmeme.com: Sarah Perez / TechCrunch : Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261223/p30#a261223p30"
+        }
+      ],
+      "srcTitles": [
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 34,
       "sources": 2,
@@ -120,8 +203,72 @@
       ]
     },
     {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-23T17:03:24.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AI Q&A Part 1: Artificial intelligence history, definitions and uses",
+      "s": "AI Q&A Part 1: Artificial intelligence history, definitions and uses Effingham Daily News",
+      "b": [
+        "effinghamdailynews.com: AI Q&A Part 1: Artificial intelligence history, definitions and uses",
+        "newschannel5.com: Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use"
+      ],
+      "body": [
+        "effinghamdailynews.com: AI Q&A Part 1: Artificial intelligence history, definitions and uses Effingham Daily News",
+        "newschannel5.com: Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use News Channel 5 Nashville"
+      ],
+      "l": [
+        {
+          "d": "effinghamdailynews.com",
+          "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeWE5cEI0RzBnVU9zMUg3VlNjLWN4QkJ5a1JLc1FVaFByWVNSbnpyQzlMQUlSMW5tTENldDhqSm1qb0o3S0tpSG5ESlM4R1c1TldITU80MENOZTIzeV8tN2VYaUdZc2JBMXhqVXliUWgxTWFZS3N0Y3JLUzlpNHlDX0FIRUtwb3laRl9BTmE4MUxpUDdiS3B0WF9HWDlIQ2JiSXVLdkRMQUxHMDhualV6WDd3TmpKQk5ENEJ2Qmw4Wnp1b1U2YXctNWY3ZUgwQVdQeWEtM2ZMYVpPREw4eFp1RjFsT2hKNGF5eGZuWEt0RDVKM3c0RlJXcEx6UQ?oc=5"
+        },
+        {
+          "d": "newschannel5.com",
+          "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ0lCMWFoU0ZGdnEwVFdNTnhQbHhaWVN0OGI3a2lNWXlIeW1zUklkTEhlSmlGUFpULWR1VC1pVzdkZ3JxZHlLLWlvbFpTV3ZmaXFENk10UmlNZkFTN0c0S1NxSWpsMS13cUJrT09ab19lT2s2Q183TlBkZ3hRUHExVS1ZMXFzVnVrQkpDdzdVaUs0MG8yUTltbVZTcll6NkNpLXFsQTFmdGc1YU4tVGNnLVprcXEtOTVnY2RlUHhDbTlyb29xMWIyUUhkWGo2bUhTcGpFa2ZuMA?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "AI Q&A Part 1: Artificial intelligence history, definitions and uses",
+        "Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-22T22:22:57.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Video How artificial intelligence shaped 2026 - ABC News",
+      "s": "Video How artificial intelligence shaped 2026 ABC News - Breaking News, Latest News and Videos",
+      "b": [
+        "abcnews.com: Video How artificial intelligence shaped 2026 - ABC News",
+        "kvnutalk.com: WATCH: How artificial intelligence shaped 2026"
+      ],
+      "body": [
+        "abcnews.com: Video How artificial intelligence shaped 2026 ABC News - Breaking News, Latest News and Videos",
+        "kvnutalk.com: WATCH: How artificial intelligence shaped 2026 KVNU News Talk"
+      ],
+      "l": [
+        {
+          "d": "abcnews.com",
+          "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kWFg3dHRkMGMxSXVnOFNzUHpDamMzQ0ltTTA2eDJ0WmtKYUxISFBIR3dRQWI0SjNHdC1ZZnBSV3hLNlIzeW4tckx3NHU?oc=5"
+        },
+        {
+          "d": "kvnutalk.com",
+          "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHAwNXp2bmh4blVlREl0cW1BaGZTTDg4WnJJXzRmZC1BaGZjSGJTMFBocGVsdkFiUE1oZC1RWGVzYTFRbm1maldaT2FESXRpRXczbURpQ1VsY0hJZTl6T3puREE0ckphdzRvRDdqYVhjUE9ULXc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Video How artificial intelligence shaped 2026 - ABC News",
+        "WATCH: How artificial intelligence shaped 2026"
+      ]
+    },
+    {
       "cat": "funding",
-      "signal": 27,
+      "signal": 24,
       "sources": 1,
       "ts": "2026-12-23T17:00:00.000Z",
       "writtenSources": 1,
@@ -146,7 +293,7 @@
     },
     {
       "cat": "funding",
-      "signal": 27,
+      "signal": 24,
       "sources": 1,
       "ts": "2026-12-23T17:00:00.000Z",
       "writtenSources": 1,
@@ -171,7 +318,7 @@
     },
     {
       "cat": "products",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-23T10:31:23.000Z",
       "writtenSources": 2,
@@ -203,7 +350,7 @@
     },
     {
       "cat": "models",
-      "signal": 22,
+      "signal": 18,
       "sources": 2,
       "ts": "2026-12-23T05:00:00.000Z",
       "writtenSources": 2,
