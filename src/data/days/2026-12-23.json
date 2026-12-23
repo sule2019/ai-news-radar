@@ -3,7 +3,71 @@
   "stories": [
     {
       "cat": "models",
+      "signal": 48,
+      "sources": 2,
+      "ts": "2026-12-23T08:02:32.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Anthropic AI agents could bypass safety controls, report warns",
+      "s": "Anthropic AI agents could bypass safety controls, report warns BBC",
+      "b": [
+        "bbc.com: Anthropic AI agents could bypass safety controls, report warns",
+        "afp.com: Misbehavior by Anthropic AI agents becoming harder to detect: report"
+      ],
+      "body": [
+        "bbc.com: Anthropic AI agents could bypass safety controls, report warns BBC",
+        "afp.com: Misbehavior by Anthropic AI agents becoming harder to detect: report AFP.com"
+      ],
+      "l": [
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5"
+        },
+        {
+          "d": "afp.com",
+          "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFZHRHF3Nkt4SUY4NGdJdG9qX0hzSGlXaG9qM3M3bGhIelVXOFkwNDJqcndnLWdHZ0ZiaXhPWXh4cjBfaU9Ec0JZSE5OQ0pMR1JBNGt1RTRXdW5ueXh6eG1Qa1F1aktYRWZGZ0lNZnpxcjlkWGFxdng3SzZKU0xzdktPbG1hbTFWdUI0dQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic AI agents could bypass safety controls, report warns",
+        "Misbehavior by Anthropic AI agents becoming harder to detect: report"
+      ]
+    },
+    {
+      "cat": "models",
       "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-23T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "No human in the loop",
+      "s": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha S",
+      "b": [
+        "theverge.com: No human in the loop",
+        "arxiv.org: Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees"
+      ],
+      "body": [
+        "theverge.com: Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [ ]",
+        "arxiv.org: arXiv:2612.37605v1 Announce Type: new Abstract: Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, or rejecting existing outputs. These workflows naturally produce before/after correction records, a structure largely overlooked in conventional learning from noisy labels. We formalize this setting as \\emph{Learning from Partially Corrected Labels} (PCL), where every instance has a potentially noisy label and a subset additionally reveals its correction. We show that this additional observation fundamentally changes identifiability under instance-dependent label noise: while the noise process is generally non-identifiable from noisy labels alone, partial correction pairs make the underlying correction process identifiable under mild audit conditions. Building on this result, we develop a learning framework with finite-sample guarantees, yielding an $O(1/\\sqrt{n_e})$-type correction estimation rate under an additional estimation-rate condition. We evaluate PCL across image and text settings, including human-noise benchmarks and historical curation data, and further translate the approach into a real annotation pipeline through a prospective user study. Our results show that correction histories provide reusable supervision for improving downstream learning and data curation, suggesting a promising direction for future human-AI annotation systems."
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.37605"
+        }
+      ],
+      "srcTitles": [
+        "No human in the loop",
+        "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 30,
       "sources": 2,
       "ts": "2026-12-23T05:00:00.000Z",
       "writtenSources": 2,
@@ -31,6 +95,70 @@
       "srcTitles": [
         "Analysis: since January 2024, the most capable open-weight AI models that fit on a laptop matched frontier models' capabilities 11.2 months later on average (Avery Yen/Epoch AI)",
         "What the Weights Say and What the Model Knows"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-23T10:31:23.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials",
+      "s": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials Cincinnati Enquirer",
+      "b": [
+        "cincinnati.com: SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials",
+        "corsicanadailysun.com: SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials"
+      ],
+      "body": [
+        "cincinnati.com: SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials Cincinnati Enquirer",
+        "corsicanadailysun.com: SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials Corsicana Daily Sun"
+      ],
+      "l": [
+        {
+          "d": "cincinnati.com",
+          "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeDFhY0FZZUZvenlGQ3lPQnRzcFQwOFBkX3BNSmtNOXpCUFNrczN6dDZiclI4a21ZMno2Q2FQTGY1TTdCVS1FVHlXT2RFYzdIcU5WN1huNXRxWDN6bWVaNGZxZDNSdzI1cVVRbk5LbGhReWpLM0duR3pJZTJnb1V3eHpJeXhCWTNaRmE0V2pOM0wtc25VVWdrNzlOMUZhdzlZa0xaYlpsbWJLTVNsS1FSUFlRb2JiWER0UHVEWEliUVNZb1dRT29BeEVmXzZvYldNTmxFZFhOQjZmaVhoYS1zcg?oc=5"
+        },
+        {
+          "d": "corsicanadailysun.com",
+          "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVXBJc09JbmxhOUkyYWI5Nk40QUVEQl9WQWtRcmtkbENKXzAzek1saXMxdkhYdXlraXY4eHR1NURjeS1ZdmZxMENPRFhwcmNobUJBUUN0X2FzaGRMZi1zZGp1NmZCVWNuVzVoRm9vQjZVRlc2c3k4aXptS1ZyLTVBMDJ1ZGRmbG9Mbi1Ya1JFZGZsZV9sMDN2Qko3bFF4OWpfNVVnX3I4Y1ZNLUwxWF9JeV9aYi1vaVFTVmM3WG1yUTV3MU5JTThRZThZUEpJd1lfT0JDanJVVU5BRG1jU3dtMGdESl9pUlJLVHc4MzFFQUhPcUIxTEVTNXFpNWs5NGFmZzhaN0JraTc1MUJfZ1lBRVZ4cw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials",
+        "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-23T05:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Ethnonationalism by Algorithm",
+      "s": "Ethnonationalism by Algorithm Race, Racism and the Law",
+      "b": [
+        "racism.org: Ethnonationalism by Algorithm",
+        "arxiv.org: Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery"
+      ],
+      "body": [
+        "racism.org: Ethnonationalism by Algorithm Race, Racism and the Law",
+        "arxiv.org: arXiv:2612.36306v1 Announce Type: new Abstract: LLM agents discover algorithms by writing programs, testing them, and revising them based on the results. A test gives a score and can also report truthful details about a program's behavior. We call these extra details auxiliary feedback. They may suggest useful changes, but we find that even truthful feedback is not a free lunch. In a matched study of 15 algorithmic and engineering tasks, adding auxiliary feedback improves the best-found score on some tasks but lowers it on others. To understand these results, we examine the programs agents try in a data-center control task. For each of five models, the best run with sustained auxiliary feedback earns a lower score and tries fewer new ways of using information to choose control actions than the best run without the extra feedback. This pattern suggests an exploration cost of feedback: diagnostics may help an agent refine a promising idea while repeated reliance on them limits exploration of alternatives. A controlled auxiliary-guided Bayesian optimization setting illustrates how such a trade-off can arise. In this setting, the same truthful signal improves search under moderate guidance but can lead search to miss a better region under strong guidance; removing that guidance allows exploration to resume. Fixed-history agentic continuations further suggest that removing auxiliary diagnostics can improve subsequent discovery relative to retaining them. Together, these results suggest that feedback should help agents improve promising ideas while leaving room to explore alternatives."
+      ],
+      "l": [
+        {
+          "d": "racism.org",
+          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRXJ1Wl9ndXBFQUJQdktZaFExeHdFUmdNcnZjTkM3ZWZCdFY1dVdfdk9TRlVkOHUtYjA1YllNZl9UUW15c2kzMlBBbF9IRUlEd0FQbHNHMEw0eHBzdENOZXNnUW1oLWtzRXJUNEU2TWpkTUEzUHBaUURybGFpTzBDcVVwMlI3V3BOY0pKTkNNVEVBdk1xVUVhNXlSWFhNRDIzM3JxZ3FOVlg4Uy1XTTRCNlB1WlJza1h6OE9BQTJR?oc=5"
+        },
+        {
+          "d": "arxiv.org",
+          "u": "https://arxiv.org/abs/2612.36306"
+        }
+      ],
+      "srcTitles": [
+        "Ethnonationalism by Algorithm",
+        "Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery"
       ]
     }
   ]
