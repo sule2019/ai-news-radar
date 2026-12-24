@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 59,
+      "signal": 56,
       "sources": 2,
       "ts": "2026-12-24T05:00:00.000Z",
       "writtenSources": 2,
@@ -40,7 +40,7 @@
     },
     {
       "cat": "funding",
-      "signal": 51,
+      "signal": 47,
       "sources": 2,
       "ts": "2026-12-24T07:04:59.000Z",
       "writtenSources": 2,
@@ -68,6 +68,34 @@
       "srcTitles": [
         "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
         "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 30,
+      "sources": 1,
+      "ts": "2026-12-24T10:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "AI is giving people an extreme case of future shock",
+      "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
+      "b": [
+        "technologyreview.com: AI is giving people an extreme case of future shock",
+        "technologyreview.com: AI is giving people an extreme case of future shock"
+      ],
+      "body": [
+        "technologyreview.com: Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds. A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development. Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts. But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destr",
+        "technologyreview.com: AI is giving people an extreme case of future shock MIT Technology Review"
+      ],
+      "l": [
+        {
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ],
+      "srcTitles": [
+        "AI is giving people an extreme case of future shock",
+        "AI is giving people an extreme case of future shock"
       ]
     }
   ]
