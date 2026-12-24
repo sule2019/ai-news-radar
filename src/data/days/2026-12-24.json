@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 59,
+      "signal": 55,
       "sources": 3,
       "ts": "2026-12-24T18:30:55.000Z",
       "writtenSources": 2,
@@ -40,7 +40,7 @@
     },
     {
       "cat": "models",
-      "signal": 52,
+      "signal": 48,
       "sources": 2,
       "ts": "2026-12-24T05:00:00.000Z",
       "writtenSources": 2,
@@ -77,7 +77,7 @@
     },
     {
       "cat": "models",
-      "signal": 38,
+      "signal": 34,
       "sources": 2,
       "ts": "2026-12-24T18:20:00.000Z",
       "writtenSources": 2,
@@ -108,8 +108,45 @@
       ]
     },
     {
+      "cat": "policy",
+      "signal": 33,
+      "sources": 3,
+      "ts": "2026-12-24T18:03:07.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Trump will sign AI chip export control bill despite misgivings",
+      "s": "Trump will sign AI chip export control bill despite misgivings Fox News",
+      "b": [
+        "foxnews.com: Trump will sign AI chip export control bill despite misgivings",
+        "upi.com: Trump says he will sign AI chip export control bill into law"
+      ],
+      "body": [
+        "foxnews.com: Trump will sign AI chip export control bill despite misgivings Fox News",
+        "upi.com: Trump says he will sign AI chip export control bill into law upi"
+      ],
+      "l": [
+        {
+          "d": "foxnews.com",
+          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5"
+        },
+        {
+          "d": "spectrumlocalnews.com",
+          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9BY2l1MXBIYmdzWjZtZ0tUNTk1dk5HUzRQTG8zN2U3dlNpMXFXaUVsT3ZpbnA4bDJnTHpzQ1lLQS1iNG5aR09CMjJaWnA3X25JWVlvc09zUU90QjRBWFNBU2VLWU9salQwRmRKQWstZHNBRHl6RGNYZm1ZYWk4YlZJUVZXc2FFZ29qWDJGTVhlUW02N1RhUGJzd1RJaXRmNUd4YzFkWVFSNC1ETDhzMmQ3a0ZxNl9hQ1JsQm82d05JMkJuc3dudVNmRDFMM0RfdFk2U0JFQ2Zzdw?oc=5"
+        },
+        {
+          "d": "upi.com",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQendZazhSbzJGUUxmVHlrRHZFY2w2VWZqWXJiYVN3N3VrTldSV1c3czM0aXFJdG9MdXRYemFiUHdWNGEtOEhTTlpGNktEQ3NwM1JzcGtTWll5Nk1xRmRZdTNWRU1nUTVkQk5TSXloUWstRGdSWDhmMHdtYUowSU16eTVPVDEzVGxySWZMUjhGUkJobURXT0ZuLdIBngFBVV95cUxPdElaT2pYZlhkdWZidEk1dDU3NThINGJORXpDdlRmdElCeUVJS25HY2JCS1VzSVFidG9oejNpdXdqOEdETXlIXzd3RkpQclJRVUE5RWo3dUFYZE5TdU9ZczFCREduZGJQRVZCbk1BaWtINko1RURmNUlVM0ViZWxyWmFKNnVVbFRDc3VIcGF1RlJ4VXZ6ODFBbWYyN2h6UQ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Trump will sign AI chip export control bill despite misgivings",
+        "Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
+        "Trump says he will sign AI chip export control bill into law"
+      ]
+    },
+    {
       "cat": "funding",
-      "signal": 35,
+      "signal": 31,
       "sources": 2,
       "ts": "2026-12-24T07:04:59.000Z",
       "writtenSources": 2,
@@ -140,40 +177,35 @@
       ]
     },
     {
-      "cat": "policy",
-      "signal": 29,
-      "sources": 2,
-      "ts": "2026-12-24T18:03:07.000Z",
-      "writtenSources": 2,
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-24T10:00:00.000Z",
+      "writtenSources": 1,
       "draft": true,
-      "h": "Trump will sign AI chip export control bill despite misgivings",
-      "s": "Trump will sign AI chip export control bill despite misgivings Fox News",
+      "h": "AI is giving people an extreme case of future shock",
+      "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
       "b": [
-        "foxnews.com: Trump will sign AI chip export control bill despite misgivings",
-        "upi.com: Trump says he will sign AI chip export control bill into law"
+        "technologyreview.com: AI is giving people an extreme case of future shock",
+        "technologyreview.com: AI is giving people an extreme case of future shock"
       ],
       "body": [
-        "foxnews.com: Trump will sign AI chip export control bill despite misgivings Fox News",
-        "upi.com: Trump says he will sign AI chip export control bill into law upi"
+        "technologyreview.com: Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds. A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development. Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts. But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destr",
+        "technologyreview.com: AI is giving people an extreme case of future shock MIT Technology Review"
       ],
       "l": [
         {
-          "d": "foxnews.com",
-          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5"
-        },
-        {
-          "d": "upi.com",
-          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQendZazhSbzJGUUxmVHlrRHZFY2w2VWZqWXJiYVN3N3VrTldSV1c3czM0aXFJdG9MdXRYemFiUHdWNGEtOEhTTlpGNktEQ3NwM1JzcGtTWll5Nk1xRmRZdTNWRU1nUTVkQk5TSXloUWstRGdSWDhmMHdtYUowSU16eTVPVDEzVGxySWZMUjhGUkJobURXT0ZuLdIBngFBVV95cUxPdElaT2pYZlhkdWZidEk1dDU3NThINGJORXpDdlRmdElCeUVJS25HY2JCS1VzSVFidG9oejNpdXdqOEdETXlIXzd3RkpQclJRVUE5RWo3dUFYZE5TdU9ZczFCREduZGJQRVZCbk1BaWtINko1RURmNUlVM0ViZWxyWmFKNnVVbFRDc3VIcGF1RlJ4VXZ6ODFBbWYyN2h6UQ?oc=5"
+          "d": "technologyreview.com",
+          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         }
       ],
       "srcTitles": [
-        "Trump will sign AI chip export control bill despite misgivings",
-        "Trump says he will sign AI chip export control bill into law"
+        "AI is giving people an extreme case of future shock"
       ]
     },
     {
       "cat": "funding",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-24T14:00:02.000Z",
       "writtenSources": 2,
@@ -205,34 +237,7 @@
     },
     {
       "cat": "models",
-      "signal": 24,
-      "sources": 1,
-      "ts": "2026-12-24T10:00:00.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "AI is giving people an extreme case of future shock",
-      "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
-      "b": [
-        "technologyreview.com: AI is giving people an extreme case of future shock",
-        "technologyreview.com: AI is giving people an extreme case of future shock"
-      ],
-      "body": [
-        "technologyreview.com: Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds. A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development. Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts. But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destr",
-        "technologyreview.com: AI is giving people an extreme case of future shock MIT Technology Review"
-      ],
-      "l": [
-        {
-          "d": "technologyreview.com",
-          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-        }
-      ],
-      "srcTitles": [
-        "AI is giving people an extreme case of future shock"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 18,
+      "signal": 15,
       "sources": 2,
       "ts": "2026-12-24T05:45:00.000Z",
       "writtenSources": 2,
