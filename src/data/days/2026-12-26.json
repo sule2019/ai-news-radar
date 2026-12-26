@@ -1,4 +1,69 @@
 {
   "date": "2026-12-26",
-  "stories": []
+  "stories": [
+    {
+      "cat": "policy",
+      "signal": 61,
+      "sources": 2,
+      "ts": "2026-12-26T15:55:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "s": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "b": [
+        "techcrunch.com: Study finds AI chatbots abandon safe medical advice when users push back",
+        "techmeme.com: Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)"
+      ],
+      "body": [
+        "techcrunch.com: While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "techmeme.com: Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261226/p7#a261226p7"
+        }
+      ],
+      "srcTitles": [
+        "Study finds AI chatbots abandon safe medical advice when users push back",
+        "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-26T17:00:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Artificial intelligence is catching hidden lung cancers in South Florida",
+      "s": "Artificial intelligence is catching hidden lung cancers in South Florida Tampa Bay Times",
+      "b": [
+        "tampabay.com: Artificial intelligence is catching hidden lung cancers in South Florida",
+        "yahoo.com: Artificial intelligence is catching hidden lung cancers in South Florida"
+      ],
+      "body": [
+        "tampabay.com: Artificial intelligence is catching hidden lung cancers in South Florida Tampa Bay Times",
+        "yahoo.com: Artificial intelligence is catching hidden lung cancers in South Florida Yahoo"
+      ],
+      "l": [
+        {
+          "d": "tampabay.com",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5"
+        },
+        {
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pHa3VtQzJieGRGSkdxUkxYa19wQVd3M2g3NERQT3BTRW9xaFlYenQzT2loLTFwS2pNRUJrZGhtZ0VUM3NSWU5OdFR6SVhmcVJHYU5YQU9ZaUo4cXN3NFJYV3hCRVk2Q3JZUHpwTlhQQkFVUjhhaGRpU01aSzN6YUw1Mk1rNlJhNms5Q3ZtVlpFbS1UdThpNjF6M0pQd1AxbzdZeEFR?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Artificial intelligence is catching hidden lung cancers in South Florida",
+        "Artificial intelligence is catching hidden lung cancers in South Florida"
+      ]
+    }
+  ]
 }
