@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 54,
-      "sources": 2,
+      "signal": 58,
+      "sources": 3,
       "ts": "2026-12-27T13:02:01.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,15 +20,20 @@
       ],
       "l": [
         {
+          "d": "theglobeandmail.com",
+          "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ1dFTmEzT0VUaGNWOGtqX0JmSUtmUVRNaTItS3FjTmNjRHF4dGpESFVNUk5pUzZ4OHlSODBrcm9Uc1ZTYUJSVkhDME1KWlBIZXliTHdDSkJjbnhFV2F6NjV1bUlBd2E4UlZoMzVDSTg0NDRFTnVjZVJBaGkyeVVnWVlobldCV3cxQnVCMEpMVXRhRGZKbTh4elB6TVd5ZXh2YmxGZGFYNU1JeDZlUkp6Z3hwbk5FVzBWV2VrcHBwZlA5UHVhU2ItYm1tNVAxNkRHbl9iRloyOXBnMUlUSjJ2RDBnZ3YxZ0ZNQUsxWDZxcVgtS2JqN3I5UGNybmRVT29URklB?oc=5"
+        },
+        {
           "d": "fool.com",
           "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzY4VjN6a2RiUmhFd3lEMkdlWVltb2Z4Rk90VVpveWd3MnIyakIwcGtvWS1nVEF0SE81NEYtUHQ4TEtCa2JxTnFLRk1vYTRGRGhJaktlREh0ZHBYZkdJeEhwWEZEdTkwVWZPT2w3a0dvWmVnd3RCaXFsNjZWeDFURDRjYmd6NkNjcEtTQ0JHNXVHQ0p4clVJX2VYaVhxaGk4SGFrLTFiUjR5ck5xNWxEWjg0UkVmUlZRSDBtdlJ6ZkY5VEVITDJFRVlDYw?oc=5"
         },
         {
-          "d": "nasdaq.com",
-          "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5Db0Y3cnprSGZQMFNycG1TVmxJMkF4R1Njb3R2b09uUzF4M1FrM2c3dDJLUG1DU0ZTWjdJUXlkTDhuOEd1V2MzRFFuQ0xNdmRaUFFtZDJ4NW0wYWxIdVcyV19UenA0MFMyQjJaT3BheTNPWHlvd2V6QmJPTDJEREczbkRHSHRVVk4waUhIdEFocWVSOS1lMXlyTTZPSWozZUtuRUZWeXY?oc=5"
+          "d": "finance.yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhqQzJzN3NjVmRiekxiVkFZTXNfQ19ITFNMd2FHNWNYR0k3RlhGY2NTVWJxWWlLSW8wbm9GUms3UlNLdncyTVc0OEFkSXJ2Unl0aXZoWk4tVVV5NjVmbHNYYzNpQU45dlVnTjhXQlFyc3FPbE15SnpJTTJIc0dSS29kZzNOUVh6RWU4b3JXQTBTSGNlZUFnMzR1SkwtN1Ix?oc=5"
         }
       ],
       "srcTitles": [
+        "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
         "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
         "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now"
       ]
@@ -63,6 +68,38 @@
       "srcTitles": [
         "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
         "AI-powered hack hits over 50 Chinese payment firms, Caixin reports"
+      ]
+    },
+    {
+      "cat": "products",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-27T11:29:55.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
+      "s": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead KED Global",
+      "b": [
+        "kedglobal.com: SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
+        "ukrmedia.news: SK hynix launches mass production of HBM4E memory for AI systems"
+      ],
+      "body": [
+        "kedglobal.com: SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead KED Global",
+        "ukrmedia.news: SK hynix launches mass production of HBM4E memory for AI systems UkrMedia News"
+      ],
+      "l": [
+        {
+          "d": "kedglobal.com",
+          "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyOWVBZUVhamxyT3dITFViV05tWUstMm05cUNfaDhLZ1liNE8tVUdCZ2RpQmFtQmk5MjAydV81Z0ZYVTU1dWxLeFlvWUVMSl9FNnRhV0ttTmp3a2VQQnNZLVZfOE5MblRqZ2RGQjMzaXRkeW1oME93?oc=5"
+        },
+        {
+          "d": "ukrmedia.news",
+          "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeW9UX0dodW9HcGtWdXpGQlI2b2Q0SWFjNUxrMFI5ZWUyUWhDM3k1R0hhMDVBclVvLWkwM2cwVGhrVTFZWVlOZ21keGU4NHNMcUJ6Qmx3cjF4eTAtdGVCZWV2TzVGYkpzVExhMHNDaFpqWnUyVHMtZzhBMTNDVU0?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead",
+        "SK hynix launches mass production of HBM4E memory for AI systems"
       ]
     }
   ]
