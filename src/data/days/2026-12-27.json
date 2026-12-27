@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 54,
+      "signal": 50,
       "sources": 3,
       "ts": "2026-12-27T13:02:01.000Z",
       "writtenSources": 2,
@@ -94,8 +94,40 @@
       ]
     },
     {
+      "cat": "models",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2026-12-27T09:16:39.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+      "s": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027 Tom's Hardware",
+      "b": [
+        "tomshardware.com: Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+        "nippon.com: Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+      ],
+      "body": [
+        "tomshardware.com: Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027 Tom's Hardware",
+        "nippon.com: Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 411 # Comments: 223"
+      ],
+      "l": [
+        {
+          "d": "tomshardware.com",
+          "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOd0I5Q3RSbHRRWmlONE9FRlJ4cDBjT0YtUzhYSW9yR3dQWjNFdGRHQWZ2Tkt2UVRKNVJuN21YVElHZ1ZablBpbnBUMmdyajhOSzZYSlFwcy03TjF6QUlvQTdacnR4aEx2SWgxUV84Wmt4d3RSekdZd2diOG5qd1AtRU5lRmNJWWNBb1hzejVwWHNPNklLbFVDRTFlUVdLYm5HdlhENU84am1hcUtmSXRDNkJUeUpGQkVOQ1Y2c3B2N2d2QW9MODNyQlpBc3dacjZEN3A2QjQwWm1uVUtXakg0RWJPOENkcTRweUk1aEhVZUViNmxIZVFJU0w2WnZyaG9QV2VHTDFEV24yRkdyTV94Y1dGMHc5ekFjdk9wcmhmMmxoN09Sb2ZZMWtHeXNJLWdVSjdJaXBOWFlKYjFyTEpjOFdnYUhXTXJSU2tockJKVmIydUxDZnhQWDVn?oc=5"
+        },
+        {
+          "d": "nippon.com",
+          "u": "https://www.nippon.com/en/articles/-/58275"
+        }
+      ],
+      "srcTitles": [
+        "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
+        "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+      ]
+    },
+    {
       "cat": "products",
-      "signal": 25,
+      "signal": 21,
       "sources": 2,
       "ts": "2026-12-27T11:29:55.000Z",
       "writtenSources": 2,
