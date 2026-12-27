@@ -2,8 +2,70 @@
   "date": "2026-12-27",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 65,
+      "sources": 3,
+      "ts": "2026-12-27T16:15:01.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "s": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "b": [
+        "techcrunch.com: Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "gizmodo.com: Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+        "techmeme.com: Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)"
+      ],
+      "body": [
+        "techcrunch.com: It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "gizmodo.com: Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse Gizmodo",
+        "techmeme.com: Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "d": "gizmodo.com",
+          "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFB6NFhJZjR6YjRpVmQyNXpDQzZnUG5PaEppVUJ0S1JhWnlITnNnREtuRF9wanhqQlI3TmkxM2N2Mjk3RWJLdXRSMEgzTUxhbDByZFp1bDVTU29SQklqU240dTBJLXVYRG0wWk9yaXlaVEJEZ1JfSzI2Q20wS2JUVVJmSzBFTVk3bXVIMEpxNWEyZ2Z0NjRvdXFqaHluNUI2R3pKMG9scGwxV194QmRzMUlsNWFteWhpZHdEVw?oc=5"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261227/p9#a261227p9"
+        }
+      ],
+      "srcTitles": [
+        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+        "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)"
+      ]
+    },
+    {
       "cat": "models",
       "signal": 46,
+      "sources": 1,
+      "ts": "2026-12-27T14:50:31.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "Dedicated cryptanalysis safeguards for Gemini",
+      "s": "Covered by 1 outlet.",
+      "b": [
+        "deepmind.google: Dedicated cryptanalysis safeguards for Gemini"
+      ],
+      "body": [],
+      "l": [
+        {
+          "d": "deepmind.google",
+          "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "srcTitles": [
+        "Dedicated cryptanalysis safeguards for Gemini"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 42,
       "sources": 3,
       "ts": "2026-12-27T13:02:01.000Z",
       "writtenSources": 2,
@@ -39,32 +101,9 @@
       ]
     },
     {
-      "cat": "models",
-      "signal": 46,
-      "sources": 1,
-      "ts": "2026-12-27T14:50:31.000Z",
-      "writtenSources": 1,
-      "draft": true,
-      "h": "Dedicated cryptanalysis safeguards for Gemini",
-      "s": "Covered by 1 outlet.",
-      "b": [
-        "deepmind.google: Dedicated cryptanalysis safeguards for Gemini"
-      ],
-      "body": [],
-      "l": [
-        {
-          "d": "deepmind.google",
-          "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        }
-      ],
-      "srcTitles": [
-        "Dedicated cryptanalysis safeguards for Gemini"
-      ]
-    },
-    {
       "cat": "funding",
-      "signal": 34,
-      "sources": 2,
+      "signal": 37,
+      "sources": 3,
       "ts": "2026-12-27T05:35:44.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -86,11 +125,48 @@
         {
           "d": "reuters.com",
           "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
+        },
+        {
+          "d": "siliconangle.com",
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5"
         }
       ],
       "srcTitles": [
         "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-        "AI-powered hack hits over 50 Chinese payment firms, Caixin reports"
+        "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+        "More than 50 Chinese payment firms targeted by hackers using AI tools"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-27T18:23:07.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+      "s": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances cbs8.com",
+      "b": [
+        "cbs8.com: ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+        "medya.press: AI pioneer Geoffrey Hinton warns of existential threat"
+      ],
+      "body": [
+        "cbs8.com: ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances cbs8.com",
+        "medya.press: AI pioneer Geoffrey Hinton warns of existential threat MedyaPress"
+      ],
+      "l": [
+        {
+          "d": "cbs8.com",
+          "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlF1Mzd0aGp0OF9GSTdqTnRIakJ6WUJOUjVKODVqTERpZVpsSWRkMzAwWHQwTmFiVEZFMFdFWjQwa2VDeDR1Sjkxb01jQVpqeGVnaUluRzFrVnJRbFZvSlRmTW5wWnF6dDFCNXVuQy03LXY5TDJjRmN2RWZYd0tiVU55RlFBdkhHMGRENlVtTjltdFBDdWdkU0doWlI2QXVWTmJvVDg3MllkVFc5TldSbU16Z1J2YVVKTFlQNlMxRHRlNkNvREJGNEdqWkRkWDA?oc=5"
+        },
+        {
+          "d": "medya.press",
+          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGFNYkFEVUM4TFhjZWFDSlBwcjNYbFE2bF9KblFwTDJjelJrUVJhZW5LUTJLRkYxMDhZVEVwRUs2WlBtdzBjVHowbno3M1JKVWFSRXRFOEl4dnc0c3AybHlaU2hERV8xVDJJV0NPOGJXdzQ4NmxGVXdBYl9SMEpjOS04VjI?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+        "AI pioneer Geoffrey Hinton warns of existential threat"
       ]
     },
     {
@@ -127,7 +203,7 @@
     },
     {
       "cat": "products",
-      "signal": 17,
+      "signal": 15,
       "sources": 2,
       "ts": "2026-12-27T11:29:55.000Z",
       "writtenSources": 2,
