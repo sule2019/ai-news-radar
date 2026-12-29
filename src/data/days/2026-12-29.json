@@ -2,8 +2,88 @@
   "date": "2026-12-29",
   "stories": [
     {
+      "cat": "policy",
+      "signal": 63,
+      "sources": 5,
+      "ts": "2026-12-29T15:15:01.000Z",
+      "writtenSources": 5,
+      "draft": true,
+      "h": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+      "s": "Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 In the fir",
+      "b": [
+        "techmeme.com: The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+        "upi.com: 5 leaders in AI to testify before congressional committee Feb. 9",
+        "latimes.com: Leaders of top AI companies are set to testify before Congress in February as security fears grow"
+      ],
+      "body": [
+        "techmeme.com: Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+        "upi.com: 5 leaders in AI to testify before congressional committee Feb. 9 upi",
+        "latimes.com: Leaders of top AI companies are set to testify before Congress in February as security fears grow Los Angeles Times",
+        "seattletimes.com: Leaders of top AI companies are set to testify before Congress in February as security fears grow The Seattle Times"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261229/p8#a261229p8"
+        },
+        {
+          "d": "upi.com",
+          "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGVmMmlRY19naUpNVzRTMmQ1TUZxdW9PUzB1VW1qd2F2Rm9FejVISlpZelJUSXd2TTJvSE4zRUhnM0pQRk84YzQ3eTVTbllpQmpqWk5DOGFZUkN5OFhFamVOY1ZoWHp5X3pFMVJnbzNnQUVkZGNFREhaTWNBVmhqcGZiQjIxZ2drd2x4bzBWRlLSAZYBQVVfeXFMTUtNWGRlR3QwUmFrVjhlOHBhekg1TndCU21uTktjVlFyeE9kX2dreDVEYk9PN054X1BQQUJQVzZPSXBiekl3bXdPVkhKVENmNEQ5ckZNOFYwRy1oNFhIYlN5TE8yM2swendTRVBwT2U2cnc5cy10UXJDcWtpZDJMMGloX0hMcFZ6TTJlcVUxS1lSaXpRLTBR?oc=5"
+        },
+        {
+          "d": "latimes.com",
+          "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5"
+        },
+        {
+          "d": "seattletimes.com",
+          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0ZZUmZIZ3VIb2dLREdFclZ6NHRTanRvRTVnM0pfX0thZVVVM0hjMkNGTE9hcVgzWk9BakNPZ3FCb21BSXNHSnZkY2dBc0dDT0QtbWZiUjhwTDZWdTJaM1RVYmx1djQyNC1Hb1FBLVExRmljZGs3d0FtU0tESldJcHlnZjk1TzExWEdTSnpnVzdkbEFqcWZqd1g1R1hoVmUxRWdiQVZiWTF3TWxjUmNkRDBJSGpRbUFiMnV4MjItb3pKckNockExbmowT1hEREVrcXc?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)",
+        "5 leaders in AI to testify before congressional committee Feb. 9",
+        "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+        "Leaders of top AI companies are set to testify before Congress in February as security fears grow"
+      ]
+    },
+    {
       "cat": "models",
-      "signal": 40,
+      "signal": 51,
+      "sources": 2,
+      "ts": "2026-12-29T16:55:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Google says hacker stole code of two Gemini AI models in data breach",
+      "s": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
+      "b": [
+        "reuters.com: Google says hacker stole code of two Gemini AI models in data breach",
+        "asia.nikkei.com: Google says hacker stole code of two Gemini AI models in data breach"
+      ],
+      "body": [
+        "reuters.com: Google says hacker stole code of two Gemini AI models in data breach Reuters",
+        "asia.nikkei.com: Google says hacker stole code of two Gemini AI models in data breach Nikkei Asia"
+      ],
+      "l": [
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+        },
+        {
+          "d": "asia.nikkei.com",
+          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Google says hacker stole code of two Gemini AI models in data breach",
+        "Google says hacker stole code of two Gemini AI models in data breach"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 36,
       "sources": 2,
       "ts": "2026-12-29T13:03:33.000Z",
       "writtenSources": 2,
@@ -31,6 +111,120 @@
       "srcTitles": [
         "The Top 5 AI Stories of 2026",
         "Carrier Management’s Top Cyber Insurance Stories of 2026"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-29T15:15:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+      "s": "Joseph Howlett / Scientific American : An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's grand unified theory ; an ongoing audit has found no errors A",
+      "b": [
+        "techmeme.com: An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+        "scientificamerican.com: Math’s ‘grand unified theory’ may be partly solved thanks to AI"
+      ],
+      "body": [
+        "techmeme.com: Joseph Howlett / Scientific American : An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's grand unified theory ; an ongoing audit has found no errors An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making",
+        "scientificamerican.com: Math’s ‘grand unified theory’ may be partly solved thanks to AI Scientific American"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261229/p16#a261229p16"
+        },
+        {
+          "d": "scientificamerican.com",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZPZnRSdzdZWGNXVk9oMlJJLXpWeUlWVlFkQ2tGdlVuSldUajlEa3ZMeEVpdmhFV0V0bVhuLTAyNGEyV1pyUG93OXFLSWd1THdXQmxKV0RIN2NJYzRTd3l6OElxREpwcVJMTTFFSi1Lc0Fha0lkNENRVnlnMnpVQjc1T1FKbXRiMUYxdG5yNm5YNlNJako4?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+        "Math’s ‘grand unified theory’ may be partly solved thanks to AI"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-29T11:37:46.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "s": "Jess Weatherbed / The Verge : Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out The policy",
+      "b": [
+        "techmeme.com: Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+        "notebookcheck.net: Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+      ],
+      "body": [
+        "techmeme.com: Jess Weatherbed / The Verge : Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out The policy update took effect in September and doesn't give gamers a clear way to opt out.",
+        "notebookcheck.net: Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 669 # Comments: 368"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261229/p12#a261229p12"
+        },
+        {
+          "d": "notebookcheck.net",
+          "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ],
+      "srcTitles": [
+        "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+        "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-29T15:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "60 of our biggest announcements in 2026",
+      "s": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "b": [
+        "blog.google: 60 of our biggest announcements in 2026"
+      ],
+      "body": [
+        "blog.google: A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+        }
+      ],
+      "srcTitles": [
+        "60 of our biggest announcements in 2026"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 24,
+      "sources": 1,
+      "ts": "2026-12-29T15:00:00.000Z",
+      "writtenSources": 1,
+      "draft": true,
+      "h": "The latest AI news we announced in December 2026",
+      "s": "Here are Google’s latest AI updates from December 2026",
+      "b": [
+        "blog.google: The latest AI news we announced in December 2026"
+      ],
+      "body": [
+        "blog.google: Here are Google’s latest AI updates from December 2026"
+      ],
+      "l": [
+        {
+          "d": "blog.google",
+          "u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        }
+      ],
+      "srcTitles": [
+        "The latest AI news we announced in December 2026"
       ]
     }
   ]
