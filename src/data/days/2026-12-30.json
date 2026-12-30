@@ -3,8 +3,8 @@
   "stories": [
     {
       "cat": "models",
-      "signal": 56,
-      "sources": 5,
+      "signal": 66,
+      "sources": 8,
       "ts": "2026-12-30T01:32:00.000Z",
       "writtenSources": 2,
       "draft": true,
@@ -20,35 +20,106 @@
       ],
       "l": [
         {
-          "d": "bbc.com",
-          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5"
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
         },
         {
-          "d": "bloomberg.com",
-          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
+          "d": "abc7.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObk1QcFVOT2NfNEJwSmNtQXoxWm9ZY0RISzNrR1Z6dU5OTGFZRHp4alJLall3SkozTUdsU1E4c0Q1Vi1iS0dscDlQZjRRUHpUMGg5RnlncGxzeWdydDNVUGt1TVlvX3JHT0JOOG5XT2FkUmdBcDN6SXBNOUJ5eGh3c0kxWE1ielp5RWZHdmpKTkItY1FEenJkVE1wekE?oc=5"
         },
         {
-          "d": "cbsnews.com",
-          "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5udXpNVEpGN3k1aWtLd29TNkt3OWJKM016SmZNdDV1LTlpZml0TXlyWE9PZmRubHg0eHZvTmE5TG5GWlRKMXpnUW01T3hNUUtMQnRfdl9VTnp2a0JsakZnS3dDSXlGdmJSd3dtVVMzZUtWOG5FWGJYMTBn?oc=5"
+          "d": "komonews.com",
+          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLVlKZ0dUT0V1bE4zZ25ZbnhQdEsxa3dacDVSWE82aTdMTnpqaEdUc0xPSUJWaXpBZlBWZW0yRDdIbGVUeVkxWk1VRjNmSzR5dF9DczNhOFBaaTZLaDd3dUh1dGlZV3R1dEdmemhQSlZBaUQ2UDRobENpS25MVDFsSV9QcVpXcThtZUF3bnJLOW1SdFUwaHU1eGxGaENVMmFDNnF6TUFSWWhUNzhRQVdPOXhfR3dQLWMxZkJ1bjl0aU9CYTJQdF9RVENudmFZNDAtRV9odnR5TkkyZw?oc=5"
         },
         {
-          "d": "wjcl.com",
-          "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NRWc2T3Bkb05TX3RZdU84Y2FfY0l2TXg3ZEZPYzhfcEFDM3FNczZhSVVWNU9waWgwc29JdTdpMTVJRFFkT3JKOXZXNmhfNHhXRUxyLVF3SjhUbFM0NFRQVGZCWWJWR19CekhzQ01acjdhblhtUk1WTHVwa2IwbFE?oc=5"
+          "d": "abc11.com",
+          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzhndzRwT1p1QW9uVkMyNTdqTHFCLXpGX2RTWUdxZFBJU012SV9xU1Z2cnN4RktrcEdYSnFPWmpiMVp0N0lCRE1LV0Zma0lxM1lJSy1vcmV3TU1wMzJJWTNYWGFJSnFzbnI4cC1HZVpTckVzVDZobGdUNGFzdGFQa1FsQU5kTVg1QjAyMU9sTUZzNlJKeWNVNk5WX2xYUQ?oc=5"
         },
         {
-          "d": "+1"
+          "d": "+4"
         }
       ],
       "srcTitles": [
-        "Google says cutting-edge AI code stolen in Christmas hack",
-        "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
-        "Hacker stole code from 2 of Google's Gemini AI models",
+        "Google’s Gemini AI code breach is being investigated by the FBI",
+        "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "Google says AI code for models was stolen by hacker on Christmas Day",
         "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says"
       ]
     },
     {
       "cat": "models",
       "signal": 56,
+      "sources": 2,
+      "ts": "2026-12-30T00:02:26.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "s": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "b": [
+        "techcrunch.com: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event"
+      ],
+      "body": [
+        "techcrunch.com: If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event U.S. News & World Report"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "d": "usnews.com",
+          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1M3YTkzdXAxUGRYSG1icEh5UWIxUlR2eE5WLXpNNHlYMXh2RldBT2FpRzhXcUdMaVc1dlFsNlhEMFFaRjg0aWNsN0k1dFhXZjF0S3hCOTVwRHByUGtrbXhaVWxUMXdpRGMyVm51cHhFNG11TGl5dndsb011bXp3UDZqeWo2WXVGMWVEZjdNbE5TcGFfejVfcXp5aENsZTNWLXQ3ellEekFiSnd4RWhCVVd4eVdYVHA3alA2eG9temRVVUR2X2NtdFhvRWdabXJ6dmc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "Meta AI Chief Apologizes for Using a Slur at a Private Event"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 52,
+      "sources": 3,
+      "ts": "2026-12-30T00:59:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "Big Tech CEOs will testify before House in February on artificial intelligence",
+      "s": "Big Tech CEOs will testify before House in February on artificial intelligence weisradio.com",
+      "b": [
+        "weisradio.com: Big Tech CEOs will testify before House in February on artificial intelligence",
+        "yoursourceone.com: Big Tech CEOs will testify before House in February on artificial intelligence",
+        "kgw.com: Congress to question five tech CEOs on artificial intelligence safety"
+      ],
+      "body": [
+        "weisradio.com: Big Tech CEOs will testify before House in February on artificial intelligence weisradio.com",
+        "yoursourceone.com: Big Tech CEOs will testify before House in February on artificial intelligence Source ONE News",
+        "kgw.com: Congress to question five tech CEOs on artificial intelligence safety KGW"
+      ],
+      "l": [
+        {
+          "d": "weisradio.com",
+          "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWm4yVV80VjlZYjlyWXdnZEg0alMtWXk2SC1uYWdqMllhVnJadElMUW1selBneUtGUTZpOWRaUzhRS3dnOGwwOFVPTjVBRkRLb1RvTHl3Z2pVaEtPcUo3WjJRaWFadGpFb0pCanU4THJiSW5VSHllS3NZMXo4SEhkQi0wRVdmemkyV1doZ0xMTDZPTnI3a0wyOEVtU2hiQmQ4Zk5tNlI5YzNlcUMzZHNfS3Zn?oc=5"
+        },
+        {
+          "d": "yoursourceone.com",
+          "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaElaSTNoQTdwbkVZeFVJT0lBVWNmRkE4U2J6Tk5DM0pPUTVPVGJxVmw5b3dYc1VDNWYtbm9pYXRaTFR0aHlsdXJKLU93Tll0ckduR3I3b0lYdU1iN1l0bGpDVzRHekNLc1FVNEdGcVRwNnVJcUVxTUFjaVJRajE0dl9LbEl2akNaOF9ycGRnc2xkVjJXekVSQnpWUWhwY0JDbk1VMEJvMzJNVlhBY25jQmNhYUc1NzVvOC1hVm10cWEyeXVOU0N5TlhLcFd0TlIxMFFKLU03YndhXy1GcUM3STY3WlU2TjdXUTU4TUhCNEhJR2lSc3ZiV2w3Yw?oc=5"
+        },
+        {
+          "d": "kgw.com",
+          "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUNQUVc4LURpdnJOUVdVMnpDMDNSWDl5VEQxZHhDQm00OUJmay1XQ1c5T3Z0LXAwQ2ZoQjNpTC1MS0lpbC1xajN5MkpBVFNQREZ2NGhLZGpRbTN4NF9UM3NPajd3QVBjUG05bnlYZThKUHJtNEdjX1VpSXdkTlBJRjJSNi1JZENUUVRuZ1V1Y21DNjhIdWZ0b1hCb0toWGhsVXUwdTlYYjZiYnBLd1p2RTRvMG1fU25jNmJqeWJWakItMDVIcUExQUFWUUdjak9uYnpzek1mTG1jU0VkTXo0ZnlzQTllTnRSQW5YTEtpZw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Big Tech CEOs will testify before House in February on artificial intelligence",
+        "Big Tech CEOs will testify before House in February on artificial intelligence",
+        "Congress to question five tech CEOs on artificial intelligence safety"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 52,
       "sources": 2,
       "ts": "2026-12-29T22:44:41.000Z",
       "writtenSources": 2,
@@ -79,8 +150,193 @@
       ]
     },
     {
-      "cat": "policy",
+      "cat": "funding",
+      "signal": 51,
+      "sources": 10,
+      "ts": "2026-12-30T11:00:00.000Z",
+      "writtenSources": 10,
+      "draft": true,
+      "h": "The year AI hacked it all",
+      "s": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to st",
+      "b": [
+        "theverge.com: The year AI hacked it all",
+        "aa.com.tr: YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
+        "newyorker.com: The Year of A.I. Acceleration"
+      ],
+      "body": [
+        "theverge.com: 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [ ]",
+        "aa.com.tr: YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 Anadolu Ajansı",
+        "newyorker.com: The Year of A.I. Acceleration The New Yorker",
+        "transparencycoalition.ai: 2026 Year in Review: 23 AI bills the Transparency Coalition helped become law Transparency Coalition"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+        },
+        {
+          "d": "aa.com.tr",
+          "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1GNGpVSzNkNV9RNzBLS2lTNUFBSU5YZDBXaUsyZklfblphUzg2VVpUNFA4eE83VVlOUjlMRkh0R01IYWwyOWZrODNfOXlLSGdpSVhnRklZUnNGb1ZTVzNmTWMxdDJ6TlVWSkFaNXhOWFV3MlVnYlp5N3FGTmh0QnZHUUl6aTQ2NEVYSV9OWTRUOHRWTjB6bWN0SE5GWGNkcHhIWEpsY1ZEcExIMXFKbnF2UFlDc0tfTFZJRE4tbWVDQnl1UlE?oc=5"
+        },
+        {
+          "d": "newyorker.com",
+          "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2I2QmpNa2N6U1FJSFZ4anRfNHREY0llM3ltNUxObkFXaUVmMXpkTEVFY05zTjMyeDMyUnctZGNLWWNIbXNoX0tERzdYSGhDYU1FSjdjdEs0STBWQThOTWpXZ2p1SDhUZXZERUpnM0g5SkVWTzd6bzhKVnFIYXpQMkNn?oc=5"
+        },
+        {
+          "d": "transparencycoalition.ai",
+          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA?oc=5"
+        },
+        {
+          "d": "+6"
+        }
+      ],
+      "srcTitles": [
+        "The year AI hacked it all",
+        "YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
+        "The Year of A.I. Acceleration",
+        "2026 Year in Review: 23 AI bills the Transparency Coalition helped become law"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 48,
+      "sources": 2,
+      "ts": "2026-12-30T10:45:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+      "s": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ Barron's",
+      "b": [
+        "barrons.com: Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+        "newsweek.com: Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027"
+      ],
+      "body": [
+        "barrons.com: Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ Barron's",
+        "newsweek.com: Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027 Newsweek"
+      ],
+      "l": [
+        {
+          "d": "barrons.com",
+          "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5"
+        },
+        {
+          "d": "newsweek.com",
+          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGQyMDJYbFpTS0JmbkpRN2M3UlVlTVhBaVlNYzVzRUZDaENyT0E2ZEJTOU0tRzdZLVpBSF9iSUhRNWpnaTE5YXpQSloxZlAzZ0hQbEpUWS1wVE1ZVjk4RFpKb1RkbWNaVUh3ZjZNa0luV1BXamdIVzJKV3R2MVNkcm9jMUQtQVZMckJYMWlNWmQ2T19uSDV4cWgzNA?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+        "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 34,
+      "sources": 2,
+      "ts": "2026-12-30T04:48:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "AI impersonation scams could be a major threat in 2027, tech expert warns",
+      "s": "AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
+      "b": [
+        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns",
+        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns",
+        "azfamily.com: AI impersonation scams could be a major threat in 2027, tech expert warns"
+      ],
+      "body": [
+        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
+        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
+        "azfamily.com: AI impersonation scams could be a major threat in 2027, tech expert warns AZ Family"
+      ],
+      "l": [
+        {
+          "d": "spectrum.ieee.org",
+          "u": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
+        },
+        {
+          "d": "wgem.com",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Top Tech 2027",
+        "AI impersonation scams could be a major threat in 2027, tech expert warns"
+      ]
+    },
+    {
+      "cat": "models",
       "signal": 30,
+      "sources": 3,
+      "ts": "2026-12-30T11:45:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+      "s": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
+      "b": [
+        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
+        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity"
+      ],
+      "body": [
+        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
+        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity The Derrick",
+        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity STLtoday.com"
+      ],
+      "l": [
+        {
+          "d": "dailycourier.com",
+          "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOF80TFZiQ013WDhIQkZkOXlZWmlYbWVkZE8yVUpNV1JOY2c1VFI1YXg1eERJUWhpaXBWM1NjRUpMZzR3ZlljNkdrU29sNkZ3cE9ZVV9FWkozUG5WTHlPUWlLNFRrd1hHQ0ZsazY5RWM4SnBKRDRReUNUZEF5XzlBQl9YR0V5YklMQTFzak5ZcS1IWXdrN2o2eUZta3hVYjkzNnl2cmJuaFBySmswQXdpTWRnMTNIMTdKVnFVNG1YNGhiTm8wQXhlazVSRWc4QjFQZ19SdFdXNHhTbFNkSEVjbkNQdXNTSmprWFhKRmhOeld3cXBPTXhFekxFbFFBcy1Q?oc=5"
+        },
+        {
+          "d": "thederrick.com",
+          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdDlsVGJBbUtnd1VFa3ZvX1pkYi1qUnVNNlNSNjhhU0VvelFYZ2NxcVNTeHh1X2N2eVRQZ01ndXdySHhsYzh5M3dyNE9kc0N3clRHWHBCRXhsUlFPZTR5aWNid2lGWVdyMzlkUk4zWGt5RU9rRmxUNXlmVVRLLTlSRVpyWmlUd0xZN3pQMEVjN2NZeFN2RGpOdTVNNk1INnBCR295dGw2UUxjWHpmM2pMY1VMRzVDN0lxZXZuYXRyM28weWhtSjBYenA4X3ExTXVJUDIzRFdCQlNKY0tJY2RRVEhFazYyS3ZnUmtWODUzd0d5a0puN3JfR1lhMTZuV25KRVo4X2dvS19NNW5YbC1LcUh3?oc=5"
+        },
+        {
+          "d": "stltoday.com",
+          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2pqVW05Y1FsS2lvZ050R1Brd1J6TjJWS1lfS3lYWUMzMzd0Z2k4dFFaNW5TaHpfQ2ZsdDVRVFoyMFB1WTVvQ0o2bWpXZ3BEbDRoNXJWSUliaDI2dGU1bzRxTUhNX2ZnLVhjWkJhU29UMlo5emNqVk43bHpuM2FsWXdjc0treDdMajV4NFZRelZhZVE?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+        "POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
+        "Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2026-12-30T19:08:41.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims",
+      "s": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims WSPA 7News",
+      "b": [
+        "wspa.com: South Carolina bill proposes artificial intelligence restrictions on medical coverage claims",
+        "aol.com: South Carolina bill proposes artificial intelligence restrictions on medical coverage claims"
+      ],
+      "body": [
+        "wspa.com: South Carolina bill proposes artificial intelligence restrictions on medical coverage claims WSPA 7News",
+        "aol.com: South Carolina bill proposes artificial intelligence restrictions on medical coverage claims AOL.com"
+      ],
+      "l": [
+        {
+          "d": "wspa.com",
+          "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXJ0RFFSMllFb0pyQW81dmRfbmxuc1dyWExqVUw1ckVWZ085NGZ5RkxDaC1CTGNPcFBlTEFuRWJEMGUxbTZHa1laRExtZklHWG9WTlp2eDE5cXBpS3BLVFNsQmc1MHJ5T1oydXN3eTlCNlM1MUxYU29SeUxNTURxV2pxc2VpaVNubTU2WVRJMkV0M19HVUNTUGNuYk9EVjk4dlRXRjBlYW15U1ZUUmtOTkoxM2Z0NWhtbzZzb3A1S2JjNzg0bUhIdQ?oc=5"
+        },
+        {
+          "d": "aol.com",
+          "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWc3UnV5clF3MGlxMkJuaTNKMjJraTE3eTVHS0lTOFBHT1YwVFlNdjdUTmlWNG5DdmlSb1JxVjFMSEdnUWhpZGYxbnhWcWtkcXJKOGM4TGd3TFI0NEZRb2c1bkhGNnBhNUpMS3NLdGV4Q0labl9LUjlubXZJdlZ3NF93M2U0WTVQWndZ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims",
+        "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 26,
       "sources": 3,
       "ts": "2026-12-30T00:00:00.000Z",
       "writtenSources": 2,
@@ -119,35 +375,32 @@
       "cat": "models",
       "signal": 26,
       "sources": 2,
-      "ts": "2026-12-30T04:48:00.000Z",
+      "ts": "2026-12-30T06:49:52.000Z",
       "writtenSources": 2,
       "draft": true,
-      "h": "AI impersonation scams could be a major threat in 2027, tech expert warns",
-      "s": "AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
+      "h": "OPINIONS: Artificial intelligence misses the human connection in local reporting",
+      "s": "OPINIONS: Artificial intelligence misses the human connection in local reporting The Dahlonega Nugget",
       "b": [
-        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns",
-        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns",
-        "azfamily.com: AI impersonation scams could be a major threat in 2027, tech expert warns"
+        "thedahloneganugget.com: OPINIONS: Artificial intelligence misses the human connection in local reporting",
+        "hanahr.org: Artificial Intelligence and Legal Knowledge in Human Rights Reporting"
       ],
       "body": [
-        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
-        "wgem.com: AI impersonation scams could be a major threat in 2027, tech expert warns WGEM",
-        "azfamily.com: AI impersonation scams could be a major threat in 2027, tech expert warns AZ Family"
+        "thedahloneganugget.com: OPINIONS: Artificial intelligence misses the human connection in local reporting The Dahlonega Nugget",
+        "hanahr.org: Artificial Intelligence and Legal Knowledge in Human Rights Reporting Hana Human Rights Organization"
       ],
       "l": [
         {
-          "d": "wgem.com",
-          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc?oc=5"
+          "d": "thedahloneganugget.com",
+          "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5"
         },
         {
-          "d": "azfamily.com",
-          "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDcxRFduV2tXclM1UjJIazRuLW9Fcm9pYVZUN2FTTzY1VEMzTDVIOFYxNy02bEdYU1JCU3JhOHdVSWlFUVNEbzBpVERCMlJsMTJDX3NtWksyS2luNFVMcWlEeUktVF9mU0MxZlJfVTVzWmtzRlBIQXZVVDhIYVJaQVBYTkJoOHc2Y2NOUWhpZEV0ZnZwaUFTcG5MMlpxZ0hJejJZOS0xYV9GSUU3VGIw?oc=5"
+          "d": "hanahr.org",
+          "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbU1Xb2ZKbU55TjR5bDBvSHViLTRaU2NxNWZyY3Z4clhQRUpCOUwxMHpUOUhFQ0NEMDNvaXhIZ3UtTWdVbmVSMjBnTnMySkdsbTU0V1AtSU1uZVVVMzVZRnF0aGVJUE1idTNvb09lVFlDQUF3OW1MSldVc3VkRVFXMXJ5VzdQdjNXblA2a3pCWW1xM2NIdlFF?oc=5"
         }
       ],
       "srcTitles": [
-        "AI impersonation scams could be a major threat in 2027, tech expert warns",
-        "AI impersonation scams could be a major threat in 2027, tech expert warns",
-        "AI impersonation scams could be a major threat in 2027, tech expert warns"
+        "OPINIONS: Artificial intelligence misses the human connection in local reporting",
+        "Artificial Intelligence and Legal Knowledge in Human Rights Reporting"
       ]
     }
   ]
