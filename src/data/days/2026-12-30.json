@@ -2,86 +2,9 @@
   "date": "2026-12-30",
   "stories": [
     {
-      "cat": "models",
-      "signal": 66,
-      "sources": 8,
-      "ts": "2026-12-30T01:32:00.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
-      "s": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons Bloomberg.com",
-      "b": [
-        "bloomberg.com: Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
-        "bbc.com: Google says cutting-edge AI code stolen in Christmas hack"
-      ],
-      "body": [
-        "bloomberg.com: Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons Bloomberg.com",
-        "bbc.com: Google says cutting-edge AI code stolen in Christmas hack BBC"
-      ],
-      "l": [
-        {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-        },
-        {
-          "d": "abc7.com",
-          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObk1QcFVOT2NfNEJwSmNtQXoxWm9ZY0RISzNrR1Z6dU5OTGFZRHp4alJLall3SkozTUdsU1E4c0Q1Vi1iS0dscDlQZjRRUHpUMGg5RnlncGxzeWdydDNVUGt1TVlvX3JHT0JOOG5XT2FkUmdBcDN6SXBNOUJ5eGh3c0kxWE1ielp5RWZHdmpKTkItY1FEenJkVE1wekE?oc=5"
-        },
-        {
-          "d": "komonews.com",
-          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLVlKZ0dUT0V1bE4zZ25ZbnhQdEsxa3dacDVSWE82aTdMTnpqaEdUc0xPSUJWaXpBZlBWZW0yRDdIbGVUeVkxWk1VRjNmSzR5dF9DczNhOFBaaTZLaDd3dUh1dGlZV3R1dEdmemhQSlZBaUQ2UDRobENpS25MVDFsSV9QcVpXcThtZUF3bnJLOW1SdFUwaHU1eGxGaENVMmFDNnF6TUFSWWhUNzhRQVdPOXhfR3dQLWMxZkJ1bjl0aU9CYTJQdF9RVENudmFZNDAtRV9odnR5TkkyZw?oc=5"
-        },
-        {
-          "d": "abc11.com",
-          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzhndzRwT1p1QW9uVkMyNTdqTHFCLXpGX2RTWUdxZFBJU012SV9xU1Z2cnN4RktrcEdYSnFPWmpiMVp0N0lCRE1LV0Zma0lxM1lJSy1vcmV3TU1wMzJJWTNYWGFJSnFzbnI4cC1HZVpTckVzVDZobGdUNGFzdGFQa1FsQU5kTVg1QjAyMU9sTUZzNlJKeWNVNk5WX2xYUQ?oc=5"
-        },
-        {
-          "d": "+4"
-        }
-      ],
-      "srcTitles": [
-        "Google’s Gemini AI code breach is being investigated by the FBI",
-        "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-        "Google says AI code for models was stolen by hacker on Christmas Day",
-        "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 56,
-      "sources": 2,
-      "ts": "2026-12-30T00:02:26.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "s": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "b": [
-        "techcrunch.com: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event"
-      ],
-      "body": [
-        "techcrunch.com: If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event U.S. News & World Report"
-      ],
-      "l": [
-        {
-          "d": "techcrunch.com",
-          "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-        },
-        {
-          "d": "usnews.com",
-          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1M3YTkzdXAxUGRYSG1icEh5UWIxUlR2eE5WLXpNNHlYMXh2RldBT2FpRzhXcUdMaVc1dlFsNlhEMFFaRjg0aWNsN0k1dFhXZjF0S3hCOTVwRHByUGtrbXhaVWxUMXdpRGMyVm51cHhFNG11TGl5dndsb011bXp3UDZqeWo2WXVGMWVEZjdNbE5TcGFfejVfcXp5aENsZTNWLXQ3ellEekFiSnd4RWhCVVd4eVdYVHA3alA2eG9temRVVUR2X2NtdFhvRWdabXJ6dmc?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "Meta AI Chief Apologizes for Using a Slur at a Private Event"
-      ]
-    },
-    {
       "cat": "funding",
-      "signal": 52,
-      "sources": 11,
+      "signal": 73,
+      "sources": 10,
       "ts": "2026-12-30T08:28:05.000Z",
       "writtenSources": 11,
       "draft": true,
@@ -112,24 +35,114 @@
           "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2I2QmpNa2N6U1FJSFZ4anRfNHREY0llM3ltNUxObkFXaUVmMXpkTEVFY05zTjMyeDMyUnctZGNLWWNIbXNoX0tERzdYSGhDYU1FSjdjdEs0STBWQThOTWpXZ2p1SDhUZXZERUpnM0g5SkVWTzd6bzhKVnFIYXpQMkNn?oc=5"
         },
         {
-          "d": "transparencycoalition.ai",
-          "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA?oc=5"
+          "d": "accountingtoday.com",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZWhVRUtWSGZiazRlbjVOWFBwMlFnMTlGZ0hNVFhtMW94T2JmWUtDOFE5Z0REendQSnU5am9rNjNkQVJxUWFJd0gzWWN1VWg0cVNLNVRaeEV3ZkZkUTBxMWd4ZnlJbnRXRFpFTnVHT05TSHZMSm1XMA?oc=5"
         },
         {
-          "d": "+7"
+          "d": "+6"
         }
       ],
       "srcTitles": [
         "The year AI hacked it all",
         "YEAR-ENDER - Türkiye marks historic firsts in defense, space, artificial intelligence in 2026",
         "The Year of A.I. Acceleration",
-        "2026 Year in Review: 23 AI bills the Transparency Coalition helped become law"
+        "The year ahead: AI driving change"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 69,
+      "sources": 5,
+      "ts": "2026-12-30T00:02:26.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "s": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "b": [
+        "techcrunch.com: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event"
+      ],
+      "body": [
+        "techcrunch.com: If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "usnews.com: Meta AI Chief Apologizes for Using a Slur at a Private Event U.S. News & World Report"
+      ],
+      "l": [
+        {
+          "d": "techcrunch.com",
+          "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "d": "bbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5"
+        },
+        {
+          "d": "theguardian.com",
+          "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5"
+        },
+        {
+          "d": "usnews.com",
+          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1M3YTkzdXAxUGRYSG1icEh5UWIxUlR2eE5WLXpNNHlYMXh2RldBT2FpRzhXcUdMaVc1dlFsNlhEMFFaRjg0aWNsN0k1dFhXZjF0S3hCOTVwRHByUGtrbXhaVWxUMXdpRGMyVm51cHhFNG11TGl5dndsb011bXp3UDZqeWo2WXVGMWVEZjdNbE5TcGFfejVfcXp5aENsZTNWLXQ3ellEekFiSnd4RWhCVVd4eVdYVHA3alA2eG9temRVVUR2X2NtdFhvRWdabXJ6dmc?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+        "Meta AI Chief Apologizes for Using a Slur at a Private Event"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 63,
+      "sources": 5,
+      "ts": "2026-12-30T01:32:00.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
+      "s": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons Bloomberg.com",
+      "b": [
+        "bloomberg.com: Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
+        "bbc.com: Google says cutting-edge AI code stolen in Christmas hack"
+      ],
+      "body": [
+        "bloomberg.com: Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons Bloomberg.com",
+        "bbc.com: Google says cutting-edge AI code stolen in Christmas hack BBC"
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "d": "6abc.com",
+          "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmdVQ1VqVFZMVjNHRGFydXNqem1TOUFYWVo0RG5pbjBFSk50cUxmdFFqb29FN1kyM01FQ0ZmQXpIcXF5VEE1TTY5QUVDRHh0dFBXRWJlTFh4OElGMEotQUtaaTNRZXBDbmY5dkp5VFY5eWYzdWQ0LUVKbHM3bURZVWdrdlY3TkVJc1pOUGMzOHVfT0pyeTVBN1JmXzU?oc=5"
+        },
+        {
+          "d": "scrippsnews.com",
+          "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFB5bUk0VnlsTEpXQXpBMEd5bXRoVkQzZTVYc2lneDR5bWhuNFJoemtJM3ZtSm9VeVczc3JYdEZyYWt0VWJpVDJ4dVhNN09mdHBXczRuRHMtVDZRT2dvckFVbFR6M2NQMXBHQS1JeWZLMy1Vd2poWFVLZ2xNS05pUlFsam5waGdPMlpURThNRzFXXy1kSlk1Rzc4a2U3dHUxd2haNndqaE9YOWZVeFJhTy0wdG9fOXhFM2lISlduMU54a1o2Y3BMT0pwVVZRdw?oc=5"
+        },
+        {
+          "d": "fox23.com",
+          "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUVPNzdNTzF1WUtCUXYtOWNkcnJmMXlGZGhQM2o4Znp5clFCVDhQMDhKNl9pZWplS2FMYTJ5dGxuTTBwQXoxaWs1UXRZZFJGVUxNcENJanNWRlVxd1N2aWpDRVFodlR5eFpEeTRFMmk4RTFCZ3F4RHg0aV85MTFSLTFNcldqM0dpaVI0eFFIelI2VldPYllSRGRQdDVOV3dtNG1GbTFkNVFoVjNUakZoZWxjZ0Z1VlhDa001QUxMcFB5NHU3MVNlZUJKdzU3RTVDOFNRU3pB?oc=5"
+        },
+        {
+          "d": "+1"
+        }
+      ],
+      "srcTitles": [
+        "Google’s Gemini AI code breach is being investigated by the FBI",
+        "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "Google says AI code for models was stolen by hacker on Christmas Day"
       ]
     },
     {
       "cat": "policy",
-      "signal": 52,
-      "sources": 3,
+      "signal": 48,
+      "sources": 2,
       "ts": "2026-12-30T00:59:00.000Z",
       "writtenSources": 3,
       "draft": true,
@@ -147,10 +160,6 @@
       ],
       "l": [
         {
-          "d": "everettpost.com",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmhNUndreWtJcXBTZTlrNzRRbWp0M05yeTlxX09rMXEtc0VCczV3NDhnRExfVUJjUFp5V09NMnJMSkltTDh5dnRGbGdTTElmazlvZ0ZGSUtwUE53Ri1hMjZFeUpqNDlXS0xpbU51LVJKWjFjSWtUb2FQWXdNV2tlR2QzX3lvUC1vSTFVQU8tNHpYMTBwWWg1RDVKS3ltSmJDNzl2SGctZndPNWN6TklrcXlDUzFsWVk?oc=5"
-        },
-        {
           "d": "yoursourceone.com",
           "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaElaSTNoQTdwbkVZeFVJT0lBVWNmRkE4U2J6Tk5DM0pPUTVPVGJxVmw5b3dYc1VDNWYtbm9pYXRaTFR0aHlsdXJKLU93Tll0ckduR3I3b0lYdU1iN1l0bGpDVzRHekNLc1FVNEdGcVRwNnVJcUVxTUFjaVJRajE0dl9LbEl2akNaOF9ycGRnc2xkVjJXekVSQnpWUWhwY0JDbk1VMEJvMzJNVlhBY25jQmNhYUc1NzVvOC1hVm10cWEyeXVOU0N5TlhLcFd0TlIxMFFKLU03YndhXy1GcUM3STY3WlU2TjdXUTU4TUhCNEhJR2lSc3ZiV2w3Yw?oc=5"
         },
@@ -161,45 +170,12 @@
       ],
       "srcTitles": [
         "Big Tech CEOs will testify before House in February on artificial intelligence",
-        "Big Tech CEOs will testify before House in February on artificial intelligence",
         "Congress to question five tech CEOs on artificial intelligence safety"
       ]
     },
     {
       "cat": "models",
-      "signal": 52,
-      "sources": 2,
-      "ts": "2026-12-29T22:44:41.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "s": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities a",
-      "b": [
-        "theverge.com: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "scmp.com: Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak"
-      ],
-      "body": [
-        "theverge.com: Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [ ]",
-        "scmp.com: Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak South China Morning Post"
-      ],
-      "l": [
-        {
-          "d": "theverge.com",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-        },
-        {
-          "d": "scmp.com",
-          "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2ExYVp1Rzd5TFg5T1pIdm9lM0JWR3I2c2s2OFNwNjlERl9GM0R0VUUxYTNOdjVOSEhxbk1tNG1VYlU1Nkx5Ni1rU3haUW1HVE9BRHVFZU1FME5maWRnc3ZVbWUyd3VJbHJ3TVJZT2ZHT0FvR3pSM1J3ZGVONkdyeWpOVGhyal8zN0ViY2gtZ2tmdjJDMzNZVkdVR2NWSVVvX3ROU0JGR2hUZWY3dTRibVRkbGtBTWJrOEg0bFk5T3dhUVFwZElFNGM2SFhFcy0xWGh4ZlBn0gHWAUFVX3lxTE5ieTdBWXR2cjN3c29PWGJSdVdMOC1pRnloSldYaXlKN2ZtMWx5MEZ0cWYxLVdvS3VmaUJQSmgwQ29MdS0taVFSMDJwMEdMUUpNdkp2VlNnNG1RMUhDa3ZndHJ3RVh4QUNwTjd0TENrQ2ltQTV3dVo2SVNraDk0QUlwNGl0UFM0VlYyOGViZWZ1Y05VMGlFUU9PODNvNHRBaU5rSnNnZzUzQ051LThtalI3R2xEY3RqMW1rU3AyQ2JpQndkSWthWFp4OWYwOHI2RmMwQ1RRUUE?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak"
-      ]
-    },
-    {
-      "cat": "models",
-      "signal": 48,
+      "signal": 44,
       "sources": 2,
       "ts": "2026-12-30T10:45:00.000Z",
       "writtenSources": 2,
@@ -227,6 +203,92 @@
       "srcTitles": [
         "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
         "Microsoft AI Chief Warns of ‘Alien Intelligence’ by End of 2027"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 43,
+      "sources": 3,
+      "ts": "2026-12-30T22:00:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+      "s": "Raphael Satter / Reuters : The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards The US Nation",
+      "b": [
+        "techmeme.com: The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+        "nextgov.com: US officials detail cryptography most at risk from recent AI labs’ discoveries",
+        "siliconangle.com: US agencies name the cryptographic algorithms most at risk from AI lab discoveries"
+      ],
+      "body": [
+        "techmeme.com: Raphael Satter / Reuters : The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable",
+        "nextgov.com: US officials detail cryptography most at risk from recent AI labs’ discoveries Nextgov/FCW",
+        "siliconangle.com: US agencies name the cryptographic algorithms most at risk from AI lab discoveries SiliconANGLE"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/261230/p32#a261230p32"
+        },
+        {
+          "d": "nextgov.com",
+          "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeUdBZndhWGtOSktXZk8xUmtpVWZvaUJPTGJIcHMwb0pfZ3UtZzY1VzZRVVByTXFIVUF0TWdDaWZ3TEF6aExOdmltbVNjSjNLbVp1aGp4RUFFbUlIZk1zRHB5cVc1d2t6eXdMbUEzT25BZlI1bV9Na0hLWTlKQ1lZZGxNTmtpQVdITHZReHBleTRrdjJEYlBuSWFNWDE2MU5KYnN1NTl3Ul82bEtKREUtZkp1X3g1TWFOeFowZ1JIYTk?oc=5"
+        },
+        {
+          "d": "siliconangle.com",
+          "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGNNTERwMEl6d3ZfeHdEOW9BVmcyTXZRQTdzNi1TSFJZZ1gwVFZpLVI5VVJqdkE2Z1dZc0lmTXZtYW1fRFhrUVlZVTRrdU9FMUxNV0UzT2NiMy14TG42b1VlNWcxakNoc0xfM2JjWmtEZGd1ZzdoQjBib0hBak04NmoyQ192SkVPRjFqQlNJQkV6MFJjT09pSDVMVDEwaXloSC1veUlYRFZ6TTNwcVZnS0xCVTBnRDNJU2JJ?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+        "US officials detail cryptography most at risk from recent AI labs’ discoveries",
+        "US agencies name the cryptographic algorithms most at risk from AI lab discoveries"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 36,
+      "sources": 6,
+      "ts": "2026-12-30T11:45:00.000Z",
+      "writtenSources": 3,
+      "draft": true,
+      "h": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+      "s": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
+      "b": [
+        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
+        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity"
+      ],
+      "body": [
+        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
+        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity The Derrick",
+        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity STLtoday.com"
+      ],
+      "l": [
+        {
+          "d": "fool.com",
+          "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5"
+        },
+        {
+          "d": "nasdaq.com",
+          "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5"
+        },
+        {
+          "d": "dailycourier.com",
+          "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOF80TFZiQ013WDhIQkZkOXlZWmlYbWVkZE8yVUpNV1JOY2c1VFI1YXg1eERJUWhpaXBWM1NjRUpMZzR3ZlljNkdrU29sNkZ3cE9ZVV9FWkozUG5WTHlPUWlLNFRrd1hHQ0ZsazY5RWM4SnBKRDRReUNUZEF5XzlBQl9YR0V5YklMQTFzak5ZcS1IWXdrN2o2eUZta3hVYjkzNnl2cmJuaFBySmswQXdpTWRnMTNIMTdKVnFVNG1YNGhiTm8wQXhlazVSRWc4QjFQZ19SdFdXNHhTbFNkSEVjbkNQdXNTSmprWFhKRmhOeld3cXBPTXhFekxFbFFBcy1Q?oc=5"
+        },
+        {
+          "d": "thederrick.com",
+          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdDlsVGJBbUtnd1VFa3ZvX1pkYi1qUnVNNlNSNjhhU0VvelFYZ2NxcVNTeHh1X2N2eVRQZ01ndXdySHhsYzh5M3dyNE9kc0N3clRHWHBCRXhsUlFPZTR5aWNid2lGWVdyMzlkUk4zWGt5RU9rRmxUNXlmVVRLLTlSRVpyWmlUd0xZN3pQMEVjN2NZeFN2RGpOdTVNNk1INnBCR295dGw2UUxjWHpmM2pMY1VMRzVDN0lxZXZuYXRyM28weWhtSjBYenA4X3ExTXVJUDIzRFdCQlNKY0tJY2RRVEhFazYyS3ZnUmtWODUzd0d5a0puN3JfR1lhMTZuV25KRVo4X2dvS19NNW5YbC1LcUh3?oc=5"
+        },
+        {
+          "d": "+2"
+        }
+      ],
+      "srcTitles": [
+        "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+        "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever",
+        "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+        "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027."
       ]
     },
     {
@@ -265,45 +327,6 @@
     },
     {
       "cat": "models",
-      "signal": 30,
-      "sources": 3,
-      "ts": "2026-12-30T11:45:00.000Z",
-      "writtenSources": 3,
-      "draft": true,
-      "h": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
-      "s": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
-      "b": [
-        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
-        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
-        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity"
-      ],
-      "body": [
-        "dailycourier.com: POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity Daily Courier",
-        "thederrick.com: POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity The Derrick",
-        "stltoday.com: Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity STLtoday.com"
-      ],
-      "l": [
-        {
-          "d": "dailycourier.com",
-          "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOF80TFZiQ013WDhIQkZkOXlZWmlYbWVkZE8yVUpNV1JOY2c1VFI1YXg1eERJUWhpaXBWM1NjRUpMZzR3ZlljNkdrU29sNkZ3cE9ZVV9FWkozUG5WTHlPUWlLNFRrd1hHQ0ZsazY5RWM4SnBKRDRReUNUZEF5XzlBQl9YR0V5YklMQTFzak5ZcS1IWXdrN2o2eUZta3hVYjkzNnl2cmJuaFBySmswQXdpTWRnMTNIMTdKVnFVNG1YNGhiTm8wQXhlazVSRWc4QjFQZ19SdFdXNHhTbFNkSEVjbkNQdXNTSmprWFhKRmhOeld3cXBPTXhFekxFbFFBcy1Q?oc=5"
-        },
-        {
-          "d": "thederrick.com",
-          "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdDlsVGJBbUtnd1VFa3ZvX1pkYi1qUnVNNlNSNjhhU0VvelFYZ2NxcVNTeHh1X2N2eVRQZ01ndXdySHhsYzh5M3dyNE9kc0N3clRHWHBCRXhsUlFPZTR5aWNid2lGWVdyMzlkUk4zWGt5RU9rRmxUNXlmVVRLLTlSRVpyWmlUd0xZN3pQMEVjN2NZeFN2RGpOdTVNNk1INnBCR295dGw2UUxjWHpmM2pMY1VMRzVDN0lxZXZuYXRyM28weWhtSjBYenA4X3ExTXVJUDIzRFdCQlNKY0tJY2RRVEhFazYyS3ZnUmtWODUzd0d5a0puN3JfR1lhMTZuV25KRVo4X2dvS19NNW5YbC1LcUh3?oc=5"
-        },
-        {
-          "d": "stltoday.com",
-          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2pqVW05Y1FsS2lvZ050R1Brd1J6TjJWS1lfS3lYWUMzMzd0Z2k4dFFaNW5TaHpfQ2ZsdDVRVFoyMFB1WTVvQ0o2bWpXZ3BEbDRoNXJWSUliaDI2dGU1bzRxTUhNX2ZnLVhjWkJhU29UMlo5emNqVk43bHpuM2FsWXdjc0treDdMajV4NFZRelZhZVE?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
-        "POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
-        "Opinion: Fearless predictions for 2027, from artificial intelligence to actual stupidity"
-      ]
-    },
-    {
-      "cat": "models",
       "signal": 29,
       "sources": 2,
       "ts": "2026-12-30T19:08:41.000Z",
@@ -336,7 +359,7 @@
     },
     {
       "cat": "policy",
-      "signal": 26,
+      "signal": 22,
       "sources": 3,
       "ts": "2026-12-30T00:00:00.000Z",
       "writtenSources": 2,
@@ -373,7 +396,7 @@
     },
     {
       "cat": "models",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-30T06:49:52.000Z",
       "writtenSources": 2,
