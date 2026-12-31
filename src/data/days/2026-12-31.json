@@ -3,6 +3,43 @@
   "stories": [
     {
       "cat": "models",
+      "signal": 33,
+      "sources": 3,
+      "ts": "2026-12-31T19:20:59.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "s": "FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
+      "b": [
+        "cnbc.com: FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "reuters.com: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports"
+      ],
+      "body": [
+        "cnbc.com: FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
+        "reuters.com: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Reuters"
+      ],
+      "l": [
+        {
+          "d": "politico.com",
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
+        },
+        {
+          "d": "cnbc.com",
+          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "FAA strikes deal for ownership stake in air traffic AI company",
+        "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+        "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+      ]
+    },
+    {
+      "cat": "models",
       "signal": 30,
       "sources": 3,
       "ts": "2026-12-31T15:30:29.000Z",
@@ -41,40 +78,8 @@
       ]
     },
     {
-      "cat": "models",
-      "signal": 29,
-      "sources": 2,
-      "ts": "2026-12-31T19:20:59.000Z",
-      "writtenSources": 2,
-      "draft": true,
-      "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "s": "FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
-      "b": [
-        "cnbc.com: FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "reuters.com: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports"
-      ],
-      "body": [
-        "cnbc.com: FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
-        "reuters.com: FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Reuters"
-      ],
-      "l": [
-        {
-          "d": "cnbc.com",
-          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
-        },
-        {
-          "d": "reuters.com",
-          "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
-        }
-      ],
-      "srcTitles": [
-        "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports"
-      ]
-    },
-    {
       "cat": "policy",
-      "signal": 26,
+      "signal": 22,
       "sources": 2,
       "ts": "2026-12-31T06:20:45.000Z",
       "writtenSources": 2,
@@ -106,7 +111,7 @@
     },
     {
       "cat": "models",
-      "signal": 22,
+      "signal": 18,
       "sources": 2,
       "ts": "2026-12-31T03:30:00.000Z",
       "writtenSources": 2,
