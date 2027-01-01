@@ -1,4 +1,37 @@
 {
   "date": "2027-01-01",
-  "stories": []
+  "stories": [
+    {
+      "cat": "policy",
+      "signal": 64,
+      "sources": 2,
+      "ts": "2027-01-01T16:56:47.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "s": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that ",
+      "b": [
+        "theverge.com: Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "techmeme.com: Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
+      ],
+      "body": [
+        "theverge.com: Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [ ]",
+        "techmeme.com: Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud."
+      ],
+      "l": [
+        {
+          "d": "theverge.com",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/270101/p10#a270101p10"
+        }
+      ],
+      "srcTitles": [
+        "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
+      ]
+    }
+  ]
 }
