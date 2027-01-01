@@ -3,7 +3,7 @@
   "stories": [
     {
       "cat": "policy",
-      "signal": 64,
+      "signal": 61,
       "sources": 2,
       "ts": "2027-01-01T16:56:47.000Z",
       "writtenSources": 2,
@@ -31,6 +31,70 @@
       "srcTitles": [
         "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
         "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
+      ]
+    },
+    {
+      "cat": "models",
+      "signal": 37,
+      "sources": 2,
+      "ts": "2027-01-01T16:45:31.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+      "s": "Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development until we can center the safety of the American people and humanity Incoming US House speaker",
+      "b": [
+        "techmeme.com: Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+        "reuters.com: Incoming US House speaker Jeffries urges AI pause, FT reports"
+      ],
+      "body": [
+        "techmeme.com: Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development until we can center the safety of the American people and humanity Incoming US House speaker tells FT that the priority should be the safety of the American people and humanity",
+        "reuters.com: Incoming US House speaker Jeffries urges AI pause, FT reports Reuters"
+      ],
+      "l": [
+        {
+          "d": "techmeme.com",
+          "u": "https://www.techmeme.com/270101/p9#a270101p9"
+        },
+        {
+          "d": "reuters.com",
+          "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+        "Incoming US House speaker Jeffries urges AI pause, FT reports"
+      ]
+    },
+    {
+      "cat": "policy",
+      "signal": 29,
+      "sources": 2,
+      "ts": "2027-01-01T15:22:52.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "s": "China calls for strict controls on AI to curb 'extreme risks' in new draft law PBS",
+      "b": [
+        "pbs.org: China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+        "latimes.com: China calls for strict controls on AI to curb ‘extreme risks’ in new draft law"
+      ],
+      "body": [
+        "pbs.org: China calls for strict controls on AI to curb 'extreme risks' in new draft law PBS",
+        "latimes.com: China calls for strict controls on AI to curb ‘extreme risks’ in new draft law Los Angeles Times"
+      ],
+      "l": [
+        {
+          "d": "pbs.org",
+          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5"
+        },
+        {
+          "d": "latimes.com",
+          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+        "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law"
       ]
     }
   ]
