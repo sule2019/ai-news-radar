@@ -1,4 +1,37 @@
 {
   "date": "2027-01-02",
-  "stories": []
+  "stories": [
+    {
+      "cat": "policy",
+      "signal": 26,
+      "sources": 2,
+      "ts": "2027-01-01T23:31:11.000Z",
+      "writtenSources": 2,
+      "draft": true,
+      "h": "New artificial intelligence laws go into effect",
+      "s": "New artificial intelligence laws go into effect FOX21 News Colorado",
+      "b": [
+        "fox21news.com: New artificial intelligence laws go into effect",
+        "yahoo.com: New artificial intelligence laws go into effect"
+      ],
+      "body": [
+        "fox21news.com: New artificial intelligence laws go into effect FOX21 News Colorado",
+        "yahoo.com: New artificial intelligence laws go into effect Yahoo"
+      ],
+      "l": [
+        {
+          "d": "fox21news.com",
+          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5"
+        },
+        {
+          "d": "yahoo.com",
+          "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1lWYy1qZHZzRVVxS3FDbUY0X0tvNHFVdkNqNmV4VDA3LTlRX3BaQU9TS0VlU0ZCNEFfcGhuZ0pWV1hYcGEzZE1Ldnhma0pkYzBLb1QwVjdfTXZFeWQwTFhBY2tVdVBaTWhlUGJ3bmNSeThNWktxQnBmOHRXbXFfbE5ONGNPeWZQU0k0Tg?oc=5"
+        }
+      ],
+      "srcTitles": [
+        "New artificial intelligence laws go into effect",
+        "New artificial intelligence laws go into effect"
+      ]
+    }
+  ]
 }
